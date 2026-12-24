@@ -14,7 +14,9 @@ All calculations are computational extrapolations from modelled geometries.
 | Zenodo | Sanitised QM archive with full scientific logs/failures; MD archive with trajectories and model files | Local staging only; no published record or DOI |
 
 `archive_manifest.json` records filenames, member counts, sizes, checksums and
-exclusions for the local Zenodo upload candidates. Files in `dist/` are intentionally
+exclusions for the local Zenodo upload candidates. Full PDB snapshots and verbose run logs are preserved in the archives rather than ordinary Git; frequency summaries remain versioned.
+
+Files in `dist/` are intentionally
 not tracked in ordinary Git. They are not available from Zenodo until an actual
 record link is added here.
 

@@ -1,0 +1,86 @@
+[
+  {
+    "pdb_id": "1NZX",
+    "filename": "structures/1NZX.pdb",
+    "source": "https://files.rcsb.org/download/1NZX.pdb",
+    "sha256": "1e952d2a42ac4dc30324ed1e20be5f637a405423a637612b06da427c9d713ef8",
+    "archive": "aldh5a1_qm_baseline_public.tgz"
+  },
+  {
+    "pdb_id": "1NZZ",
+    "filename": "structures/1NZZ.pdb",
+    "source": "https://files.rcsb.org/download/1NZZ.pdb",
+    "sha256": "a3b9c2f85474cc45782a4c5b4a1b9898128aed0117a12514838115a380e25e94",
+    "archive": "aldh5a1_qm_baseline_public.tgz"
+  },
+  {
+    "pdb_id": "1O00",
+    "filename": "structures/1O00.pdb",
+    "source": "https://files.rcsb.org/download/1O00.pdb",
+    "sha256": "7a99ffd35c4af00fa4a3cf72770d736833772d8372c89b6488ec4ff8780542a7",
+    "archive": "aldh5a1_qm_baseline_public.tgz"
+  },
+  {
+    "pdb_id": "1O01",
+    "filename": "structures/1O01.pdb",
+    "source": "https://files.rcsb.org/download/1O01.pdb",
+    "sha256": "f855d2158cb2b0c4e16b4a9d171789206182e072a50940da70beb44b11bae205",
+    "archive": "aldh5a1_qm_baseline_public.tgz"
+  },
+  {
+    "pdb_id": "1O02",
+    "filename": "structures/1O02.pdb",
+    "source": "https://files.rcsb.org/download/1O02.pdb",
+    "sha256": "89766c0d9bb7477004fcc339c94345b722f7e17fd61ae787c6fcd2bc5f8c08af",
+    "archive": "aldh5a1_qm_baseline_public.tgz"
+  },
+  {
+    "pdb_id": "1O04",
+    "filename": "structures/1O04.pdb",
+    "source": "https://files.rcsb.org/download/1O04.pdb",
+    "sha256": "e623c2527243a0eb72ac2e4dfa3be9df03964cf5e93d69b478ab55496fa6bdb3",
+    "archive": "aldh5a1_qm_baseline_public.tgz"
+  },
+  {
+    "pdb_id": "1O05",
+    "filename": "structures/1O05.pdb",
+    "source": "https://files.rcsb.org/download/1O05.pdb",
+    "sha256": "e6da44be0089db6ac7eda560e40cc2f00684eef0f797de1a0780131d9a668cc3",
+    "archive": "aldh5a1_qm_baseline_public.tgz"
+  },
+  {
+    "pdb_id": "2W8N",
+    "filename": "structures/2W8N.pdb",
+    "source": "https://files.rcsb.org/download/2W8N.pdb",
+    "sha256": "920dc26aada7d92d1d23642123e9dd00bdf3665f6a9ad169993f0b43b831e61a",
+    "archive": "aldh5a1_qm_baseline_public.tgz"
+  },
+  {
+    "pdb_id": "2W8O",
+    "filename": "structures/2W8O.pdb",
+    "source": "https://files.rcsb.org/download/2W8O.pdb",
+    "sha256": "e272544b73e98357d0ba3e20cbf17887eca46a5964cb8605a3317905f77fe54a",
+    "archive": "aldh5a1_qm_baseline_public.tgz"
+  },
+  {
+    "pdb_id": "2W8P",
+    "filename": "structures/2W8P.pdb",
+    "source": "https://files.rcsb.org/download/2W8P.pdb",
+    "sha256": "90c81adc1f1decdbe1315d44892cdb2fb6f935463999c04aa551473d543fafa0",
+    "archive": "aldh5a1_qm_baseline_public.tgz"
+  },
+  {
+    "pdb_id": "2W8Q",
+    "filename": "structures/2W8Q.pdb",
+    "source": "https://files.rcsb.org/download/2W8Q.pdb",
+    "sha256": "73616ee6316aa987928c051bffca34bb3260457ea6cc2d644c8d68f94016eb1f",
+    "archive": "aldh5a1_qm_baseline_public.tgz"
+  },
+  {
+    "pdb_id": "2W8R",
+    "filename": "structures/2W8R.pdb",
+    "source": "https://files.rcsb.org/download/2W8R.pdb",
+    "sha256": "ee9d98337788af3c9fc388475901eec075e3a00bfc332384b60a9762b0c9a77f",
+    "archive": "aldh5a1_qm_baseline_public.tgz"
+  }
+]

@@ -37,7 +37,7 @@ establish WT/H180Y/P182L equivalence.
 
 | Path | Contents |
 |---|---|
-| `structures/` | Experimental PDB anchors and explicitly modelled NAD placements |
+| `structures/` | PDB provenance/checksums and explicitly modelled NAD placements |
 | `qm/` | XYZ/JSON inputs, optimised geometries, Hessians, frequency output and parent scripts |
 | `child/` | Historical enal, redox and MD work packages, including failed/ambiguous attempts |
 | `results/` | Machine-readable baseline energies, profiles and status tables |

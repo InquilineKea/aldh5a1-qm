@@ -27,3 +27,9 @@ qm/queue.done
 qm/queue.txt
 reproduced-results/
 reproduced-qm/
+# Full structure snapshots and verbose run logs are in the Zenodo candidates.
+*.pdb
+!structures/NAD_from_*.pdb
+*.out
+!*.freq.out
+*.vdata_first

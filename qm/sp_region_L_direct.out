@@ -1,9 +1,0 @@
-WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
-overwrite output file: qm/sp_region_L_direct.json.aTHA_L.xyz.log
-qm/region/aTHA_L.xyz {'energy': -5566.413138130966, 'converged': True, 'method': 'b3lyp-d3bj/def2-svp', 'eps': 4, 'wall_s': 1616.685350894928, 'backend': 'gpu-host-df'}
-WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
-overwrite output file: qm/sp_region_L_direct.json.aHT.TS_L.xyz.log
-qm/region/aHT.TS_L.xyz {'energy': -5566.406375558716, 'converged': True, 'method': 'b3lyp-d3bj/def2-svp', 'eps': 4, 'wall_s': 1544.8503141403198, 'backend': 'gpu-host-df'}
-WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
-output file: qm/sp_region_L_direct.json.aHT.fwd_L.xyz.log
-qm/region/aHT.fwd_L.xyz {'energy': -5566.435309229537, 'converged': True, 'method': 'b3lyp-d3bj/def2-svp', 'eps': 4, 'wall_s': 1475.0542693138123, 'backend': 'gpu-host-df'}
