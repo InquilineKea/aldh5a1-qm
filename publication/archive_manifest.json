@@ -1,0 +1,44 @@
+{
+  "status": "local upload candidates; NOT deposited or DOI-assigned",
+  "repository": "https://github.com/InquilineKea/aldh5a1-qm",
+  "archives": [
+    {
+      "filename": "aldh5a1_qm_baseline_public.tgz",
+      "bytes": 69254449,
+      "sha256": "535b2cd355bb0f7d7562c1827d86f11263ab1dce194dde446da77827f5fa6627",
+      "files": 4701,
+      "source_archive": "aldh5a1_qm_core.tgz",
+      "source_sha256": "4c47a8d6f4c5a71aded3524202283cb560d6f4f8d359a0268e3fa4939f1e223e",
+      "excluded_or_replaced_members": [
+        "REPORT.md",
+        "evidence/network2024.txt",
+        "evidence/network2024.html",
+        "evidence/kim2009.xml",
+        "evidence/kim2009.html",
+        "evidence/kim2009.txt",
+        "logs/install.log",
+        "logs/mamba.log",
+        "prompts/head.txt",
+        "prompts/qm_tail.txt",
+        "prompts/acr.txt",
+        "prompts/hne.txt",
+        "prompts/md.txt"
+      ],
+      "optimized_xyz": 317,
+      "hessians": 87,
+      "trajectories": 0
+    },
+    {
+      "filename": "aldh5a1_md_baseline_public.tgz",
+      "bytes": 140508089,
+      "sha256": "cbe6ebe56d90d49e1d10d98bd1654f882b6b16028b340c9e99342e5abceb5b89",
+      "files": 142,
+      "source_archive": "aldh5a1_md.tgz",
+      "source_sha256": "342ff5e2e852dc98b4c8c0a22255fbde39ff80f548db2b29e6eb4a62ee939ad1",
+      "excluded_or_replaced_members": [],
+      "optimized_xyz": 0,
+      "hessians": 0,
+      "trajectories": 7
+    }
+  ]
+}

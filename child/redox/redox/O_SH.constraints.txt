@@ -1,0 +1,9 @@
+$freeze
+xyz 1
+xyz 2
+xyz 6
+xyz 17
+xyz 18
+xyz 24
+xyz 33
+xyz 34

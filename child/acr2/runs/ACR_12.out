@@ -1,0 +1,12 @@
+SCAN runs/ACR_12 3.660 -1732.27003206    0.00 conv True
+SCAN runs/ACR_12 3.410 -1732.26902271    0.63 conv True
+SCAN runs/ACR_12 3.160 -1732.27029640   -0.17 conv True
+SCAN runs/ACR_12 2.910 -1732.26947116    0.35 conv True
+SCAN runs/ACR_12 2.660 -1732.26867086    0.85 conv True
+SCAN runs/ACR_12 2.510 -1732.26800936    1.27 conv True
+SCAN runs/ACR_12 2.360 -1732.26669489    2.09 conv True
+SCAN runs/ACR_12 2.210 -1732.26532877    2.95 conv True
+SCAN runs/ACR_12 2.060 -1732.26359800    4.04 conv True
+SCAN runs/ACR_12 1.910 -1732.25979594    6.42 conv True
+SCAN runs/ACR_12 1.900 -1732.25941997    6.66 conv True
+NO INTERIOR MAXIMUM along scan; stopping

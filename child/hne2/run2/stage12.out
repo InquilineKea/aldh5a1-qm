@@ -1,0 +1,9 @@
+stage 0 sc hc oc 3.4 3.0 2.95 E -113.065401104403
+stage 1 sc hc oc 3.2 2.9 2.95 E -113.062109891857
+stage 2 sc hc oc 3.0 2.8 2.9 E -113.055928126921
+Traceback (most recent call last):
+  File "/home/ubuntu/repos/aldh5a1/xtb_stage.py", line 22, in <module>
+    at,e=xtbtools.xtb(at,meta['charge'],frozen,f'{tag}.stage{k}',cons=cons,fc=1.0)
+  File "/home/ubuntu/repos/aldh5a1/qm/xtbtools.py", line 19, in xtb
+    if not e: raise RuntimeError('xtb failed '+d)
+RuntimeError: xtb failed /home/ubuntu/repos/aldh5a1/run2/ADD12.stage3.xtb

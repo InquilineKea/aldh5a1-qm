@@ -1,0 +1,689 @@
+geometric-optimize called with the following command line:
+qm/run_opt.py qm/hyd/dft/CHY.fwd0.xyz qm/hyd/dft/CHY.fwd
+
+                                        [91m())))))))))))))))/[0m                     
+                                    [91m())))))))))))))))))))))))),[0m                
+                                [91m*)))))))))))))))))))))))))))))))))[0m             
+                        [94m#,[0m    [91m()))))))))/[0m                [91m.)))))))))),[0m          
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m.))))))))*[0m        
+                      [94m*%%%%%%,[0m  [91m))[0m              [93m..[0m              [91m,))))))).[0m      
+                        [94m*%%%%%%,[0m         [93m***************/.[0m        [91m.)))))))[0m     
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m/*********************.[0m       [91m)))))))[0m    
+              [94m.%%%%%%#[0m      [94m*%%%%%%,[0m  [93m*******/,[0m     [93m**********,[0m      [91m.))))))[0m   
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**[0m              [93m********[0m      [91m.))))))[0m  
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m,******[0m      [91m/)))))[0m  
+        [94m%%%%%%[0m      [94m.%%%%%%#[0m      [94m*%%%%%%,[0m    [92m,/////.[0m       [93m******[0m      [91m))))))[0m 
+      [94m#%[0m      [94m%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////,[0m      [93m*****/[0m     [91m,)))))[0m 
+    [94m#%%[0m  [94m%%%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+  [94m#%%%%.[0m      [94m%%%%%#[0m      [94m/%%%%%%*[0m      [94m#%%%%%%[0m   [92m/////)[0m     [93m******[0m      [91m))))),[0m
+    [94m#%%%%##%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+      [94m##[0m     [94m%%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////.[0m      [93m*****/[0m     [91m,)))))[0m 
+        [94m#%%%%#[0m      [94m/%%%%%%/[0m      [94m(%%%%%%[0m      [92m/)/)//[0m       [93m******[0m      [91m))))))[0m 
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m*******[0m      [91m))))))[0m  
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**.[0m             [93m/*******[0m      [91m.))))))[0m  
+              [94m*%%%%%%/[0m      [94m(%%%%%%[0m   [93m********/*..,*/*********[0m       [91m*))))))[0m   
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m*********************/[0m        [91m)))))))[0m    
+                        [94m*%%%%%%,[0m         [93m,**************/[0m         [91m,))))))/[0m     
+                      [94m(%%%%%%[0m   [91m()[0m                              [91m))))))))[0m       
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m,)))))))),[0m        
+                        [94m#,[0m    [91m())))))))))[0m                [91m,)))))))))).[0m          
+                                 [91m()))))))))))))))))))))))))))))))/[0m             
+                                    [91m())))))))))))))))))))))))).[0m                
+                                         [91m())))))))))))))),[0m                     
+
+-=# [1;94m geomeTRIC started. Version: 1.1.1 [0m #=-
+Current date and time: 2026-12-23 12:59:50
+#========================================================#
+#| [92m    Arguments passed to driver run_optimizer():     [0m |#
+#========================================================#
+constraints               qm/hyd/dft/CHY.fwd.constraints.txt 
+convergence_set           GAU_LOOSE 
+customengine              <pyscf.geomopt.geometric_solver.PySCFEngine object at 0x74ed54dc7700> 
+enforce                   0.0 
+input                     /tmp/tmpm7kmipnq/d2cefb18-d954-450b-9a9d-3aa81afcc73d 
+logIni                    /home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/pyscf/geomopt/log.ini 
+maxiter                   200 
+prefix                    qm/hyd/dft/CHY.fwd 
+----------------------------------------------------------
+Custom engine selected.
+$freeze
+xyz 1
+xyz 2
+xyz 6
+xyz 8
+xyz 16
+xyz 20
+xyz 23
+xyz 29
+xyz 45
+Bonds will be generated from interatomic distances less than 1.20 times sum of covalent radii
+135 internal coordinates being used (instead of 135 Cartesians)
+Internal coordinate system (atoms numbered from 1):
+Cartesian-X 1
+Cartesian-Y 1
+Cartesian-Z 1
+Cartesian-X 2
+Cartesian-Y 2
+Cartesian-Z 2
+Cartesian-X 6
+Cartesian-Y 6
+Cartesian-Z 6
+Cartesian-X 8
+Cartesian-Y 8
+Cartesian-Z 8
+Cartesian-X 16
+Cartesian-Y 16
+Cartesian-Z 16
+Cartesian-X 20
+Cartesian-Y 20
+Cartesian-Z 20
+Cartesian-X 23
+Cartesian-Y 23
+Cartesian-Z 23
+Cartesian-X 29
+Cartesian-Y 29
+Cartesian-Z 29
+Cartesian-X 45
+Cartesian-Y 45
+Cartesian-Z 45
+Distance 1-2
+Distance 1-3
+Distance 1-4
+Distance 4-5
+Distance 4-6
+Distance 6-7
+Distance 6-8
+Distance 6-9
+Distance 9-10
+Distance 9-11
+Distance 9-12
+Distance 12-38
+Distance 13-14
+Distance 13-15
+Distance 13-16
+Distance 13-17
+Distance 16-43
+Distance 16-44
+Distance 16-45
+Distance 17-18
+Distance 17-19
+Distance 20-21
+Distance 20-22
+Distance 20-23
+Distance 20-24
+Distance 24-25
+Distance 24-26
+Distance 26-27
+Distance 26-28
+Distance 29-30
+Distance 29-31
+Distance 29-32
+Distance 32-33
+Distance 32-34
+Distance 32-35
+Distance 35-36
+Distance 35-37
+Distance 35-38
+Distance 38-39
+Distance 40-41
+Distance 40-42
+Angle 2-1-4
+Angle 3-1-4
+Angle 1-4-6
+Angle 5-4-6
+Angle 4-6-7
+Angle 4-6-8
+Angle 4-6-9
+Angle 7-6-8
+Angle 7-6-9
+Angle 8-6-9
+Angle 6-9-10
+Angle 6-9-11
+Angle 6-9-12
+Angle 10-9-11
+Angle 10-9-12
+Angle 11-9-12
+Angle 9-12-38
+Angle 14-13-15
+Angle 14-13-16
+Angle 14-13-17
+Angle 15-13-16
+Angle 15-13-17
+Angle 16-13-17
+Angle 13-16-43
+Angle 13-16-44
+Angle 13-16-45
+Angle 43-16-44
+Angle 43-16-45
+Angle 44-16-45
+Angle 13-17-19
+Angle 18-17-19
+Angle 21-20-22
+Angle 21-20-23
+Angle 21-20-24
+Angle 22-20-23
+Angle 22-20-24
+Angle 23-20-24
+Angle 20-24-26
+Angle 25-24-26
+Angle 24-26-28
+Angle 27-26-28
+Angle 30-29-32
+Angle 31-29-32
+Angle 29-32-33
+Angle 29-32-34
+Angle 29-32-35
+Angle 33-32-34
+Angle 33-32-35
+Angle 34-32-35
+Angle 32-35-36
+Angle 32-35-37
+Angle 32-35-38
+Angle 36-35-37
+Angle 36-35-38
+Angle 37-35-38
+Angle 12-38-39
+Angle 35-38-39
+Angle 41-40-42
+Out-of-Plane 1-2-3-4
+Out-of-Plane 4-1-5-6
+Out-of-Plane 17-13-18-19
+Out-of-Plane 24-20-25-26
+Out-of-Plane 26-24-27-28
+Out-of-Plane 29-30-31-32
+Out-of-Plane 38-12-35-39
+Dihedral 2-1-4-5
+Dihedral 2-1-4-6
+Dihedral 3-1-4-5
+Dihedral 3-1-4-6
+Dihedral 1-4-6-7
+Dihedral 1-4-6-8
+Dihedral 1-4-6-9
+Dihedral 5-4-6-7
+Dihedral 5-4-6-8
+Dihedral 5-4-6-9
+Dihedral 4-6-9-10
+Dihedral 4-6-9-11
+Dihedral 4-6-9-12
+Dihedral 7-6-9-10
+Dihedral 7-6-9-11
+Dihedral 7-6-9-12
+Dihedral 8-6-9-10
+Dihedral 8-6-9-11
+Dihedral 8-6-9-12
+Dihedral 6-9-12-38
+Dihedral 10-9-12-38
+Dihedral 11-9-12-38
+Dihedral 9-12-38-35
+Dihedral 9-12-38-39
+Dihedral 14-13-16-43
+Dihedral 14-13-16-44
+Dihedral 14-13-16-45
+Dihedral 15-13-16-43
+Dihedral 15-13-16-44
+Dihedral 15-13-16-45
+Dihedral 17-13-16-43
+Dihedral 17-13-16-44
+Dihedral 17-13-16-45
+Dihedral 14-13-17-18
+Dihedral 14-13-17-19
+Dihedral 15-13-17-18
+Dihedral 15-13-17-19
+Dihedral 16-13-17-18
+Dihedral 16-13-17-19
+Dihedral 21-20-24-25
+Dihedral 21-20-24-26
+Dihedral 22-20-24-25
+Dihedral 22-20-24-26
+Dihedral 23-20-24-25
+Dihedral 23-20-24-26
+Dihedral 20-24-26-27
+Dihedral 20-24-26-28
+Dihedral 25-24-26-27
+Dihedral 25-24-26-28
+Dihedral 30-29-32-33
+Dihedral 30-29-32-34
+Dihedral 30-29-32-35
+Dihedral 31-29-32-33
+Dihedral 31-29-32-34
+Dihedral 31-29-32-35
+Dihedral 29-32-35-36
+Dihedral 29-32-35-37
+Dihedral 29-32-35-38
+Dihedral 33-32-35-36
+Dihedral 33-32-35-37
+Dihedral 33-32-35-38
+Dihedral 34-32-35-36
+Dihedral 34-32-35-37
+Dihedral 34-32-35-38
+Dihedral 32-35-38-12
+Dihedral 32-35-38-39
+Dihedral 36-35-38-12
+Dihedral 36-35-38-39
+Dihedral 37-35-38-12
+Dihedral 37-35-38-39
+Translation-X 1-12,29-39
+Translation-X 13-19,43-45
+Translation-X 20-28
+Translation-X 40-42
+Translation-Y 1-12,29-39
+Translation-Y 13-19,43-45
+Translation-Y 20-28
+Translation-Y 40-42
+Translation-Z 1-12,29-39
+Translation-Z 13-19,43-45
+Translation-Z 20-28
+Translation-Z 40-42
+Rotation-A 1-12,29-39
+Rotation-A 13-19,43-45
+Rotation-A 20-28
+Rotation-A 40-42
+Rotation-B 1-12,29-39
+Rotation-B 13-19,43-45
+Rotation-B 20-28
+Rotation-B 40-42
+Rotation-C 1-12,29-39
+Rotation-C 13-19,43-45
+Rotation-C 20-28
+Rotation-C 40-42
+<class 'geometric.internal.CartesianX'> : 9
+<class 'geometric.internal.CartesianY'> : 9
+<class 'geometric.internal.CartesianZ'> : 9
+<class 'geometric.internal.Distance'> : 41
+<class 'geometric.internal.Angle'> : 58
+<class 'geometric.internal.OutOfPlane'> : 7
+<class 'geometric.internal.Dihedral'> : 70
+<class 'geometric.internal.TranslationX'> : 4
+<class 'geometric.internal.TranslationY'> : 4
+<class 'geometric.internal.TranslationZ'> : 4
+<class 'geometric.internal.RotationA'> : 4
+<class 'geometric.internal.RotationB'> : 4
+<class 'geometric.internal.RotationC'> : 4
+Constraint                         Current      Target       Diff.
+Cartesian-X 1                     22.82093    22.82093     0.00000
+Cartesian-Y 1                    -43.28496   -43.28496     0.00000
+Cartesian-Z 1                    -69.89704   -69.89704     0.00000
+Cartesian-X 2                     22.62790    22.62790     0.00000
+Cartesian-Y 2                    -42.54769   -42.54769     0.00000
+Cartesian-Z 2                    -69.11773   -69.11773     0.00000
+Cartesian-X 6                     22.94999    22.94999     0.00000
+Cartesian-Y 6                    -45.62810   -45.62810     0.00000
+Cartesian-Z 6                    -70.61380   -70.61380     0.00000
+Cartesian-X 8                     22.17212    22.17212     0.00000
+Cartesian-Y 8                    -45.64434   -45.64434     0.00000
+Cartesian-Z 8                    -71.37733   -71.37733     0.00000
+Cartesian-X 16                    21.48099    21.48099     0.00000
+Cartesian-Y 16                   -53.09430   -53.09430     0.00000
+Cartesian-Z 16                   -66.47910   -66.47910     0.00000
+Cartesian-X 20                    23.73279    23.73279     0.00000
+Cartesian-Y 20                   -42.70128   -42.70128     0.00000
+Cartesian-Z 20                   -64.01970   -64.01970     0.00000
+Cartesian-X 23                    23.87319    23.87319     0.00000
+Cartesian-Y 23                   -42.23884   -42.23884     0.00000
+Cartesian-Z 23                   -63.04269   -63.04269     0.00000
+Cartesian-X 29                    17.65772    17.65772     0.00000
+Cartesian-Y 29                   -45.04568   -45.04568     0.00000
+Cartesian-Z 29                   -66.85248   -66.85248     0.00000
+Cartesian-X 45                    22.23401    22.23401     0.00000
+Cartesian-Y 45                   -53.73345   -53.73345     0.00000
+Cartesian-Z 45                   -66.93896   -66.93896     0.00000
+> ===== Optimization Info: ====
+> Job type: Energy minimization
+> Maximum number of optimization cycles: 200
+> Initial / maximum trust radius (Angstrom): 0.100 / 0.300
+> Convergence Criteria:
+> Will converge when all 5 criteria are reached:
+>  |Delta-E| < 1.00e-06
+>  RMS-Ortho-Grad < 1.70e-03
+>  Max-Ortho-Grad < 2.50e-03
+>  RMS-Disp  < 6.70e-03
+>  Max-Disp  < 1.00e-02
+> 
+> Constraints are requested. The following criterion is added:
+>  Max Constraint Violation (in Angstroms/degrees) < 1.00e-02 
+> === End Optimization Info ===
+WARN: Mole.unit (angstrom) is changed to Bohr
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    0 : Gradient = 1.190e-02/5.712e-02 (rms/max) Energy = -1579.3884097213
+Hessian Eigenvalues: 2.30084e-02 2.30673e-02 2.31521e-02 ... 8.82490e-01 8.87185e-01 9.16059e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    1 : Displace = [0m1.090e-01[0m/[0m3.571e-01[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m9.701e-03[0m/[0m3.364e-02[0m (rms/max) E (change) = -1579.3935069428 ([0m-5.097e-03[0m) Quality = [0m0.340[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 6                     22.94830    22.94999    -0.00169
+Cartesian-X 29                    17.65927    17.65772     0.00155
+Cartesian-Z 29                   -66.85372   -66.85248    -0.00124
+Hessian Eigenvalues: 2.25109e-02 2.30107e-02 2.30676e-02 ... 8.82478e-01 9.15999e-01 9.35381e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    2 : Displace = [0m9.698e-02[0m/[0m2.469e-01[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m9.874e-03[0m/[0m3.175e-02[0m (rms/max) E (change) = -1579.3975338491 ([0m-4.027e-03[0m) Quality = [0m0.388[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 1                     22.82323    22.82093     0.00231
+Cartesian-X 2                     22.62907    22.62790     0.00117
+Cartesian-X 6                     22.94419    22.94999    -0.00580
+Cartesian-Z 6                    -70.61189   -70.61380     0.00191
+Cartesian-X 8                     22.16883    22.17212    -0.00329
+Cartesian-Y 8                    -45.64190   -45.64434     0.00244
+Cartesian-Z 8                    -71.37582   -71.37733     0.00151
+Cartesian-X 29                    17.66084    17.65772     0.00311
+Cartesian-Z 29                   -66.85870   -66.85248    -0.00622
+Hessian Eigenvalues: 1.96547e-02 2.30230e-02 2.30694e-02 ... 8.82336e-01 9.15908e-01 9.36160e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    3 : Displace = [0m1.008e-01[0m/[0m2.374e-01[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m7.656e-03[0m/[0m2.192e-02[0m (rms/max) E (change) = -1579.4014008460 ([0m-3.867e-03[0m) Quality = [0m0.430[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 6                     22.94816    22.94999    -0.00183
+Cartesian-Y 6                    -45.63044   -45.62810    -0.00234
+Cartesian-Z 6                    -70.61256   -70.61380     0.00124
+Cartesian-X 8                     22.17369    22.17212     0.00157
+Cartesian-Y 8                    -45.64540   -45.64434    -0.00106
+Cartesian-X 29                    17.65621    17.65772    -0.00151
+Cartesian-Y 29                   -45.04924   -45.04568    -0.00356
+Cartesian-Z 29                   -66.84895   -66.85248     0.00353
+Hessian Eigenvalues: 1.88605e-02 2.30253e-02 2.30695e-02 ... 8.82152e-01 9.16033e-01 9.38812e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    4 : Displace = [0m6.961e-02[0m/[0m1.786e-01[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m4.513e-03[0m/[0m1.249e-02[0m (rms/max) E (change) = -1579.4047343384 ([0m-3.333e-03[0m) Quality = [0m0.540[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 6                     22.94885    22.94999    -0.00115
+Cartesian-Z 6                    -70.61493   -70.61380    -0.00114
+Cartesian-Y 29                   -45.04429   -45.04568     0.00139
+Cartesian-Z 29                   -66.85397   -66.85248    -0.00150
+Hessian Eigenvalues: 1.81264e-02 2.29491e-02 2.30287e-02 ... 8.82233e-01 9.16105e-01 9.29319e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    5 : Displace = [0m7.343e-02[0m/[0m2.994e-01[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m7.272e-03[0m/[0m2.004e-02[0m (rms/max) E (change) = -1579.4029586560 ([91m+1.776e-03[0m) Quality = [91m-0.410[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 6                     22.94785    22.94999    -0.00215
+Cartesian-X 29                    17.65960    17.65772     0.00188
+Cartesian-Y 29                   -45.04360   -45.04568     0.00208
+Cartesian-Z 29                   -66.85400   -66.85248    -0.00152
+Hessian Eigenvalues: 1.62018e-02 2.29343e-02 2.30528e-02 ... 8.84085e-01 9.16077e-01 9.76182e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    6 : Displace = [0m3.512e-02[0m/[0m1.374e-01[0m (rms/max) Trust = 3.671e-02 ([91m-[0m) Grad_T = [0m1.840e-03[0m/[0m5.929e-03[0m (rms/max) E (change) = -1579.4072818513 ([0m-4.323e-03[0m) Quality = [0m0.874[0m
+Hessian Eigenvalues: 1.62504e-02 2.29406e-02 2.30525e-02 ... 8.88821e-01 9.16164e-01 9.56829e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    7 : Displace = [0m4.269e-02[0m/[0m1.694e-01[0m (rms/max) Trust = 5.192e-02 ([92m+[0m) Grad_T = [0m1.991e-03[0m/[0m5.866e-03[0m (rms/max) E (change) = -1579.4081940523 ([0m-9.122e-04[0m) Quality = [0m0.741[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 29                    17.65659    17.65772    -0.00113
+Cartesian-Y 29                   -45.04728   -45.04568    -0.00160
+Cartesian-Z 29                   -66.85115   -66.85248     0.00133
+Hessian Eigenvalues: 1.25615e-02 2.28004e-02 2.30462e-02 ... 8.89729e-01 9.16144e-01 9.60886e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    8 : Displace = [0m2.142e-02[0m/[0m6.825e-02[0m (rms/max) Trust = 5.192e-02 (=) Grad_T = [92m1.460e-03[0m/[0m3.258e-03[0m (rms/max) E (change) = -1579.4089949406 ([0m-8.009e-04[0m) Quality = [0m1.232[0m
+Hessian Eigenvalues: 5.77288e-03 2.22630e-02 2.30459e-02 ... 9.16119e-01 9.22594e-01 9.60528e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    9 : Displace = [0m4.972e-02[0m/[0m1.643e-01[0m (rms/max) Trust = 7.343e-02 ([92m+[0m) Grad_T = [0m2.689e-03[0m/[0m7.464e-03[0m (rms/max) E (change) = -1579.4095476530 ([0m-5.527e-04[0m) Quality = [0m0.560[0m
+Hessian Eigenvalues: 3.96598e-03 2.14764e-02 2.30435e-02 ... 9.15849e-01 9.17623e-01 9.91834e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   10 : Displace = [0m3.018e-02[0m/[0m8.763e-02[0m (rms/max) Trust = 7.343e-02 (=) Grad_T = [0m2.058e-03[0m/[0m5.731e-03[0m (rms/max) E (change) = -1579.4101734225 ([0m-6.258e-04[0m) Quality = [0m0.839[0m
+Hessian Eigenvalues: 3.75609e-03 1.98355e-02 2.30459e-02 ... 9.16126e-01 9.64687e-01 1.11435e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   11 : Displace = [0m2.036e-02[0m/[0m7.783e-02[0m (rms/max) Trust = 1.038e-01 ([92m+[0m) Grad_T = [92m1.200e-03[0m/[0m3.070e-03[0m (rms/max) E (change) = -1579.4106701967 ([0m-4.968e-04[0m) Quality = [0m1.045[0m
+Hessian Eigenvalues: 3.42751e-03 1.54032e-02 2.26862e-02 ... 9.16129e-01 9.93589e-01 1.09499e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   12 : Displace = [0m2.142e-02[0m/[0m5.029e-02[0m (rms/max) Trust = 1.469e-01 ([92m+[0m) Grad_T = [92m1.102e-03[0m/[0m3.985e-03[0m (rms/max) E (change) = -1579.4110071454 ([0m-3.369e-04[0m) Quality = [0m1.212[0m
+Hessian Eigenvalues: 2.48098e-03 1.02298e-02 2.26882e-02 ... 9.16124e-01 1.00684e+00 1.07673e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   13 : Displace = [0m3.643e-02[0m/[0m7.772e-02[0m (rms/max) Trust = 2.077e-01 ([92m+[0m) Grad_T = [92m1.099e-03[0m/[0m3.511e-03[0m (rms/max) E (change) = -1579.4113220395 ([0m-3.149e-04[0m) Quality = [0m1.152[0m
+Hessian Eigenvalues: 2.08344e-03 7.37775e-03 2.28867e-02 ... 9.16210e-01 1.02840e+00 1.11550e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   14 : Displace = [0m2.630e-02[0m/[0m5.350e-02[0m (rms/max) Trust = 2.937e-01 ([92m+[0m) Grad_T = [92m7.524e-04[0m/[92m1.598e-03[0m (rms/max) E (change) = -1579.4115279496 ([0m-2.059e-04[0m) Quality = [0m1.202[0m
+Hessian Eigenvalues: 1.96287e-03 5.04991e-03 2.26616e-02 ... 9.16683e-01 1.00569e+00 1.03467e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   15 : Displace = [0m2.347e-02[0m/[0m5.390e-02[0m (rms/max) Trust = 3.000e-01 ([92m+[0m) Grad_T = [92m5.711e-04[0m/[92m1.241e-03[0m (rms/max) E (change) = -1579.4116860452 ([0m-1.581e-04[0m) Quality = [0m1.147[0m
+Hessian Eigenvalues: 1.84036e-03 4.07689e-03 2.00468e-02 ... 9.16586e-01 1.01172e+00 1.08557e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   16 : Displace = [0m1.803e-02[0m/[0m4.429e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m6.632e-04[0m/[92m1.877e-03[0m (rms/max) E (change) = -1579.4117679635 ([0m-8.192e-05[0m) Quality = [0m0.960[0m
+Hessian Eigenvalues: 1.82146e-03 3.74560e-03 1.43947e-02 ... 9.16586e-01 1.05094e+00 1.05693e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   17 : Displace = [0m9.647e-03[0m/[0m2.977e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m4.725e-04[0m/[92m1.152e-03[0m (rms/max) E (change) = -1579.4118572107 ([0m-8.925e-05[0m) Quality = [0m1.723[0m
+Hessian Eigenvalues: 1.52766e-03 2.88586e-03 7.12631e-03 ... 9.30350e-01 1.00299e+00 1.08941e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   18 : Displace = [0m3.695e-02[0m/[0m1.108e-01[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m7.297e-04[0m/[92m1.754e-03[0m (rms/max) E (change) = -1579.4120544491 ([0m-1.972e-04[0m) Quality = [0m1.253[0m
+Hessian Eigenvalues: 1.25858e-03 2.47427e-03 6.16216e-03 ... 9.35659e-01 1.00164e+00 1.13659e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   19 : Displace = [0m2.491e-02[0m/[0m7.844e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m6.930e-04[0m/[92m1.530e-03[0m (rms/max) E (change) = -1579.4121692388 ([0m-1.148e-04[0m) Quality = [0m1.389[0m
+Hessian Eigenvalues: 9.86163e-04 2.24203e-03 5.74461e-03 ... 9.28106e-01 1.00427e+00 1.07238e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   20 : Displace = [0m3.106e-02[0m/[0m1.034e-01[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m5.071e-04[0m/[92m1.547e-03[0m (rms/max) E (change) = -1579.4122866395 ([0m-1.174e-04[0m) Quality = [0m1.268[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 16                    21.48227    21.48099     0.00129
+Cartesian-Y 16                   -53.09316   -53.09430     0.00114
+Cartesian-Z 16                   -66.48035   -66.47910    -0.00125
+Cartesian-Z 45                   -66.94030   -66.93896    -0.00134
+Hessian Eigenvalues: 8.91927e-04 2.28957e-03 5.47715e-03 ... 9.26189e-01 1.00387e+00 1.03223e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   21 : Displace = [0m1.954e-02[0m/[0m6.354e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m4.563e-04[0m/[92m1.478e-03[0m (rms/max) E (change) = -1579.4123676792 ([0m-8.104e-05[0m) Quality = [0m1.287[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 16                    21.48237    21.48099     0.00138
+Cartesian-Y 16                   -53.09311   -53.09430     0.00118
+Cartesian-Z 16                   -66.48029   -66.47910    -0.00119
+Cartesian-Z 45                   -66.94019   -66.93896    -0.00122
+Hessian Eigenvalues: 8.11244e-04 2.26342e-03 5.37933e-03 ... 9.34072e-01 1.00334e+00 1.04824e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   22 : Displace = [0m1.606e-02[0m/[0m5.380e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m4.467e-04[0m/[92m1.017e-03[0m (rms/max) E (change) = -1579.4124259160 ([0m-5.824e-05[0m) Quality = [0m1.530[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 16                    21.48230    21.48099     0.00132
+Cartesian-Y 16                   -53.09315   -53.09430     0.00114
+Cartesian-Z 16                   -66.48023   -66.47910    -0.00113
+Cartesian-Z 45                   -66.94006   -66.93896    -0.00110
+Hessian Eigenvalues: 6.80980e-04 2.21221e-03 4.48011e-03 ... 9.29555e-01 1.00375e+00 1.06789e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   23 : Displace = [0m2.754e-02[0m/[0m9.055e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m4.083e-04[0m/[92m9.598e-04[0m (rms/max) E (change) = -1579.4124950609 ([0m-6.914e-05[0m) Quality = [0m1.278[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 16                    21.48287    21.48099     0.00188
+Cartesian-Y 16                   -53.09269   -53.09430     0.00161
+Cartesian-Z 16                   -66.48068   -66.47910    -0.00158
+Cartesian-Z 45                   -66.94091   -66.93896    -0.00195
+Hessian Eigenvalues: 6.65132e-04 2.05580e-03 3.49311e-03 ... 9.27733e-01 1.01004e+00 1.05730e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   24 : Displace = [0m1.803e-02[0m/[0m5.772e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m3.233e-04[0m/[92m8.822e-04[0m (rms/max) E (change) = -1579.4125297430 ([0m-3.468e-05[0m) Quality = [0m1.154[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 16                    21.48267    21.48099     0.00168
+Cartesian-Y 16                   -53.09276   -53.09430     0.00154
+Cartesian-Z 16                   -66.48067   -66.47910    -0.00157
+Cartesian-Z 45                   -66.94048   -66.93896    -0.00152
+Hessian Eigenvalues: 6.45603e-04 1.91992e-03 3.48238e-03 ... 9.30731e-01 9.96811e-01 1.05768e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   25 : Displace = [0m9.461e-03[0m/[0m2.665e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m2.207e-04[0m/[92m6.128e-04[0m (rms/max) E (change) = -1579.4125475917 ([0m-1.785e-05[0m) Quality = [0m1.471[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 16                    21.48216    21.48099     0.00117
+Cartesian-Y 16                   -53.09312   -53.09430     0.00117
+Cartesian-Z 16                   -66.48033   -66.47910    -0.00122
+Hessian Eigenvalues: 6.22104e-04 1.94979e-03 3.38403e-03 ... 9.30277e-01 9.90665e-01 1.07629e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   26 : Displace = [0m1.035e-02[0m/[0m3.134e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m2.331e-04[0m/[92m6.575e-04[0m (rms/max) E (change) = -1579.4125613720 ([0m-1.378e-05[0m) Quality = [0m1.077[0m
+Constraint                         Current      Target       Diff.
+Cartesian-Y 16                   -53.09328   -53.09430     0.00102
+Cartesian-Z 16                   -66.48022   -66.47910    -0.00112
+Hessian Eigenvalues: 6.11051e-04 1.89802e-03 3.37391e-03 ... 9.32378e-01 9.87567e-01 1.07506e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   27 : Displace = [0m9.511e-03[0m/[0m2.470e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m2.714e-04[0m/[92m7.667e-04[0m (rms/max) E (change) = -1579.4125710030 ([0m-9.631e-06[0m) Quality = [0m0.960[0m
+Hessian Eigenvalues: 5.12900e-04 2.07313e-03 3.18086e-03 ... 9.33004e-01 9.83887e-01 1.04927e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   28 : Displace = [0m2.025e-02[0m/[0m5.956e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m3.505e-04[0m/[92m1.225e-03[0m (rms/max) E (change) = -1579.4125823732 ([0m-1.137e-05[0m) Quality = [0m0.748[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 16                    21.48225    21.48099     0.00126
+Cartesian-Y 16                   -53.09317   -53.09430     0.00113
+Cartesian-Z 16                   -66.48039   -66.47910    -0.00129
+Cartesian-Z 45                   -66.94036   -66.93896    -0.00139
+Hessian Eigenvalues: 6.62342e-04 2.13379e-03 2.50235e-03 ... 9.32257e-01 9.88849e-01 1.04099e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   29 : Displace = [0m1.442e-02[0m/[0m3.661e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m3.168e-04[0m/[92m9.084e-04[0m (rms/max) E (change) = -1579.4126002042 ([0m-1.783e-05[0m) Quality = [0m0.821[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 16                    21.48202    21.48099     0.00103
+Hessian Eigenvalues: 5.06633e-04 2.16736e-03 2.91593e-03 ... 9.29121e-01 1.00164e+00 1.04745e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   30 : Displace = [0m2.140e-02[0m/[0m6.352e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m3.005e-04[0m/[92m9.202e-04[0m (rms/max) E (change) = -1579.4126222825 ([0m-2.208e-05[0m) Quality = [0m0.971[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 16                    21.48266    21.48099     0.00167
+Cartesian-Y 16                   -53.09326   -53.09430     0.00104
+Cartesian-Z 45                   -66.94068   -66.93896    -0.00172
+Hessian Eigenvalues: 5.36888e-04 2.21704e-03 3.01524e-03 ... 9.28803e-01 1.01639e+00 1.04404e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   31 : Displace = [0m8.407e-03[0m/[0m2.255e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m2.362e-04[0m/[92m6.682e-04[0m (rms/max) E (change) = -1579.4126506158 ([0m-2.833e-05[0m) Quality = [0m1.743[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 16                    21.48224    21.48099     0.00125
+Hessian Eigenvalues: 4.06751e-04 2.12490e-03 2.89534e-03 ... 9.31081e-01 1.00712e+00 1.04326e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   32 : Displace = [0m2.257e-02[0m/[0m6.241e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m3.360e-04[0m/[92m1.005e-03[0m (rms/max) E (change) = -1579.4126980881 ([0m-4.747e-05[0m) Quality = [0m1.461[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 16                    21.48258    21.48099     0.00159
+Cartesian-Z 45                   -66.94005   -66.93896    -0.00109
+Hessian Eigenvalues: 4.35481e-04 1.94914e-03 2.60007e-03 ... 9.33078e-01 1.00157e+00 1.05028e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   33 : Displace = [0m1.684e-02[0m/[0m4.885e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m3.464e-04[0m/[92m1.067e-03[0m (rms/max) E (change) = -1579.4127341448 ([0m-3.606e-05[0m) Quality = [0m1.437[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 16                    21.48217    21.48099     0.00118
+Hessian Eigenvalues: 4.21504e-04 1.54512e-03 2.44741e-03 ... 9.30299e-01 9.98968e-01 1.04950e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   34 : Displace = [0m1.436e-02[0m/[0m4.089e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m2.229e-04[0m/[92m6.273e-04[0m (rms/max) E (change) = -1579.4127640707 ([0m-2.993e-05[0m) Quality = [0m1.448[0m
+Hessian Eigenvalues: 3.65127e-04 1.23266e-03 2.49133e-03 ... 9.29894e-01 1.00316e+00 1.04102e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   35 : Displace = [0m1.712e-02[0m/[0m5.126e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m1.787e-04[0m/[92m4.132e-04[0m (rms/max) E (change) = -1579.4127840635 ([0m-1.999e-05[0m) Quality = [0m1.108[0m
+Hessian Eigenvalues: 6.12525e-04 9.60664e-04 2.46892e-03 ... 9.32584e-01 1.00641e+00 1.03980e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   36 : Displace = [0m1.569e-02[0m/[0m5.140e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m2.968e-04[0m/[92m8.186e-04[0m (rms/max) E (change) = -1579.4127998067 ([0m-1.574e-05[0m) Quality = [0m1.164[0m
+Constraint                         Current      Target       Diff.
+Cartesian-Z 16                   -66.47807   -66.47910     0.00103
+Cartesian-Z 45                   -66.93737   -66.93896     0.00159
+Hessian Eigenvalues: 8.18487e-04 1.30250e-03 2.54188e-03 ... 9.31151e-01 1.01830e+00 1.04848e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   37 : Displace = [92m4.884e-03[0m/[0m2.071e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m2.741e-04[0m/[92m8.501e-04[0m (rms/max) E (change) = -1579.4128210086 ([0m-2.120e-05[0m) Quality = [0m1.729[0m
+Hessian Eigenvalues: 7.70349e-04 1.28357e-03 2.54102e-03 ... 9.28886e-01 1.04081e+00 1.05384e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   38 : Displace = [0m2.066e-02[0m/[0m9.091e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m4.276e-04[0m/[92m1.238e-03[0m (rms/max) E (change) = -1579.4128893894 ([0m-6.838e-05[0m) Quality = [0m1.634[0m
+Hessian Eigenvalues: 5.28056e-04 1.13530e-03 1.69556e-03 ... 9.29511e-01 1.03921e+00 1.14179e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   39 : Displace = [0m6.248e-02[0m/[0m2.652e-01[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m1.034e-03[0m/[0m3.227e-03[0m (rms/max) E (change) = -1579.4130636439 ([0m-1.743e-04[0m) Quality = [0m1.743[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 16                    21.47947    21.48099    -0.00151
+Cartesian-Y 16                   -53.09603   -53.09430    -0.00173
+Cartesian-Z 16                   -66.47781   -66.47910     0.00129
+Cartesian-Z 45                   -66.93737   -66.93896     0.00159
+Hessian Eigenvalues: 2.34446e-04 9.86420e-04 1.59809e-03 ... 9.29560e-01 1.03849e+00 1.23149e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   40 : Displace = [0m1.580e-01[0m/[0m6.518e-01[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [0m2.441e-03[0m/[0m7.441e-03[0m (rms/max) E (change) = -1579.4128776032 ([91m+1.860e-04[0m) Quality = [91m-0.756[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 16                    21.47638    21.48099    -0.00460
+Cartesian-Y 16                   -53.09862   -53.09430    -0.00432
+Cartesian-Z 16                   -66.47651   -66.47910     0.00259
+Cartesian-X 23                    23.87177    23.87319    -0.00142
+Cartesian-Y 45                   -53.73503   -53.73345    -0.00158
+Cartesian-Z 45                   -66.93412   -66.93896     0.00484
+Hessian Eigenvalues: 5.84601e-04 1.54090e-03 1.71239e-03 ... 9.29617e-01 1.03808e+00 1.19659e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   41 : Displace = [0m7.885e-02[0m/[0m3.447e-01[0m (rms/max) Trust = 7.898e-02 ([91m-[0m) Grad_T = [92m1.486e-03[0m/[0m4.599e-03[0m (rms/max) E (change) = -1579.4134981417 ([0m-6.205e-04[0m) Quality = [0m0.733[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 16                    21.47900    21.48099    -0.00199
+Cartesian-Y 16                   -53.09586   -53.09430    -0.00156
+Cartesian-X 45                    22.23511    22.23401     0.00110
+Hessian Eigenvalues: 5.96055e-04 1.58708e-03 2.17875e-03 ... 9.29493e-01 1.03780e+00 1.11603e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   42 : Displace = [0m2.334e-02[0m/[0m8.062e-02[0m (rms/max) Trust = 7.898e-02 (=) Grad_T = [92m1.181e-03[0m/[0m3.982e-03[0m (rms/max) E (change) = -1579.4137795034 ([0m-2.814e-04[0m) Quality = [0m1.898[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 16                    21.47938    21.48099    -0.00161
+Cartesian-Y 16                   -53.09559   -53.09430    -0.00129
+Hessian Eigenvalues: 2.57390e-04 1.32721e-03 1.70553e-03 ... 9.29216e-01 1.00725e+00 1.03915e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   43 : Displace = [0m1.108e-01[0m/[0m3.958e-01[0m (rms/max) Trust = 1.117e-01 ([92m+[0m) Grad_T = [92m8.279e-04[0m/[92m2.182e-03[0m (rms/max) E (change) = -1579.4146564032 ([0m-8.769e-04[0m) Quality = [0m0.844[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 16                    21.47798    21.48099    -0.00300
+Cartesian-Y 16                   -53.09636   -53.09430    -0.00206
+Cartesian-X 20                    23.73170    23.73279    -0.00109
+Cartesian-Z 45                   -66.93705   -66.93896     0.00191
+Hessian Eigenvalues: 5.27711e-04 1.56279e-03 1.81938e-03 ... 9.29358e-01 9.99905e-01 1.03870e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   44 : Displace = [0m2.562e-02[0m/[0m9.264e-02[0m (rms/max) Trust = 1.580e-01 ([92m+[0m) Grad_T = [92m8.529e-04[0m/[0m2.558e-03[0m (rms/max) E (change) = -1579.4148957892 ([0m-2.394e-04[0m) Quality = [0m1.267[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 16                    21.47875    21.48099    -0.00223
+Cartesian-Y 16                   -53.09551   -53.09430    -0.00121
+Cartesian-Z 45                   -66.93765   -66.93896     0.00131
+Hessian Eigenvalues: 4.59124e-04 1.49239e-03 1.83469e-03 ... 9.29802e-01 1.02595e+00 1.04615e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   45 : Displace = [0m5.036e-02[0m/[0m1.452e-01[0m (rms/max) Trust = 2.234e-01 ([92m+[0m) Grad_T = [92m5.704e-04[0m/[92m1.329e-03[0m (rms/max) E (change) = -1579.4150233638 ([0m-1.276e-04[0m) Quality = [0m1.007[0m
+Constraint                         Current      Target       Diff.
+Cartesian-X 16                    21.47885    21.48099    -0.00214
+Cartesian-Y 16                   -53.09553   -53.09430    -0.00123
+Cartesian-Z 16                   -66.47795   -66.47910     0.00115
+Cartesian-Z 45                   -66.93687   -66.93896     0.00209
+Hessian Eigenvalues: 8.41852e-04 1.28289e-03 2.29573e-03 ... 9.28091e-01 9.99611e-01 1.04092e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   46 : Displace = [0m3.686e-02[0m/[0m8.756e-02[0m (rms/max) Trust = 3.000e-01 ([92m+[0m) Grad_T = [92m9.279e-04[0m/[0m2.924e-03[0m (rms/max) E (change) = -1579.4150121924 ([91m+1.117e-05[0m) Quality = [91m-0.060[0m
+Hessian Eigenvalues: 8.36998e-04 1.50049e-03 2.47908e-03 ... 9.26895e-01 9.93527e-01 1.04020e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   47 : Displace = [0m1.858e-02[0m/[0m5.785e-02[0m (rms/max) Trust = 1.843e-02 ([91m-[0m) Grad_T = [92m4.280e-04[0m/[92m1.324e-03[0m (rms/max) E (change) = -1579.4152026124 ([0m-1.904e-04[0m) Quality = [0m1.208[0m
+Hessian Eigenvalues: 8.34478e-04 1.52087e-03 2.34500e-03 ... 9.26879e-01 9.89126e-01 1.03949e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   48 : Displace = [0m1.574e-02[0m/[0m4.366e-02[0m (rms/max) Trust = 2.607e-02 ([92m+[0m) Grad_T = [92m2.763e-04[0m/[92m8.344e-04[0m (rms/max) E (change) = -1579.4152744993 ([0m-7.189e-05[0m) Quality = [0m1.449[0m
+Hessian Eigenvalues: 8.43102e-04 1.39704e-03 1.85491e-03 ... 9.27026e-01 9.81006e-01 1.04145e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   49 : Displace = [0m3.083e-02[0m/[0m6.089e-02[0m (rms/max) Trust = 3.686e-02 ([92m+[0m) Grad_T = [92m3.325e-04[0m/[92m9.408e-04[0m (rms/max) E (change) = -1579.4153540027 ([0m-7.950e-05[0m) Quality = [0m1.226[0m
+Constraint                         Current      Target       Diff.
+Cartesian-Y 16                   -53.09322   -53.09430     0.00107
+Cartesian-Z 16                   -66.48033   -66.47910    -0.00123
+Cartesian-Y 29                   -45.04685   -45.04568    -0.00117
+Hessian Eigenvalues: 8.45927e-04 1.25093e-03 1.61842e-03 ... 9.27666e-01 9.80199e-01 1.04189e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   50 : Displace = [0m2.615e-02[0m/[0m5.606e-02[0m (rms/max) Trust = 5.213e-02 ([92m+[0m) Grad_T = [92m2.438e-04[0m/[92m7.286e-04[0m (rms/max) E (change) = -1579.4153776963 ([0m-2.369e-05[0m) Quality = [0m0.877[0m
+Constraint                         Current      Target       Diff.
+Cartesian-Y 16                   -53.09284   -53.09430     0.00146
+Cartesian-Z 16                   -66.48067   -66.47910    -0.00157
+Cartesian-Y 29                   -45.04697   -45.04568    -0.00129
+Hessian Eigenvalues: 8.58601e-04 1.19868e-03 1.74462e-03 ... 9.26798e-01 9.80039e-01 1.04052e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   51 : Displace = [92m6.292e-03[0m/[0m1.388e-02[0m (rms/max) Trust = 7.373e-02 ([92m+[0m) Grad_T = [92m1.112e-04[0m/[92m4.233e-04[0m (rms/max) E (change) = -1579.4153733072 ([0m+4.389e-06[0m) Quality = [0m0.664[0m
+Hessian Eigenvalues: 8.63648e-04 1.29185e-03 1.72282e-03 ... 9.25337e-01 9.80380e-01 1.04315e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   52 : Displace = [92m4.602e-03[0m/[0m1.633e-02[0m (rms/max) Trust = 7.373e-02 (=) Grad_T = [92m1.132e-04[0m/[92m3.985e-04[0m (rms/max) E (change) = -1579.4153692415 ([0m+4.066e-06[0m) Quality = [0m0.772[0m
+Hessian Eigenvalues: 8.38153e-04 1.29586e-03 1.72465e-03 ... 9.28236e-01 9.90299e-01 1.04484e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   53 : Displace = [92m6.288e-03[0m/[0m1.892e-02[0m (rms/max) Trust = 1.043e-01 ([92m+[0m) Grad_T = [92m1.566e-04[0m/[92m4.327e-04[0m (rms/max) E (change) = -1579.4153688813 ([92m+3.602e-07[0m) Quality = [0m0.200[0m
+Hessian Eigenvalues: 6.19668e-04 1.27405e-03 1.74089e-03 ... 9.28536e-01 9.85558e-01 1.04216e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   54 : Displace = [92m3.150e-03[0m/[0m1.010e-02[0m (rms/max) Trust = 3.144e-03 ([91m-[0m) Grad_T = [92m1.102e-04[0m/[92m2.621e-04[0m (rms/max) E (change) = -1579.4153726976 ([0m-3.816e-06[0m) Quality = [0m1.580[0m
+Hessian Eigenvalues: 5.31821e-04 1.29806e-03 1.70259e-03 ... 9.25204e-01 9.69139e-01 1.03923e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   55 : Displace = [92m4.025e-03[0m/[0m1.182e-02[0m (rms/max) Trust = 4.446e-03 ([92m+[0m) Grad_T = [92m5.791e-05[0m/[92m1.485e-04[0m (rms/max) E (change) = -1579.4153791692 ([0m-6.472e-06[0m) Quality = [0m1.109[0m
+Hessian Eigenvalues: 4.87272e-04 1.29474e-03 1.63315e-03 ... 9.25664e-01 9.66327e-01 1.04307e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   56 : Displace = [92m5.933e-03[0m/[0m1.866e-02[0m (rms/max) Trust = 6.288e-03 ([92m+[0m) Grad_T = [92m7.740e-05[0m/[92m2.109e-04[0m (rms/max) E (change) = -1579.4153847791 ([0m-5.610e-06[0m) Quality = [0m0.964[0m
+Hessian Eigenvalues: 4.54567e-04 1.25889e-03 1.51901e-03 ... 9.26228e-01 9.71589e-01 1.04341e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   57 : Displace = [0m8.724e-03[0m/[0m2.788e-02[0m (rms/max) Trust = 8.892e-03 ([92m+[0m) Grad_T = [92m7.959e-05[0m/[92m2.220e-04[0m (rms/max) E (change) = -1579.4153903599 ([0m-5.581e-06[0m) Quality = [0m0.880[0m
+Hessian Eigenvalues: 4.40810e-04 1.23086e-03 1.52895e-03 ... 9.26183e-01 9.71005e-01 1.04148e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   58 : Displace = [0m1.255e-02[0m/[0m4.313e-02[0m (rms/max) Trust = 1.258e-02 ([92m+[0m) Grad_T = [92m5.673e-05[0m/[92m1.661e-04[0m (rms/max) E (change) = -1579.4153926396 ([0m-2.280e-06[0m) Quality = [0m0.670[0m
+Hessian Eigenvalues: 4.07466e-04 1.20820e-03 1.54655e-03 ... 9.26043e-01 9.69075e-01 1.04059e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   59 : Displace = [92m6.564e-03[0m/[0m2.407e-02[0m (rms/max) Trust = 1.258e-02 (=) Grad_T = [92m4.406e-05[0m/[92m1.427e-04[0m (rms/max) E (change) = -1579.4153913899 ([0m+1.250e-06[0m) Quality = [0m0.732[0m
+Hessian Eigenvalues: 1.97244e-04 1.21236e-03 1.60217e-03 ... 9.26014e-01 9.63093e-01 1.04035e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   60 : Displace = [0m1.103e-02[0m/[0m4.342e-02[0m (rms/max) Trust = 1.258e-02 (=) Grad_T = [92m6.499e-05[0m/[92m1.659e-04[0m (rms/max) E (change) = -1579.4153919303 ([92m-5.405e-07[0m) Quality = [91m-0.432[0m
+Eigenvalues below 1.0000e-05 (7.9997e-06) - returning guess
+Hessian Eigenvalues: 2.30084e-02 2.30673e-02 2.31522e-02 ... 8.96471e-01 9.18379e-01 9.32376e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   61 : Displace = [92m9.972e-04[0m/[92m3.805e-03[0m (rms/max) Trust = 5.517e-03 ([91m-[0m) Grad_T = [92m6.940e-05[0m/[92m1.913e-04[0m (rms/max) E (change) = -1579.4153900291 ([0m+1.901e-06[0m) Quality = [0m1.060[0m
+Hessian Eigenvalues: 1.38830e-02 2.30621e-02 2.30965e-02 ... 8.96723e-01 9.18697e-01 9.32815e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   62 : Displace = [92m1.131e-03[0m/[92m4.203e-03[0m (rms/max) Trust = 7.802e-03 ([92m+[0m) Grad_T = [92m7.476e-05[0m/[92m2.028e-04[0m (rms/max) E (change) = -1579.4153875851 ([0m+2.444e-06[0m) Quality = [0m1.248[0m
+Hessian Eigenvalues: 1.08811e-02 2.30622e-02 2.31782e-02 ... 8.97019e-01 9.18594e-01 9.34021e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   63 : Displace = [92m5.936e-04[0m/[92m1.550e-03[0m (rms/max) Trust = 1.103e-02 ([92m+[0m) Grad_T = [92m4.852e-05[0m/[92m1.300e-04[0m (rms/max) E (change) = -1579.4153865330 ([0m+1.052e-06[0m) Quality = [0m1.236[0m
+Hessian Eigenvalues: 9.37962e-03 2.26187e-02 2.30636e-02 ... 9.17712e-01 9.28393e-01 9.36188e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   64 : Displace = [92m6.706e-04[0m/[92m1.559e-03[0m (rms/max) Trust = 1.560e-02 ([92m+[0m) Grad_T = [92m4.444e-05[0m/[92m1.663e-04[0m (rms/max) E (change) = -1579.4153853778 ([0m+1.155e-06[0m) Quality = [0m1.490[0m
+Hessian Eigenvalues: 6.06858e-03 2.19663e-02 2.30638e-02 ... 9.03347e-01 9.19540e-01 9.33322e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   65 : Displace = [92m9.929e-04[0m/[92m3.072e-03[0m (rms/max) Trust = 2.207e-02 ([92m+[0m) Grad_T = [92m4.346e-05[0m/[92m9.294e-05[0m (rms/max) E (change) = -1579.4153844911 ([92m+8.867e-07[0m) Quality = [0m1.488[0m
+Hessian Eigenvalues: 6.06858e-03 2.19663e-02 2.30638e-02 ... 9.03347e-01 9.19540e-01 9.33322e-01
+Converged! =D
+
+    #==========================================================================#
+    #| If this code has benefited your research, please support us by citing: |#
+    #|                                                                        |#
+    #| Wang, L.-P.; Song, C.C. (2016) "Geometry optimization made simple with |#
+    #| translation and rotation coordinates", J. Chem, Phys. 144, 214108.     |#
+    #| http://dx.doi.org/10.1063/1.4952956                                    |#
+    #==========================================================================#
+    Time elapsed since start of run_optimizer: 2619.258 seconds
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: qm/hyd/dft/CHY.fwd.pyscf.log
+output file: qm/hyd/dft/CHY.fwd.final.log
+qm/hyd/dft/CHY.fwd E -1579.4153844913305 conv True wall 2664

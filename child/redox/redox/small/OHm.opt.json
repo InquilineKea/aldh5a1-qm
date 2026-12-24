@@ -1,0 +1,34 @@
+{
+"charge": -1,
+"frozen": [],
+"labels": [
+"OHm:O0",
+"OHm:H1"
+],
+"source": "built (RDKit/MMFF)",
+"energy": -75.77082667565625,
+"xc": "b3lyp-d3bj",
+"basis": "def2-svp",
+"eps": 4.0,
+"converged": true,
+"wall_s": 4,
+"zpe": 0.008013587194055405,
+"gcorr_vib": 0.008013587194055405,
+"n_imag": 0,
+"lowest": [
+3517.558186655776
+],
+"freqs_cm1": [
+3517.558186655776
+],
+"imag_mode": [
+0.24307581770051176,
+0.0026781571511423907,
+-6.495036606247318e-14,
+-0.9699447252252749,
+-0.01068664265181432,
+-7.000670371072179e-15
+],
+"freq_wall_s": 4,
+"note": "linear diatomic: common.partial_hessian_freqs removes 6 modes; stretch taken from the largest Hessian eigenvalue (redox, by hand)"
+}

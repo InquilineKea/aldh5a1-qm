@@ -1,0 +1,16 @@
++ g=qm/hyd/dft/CAT.scan03
++ t=qm/hyd/dft/CHY
++ P=env/bin/python
++ '[' -f qm/hyd/dft/CAT.scan03.hessian.npy ']'
++ env/bin/python qm/run_freq.py qm/hyd/dft/CAT.scan03
++ '[' -f qm/hyd/dft/CHY.TS.opt.xyz ']'
++ env/bin/python qm/run_ts_cart.py qm/hyd/dft/CAT.scan03.opt.xyz qm/hyd/dft/CHY.TS --hess qm/hyd/dft/CAT.scan03.hessian.npy
++ '[' -f qm/hyd/dft/CHY.TS.hessian.npy ']'
++ env/bin/python qm/run_freq.py qm/hyd/dft/CHY.TS
++ env/bin/python qm/displace.py qm/hyd/dft/CHY.TS.opt.xyz qm/hyd/dft/CHY
++ for d in fwd rev
++ '[' -f qm/hyd/dft/CHY.fwd.opt.xyz ']'
++ env/bin/python qm/run_opt.py qm/hyd/dft/CHY.fwd0.xyz qm/hyd/dft/CHY.fwd
++ for d in fwd rev
++ '[' -f qm/hyd/dft/CHY.rev.opt.xyz ']'
++ env/bin/python qm/run_opt.py qm/hyd/dft/CHY.rev0.xyz qm/hyd/dft/CHY.rev

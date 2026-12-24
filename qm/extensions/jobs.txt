@@ -1,0 +1,14 @@
+env/bin/python qm/run_opt.py qm/extensions/cys_relay.R.xyz qm/extensions/cys_relay.R --maxsteps 100 > qm/extensions/cys_relay.R.out 2>&1
+env/bin/python qm/run_opt.py qm/extensions/cys_relay.P.xyz qm/extensions/cys_relay.P --maxsteps 100 > qm/extensions/cys_relay.P.out 2>&1
+env/bin/python qm/run_opt.py qm/extensions/hne_c2_relay.R.xyz qm/extensions/hne_c2_relay.R --maxsteps 100 > qm/extensions/hne_c2_relay.R.out 2>&1
+env/bin/python qm/run_opt.py qm/extensions/hne_c2_relay.P.xyz qm/extensions/hne_c2_relay.P --maxsteps 100 > qm/extensions/hne_c2_relay.P.out 2>&1
+env/bin/python qm/run_opt.py qm/extensions/acr_c2_relay.R.xyz qm/extensions/acr_c2_relay.R --maxsteps 100 > qm/extensions/acr_c2_relay.R.out 2>&1
+env/bin/python qm/run_opt.py qm/extensions/acr_c2_relay.P.xyz qm/extensions/acr_c2_relay.P --maxsteps 100 > qm/extensions/acr_c2_relay.P.out 2>&1
+env/bin/python qm/run_opt.py qm/extensions/product_anchors.R.xyz qm/extensions/product_anchors.R --maxsteps 100 > qm/extensions/product_anchors.R.out 2>&1
+env/bin/python qm/run_relay_scan.py qm/extensions/cys_relay.R.opt.xyz qm/extensions/cys_relay.path > qm/extensions/cys_relay.path.out 2>&1
+env/bin/python qm/refine_scan.py qm/extensions/cys_relay.path qm/extensions/cys_relay.relay > qm/extensions/cys_relay.relay.pipe.out 2>&1
+env/bin/python qm/run_relay_scan.py qm/extensions/hne_c2_relay.R.opt.xyz qm/extensions/hne_c2_relay.path > qm/extensions/hne_c2_relay.path.out 2>&1
+env/bin/python qm/refine_scan.py qm/extensions/hne_c2_relay.path qm/extensions/hne_c2_relay.relay > qm/extensions/hne_c2_relay.relay.pipe.out 2>&1
+env/bin/python qm/run_relay_scan.py qm/extensions/acr_c2_relay.R.opt.xyz qm/extensions/acr_c2_relay.path > qm/extensions/acr_c2_relay.path.out 2>&1
+env/bin/python qm/refine_scan.py qm/extensions/acr_c2_relay.path qm/extensions/acr_c2_relay.relay > qm/extensions/acr_c2_relay.relay.pipe.out 2>&1
+env/bin/python qm/run_detachment_scan.py qm/extensions/product_anchors.R.opt.xyz qm/extensions/product_anchors.detach > qm/extensions/product_anchors.detach.out 2>&1

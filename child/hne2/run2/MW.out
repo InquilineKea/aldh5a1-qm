@@ -1,0 +1,3518 @@
+geometric-optimize called with the following command line:
+scan2.py run2/Mstart.xyz run2/MW 11 51 3.3,3.0,2.7,2.4,2.15,1.9 --maxsteps 18
+
+                                        [91m())))))))))))))))/[0m                     
+                                    [91m())))))))))))))))))))))))),[0m                
+                                [91m*)))))))))))))))))))))))))))))))))[0m             
+                        [94m#,[0m    [91m()))))))))/[0m                [91m.)))))))))),[0m          
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m.))))))))*[0m        
+                      [94m*%%%%%%,[0m  [91m))[0m              [93m..[0m              [91m,))))))).[0m      
+                        [94m*%%%%%%,[0m         [93m***************/.[0m        [91m.)))))))[0m     
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m/*********************.[0m       [91m)))))))[0m    
+              [94m.%%%%%%#[0m      [94m*%%%%%%,[0m  [93m*******/,[0m     [93m**********,[0m      [91m.))))))[0m   
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**[0m              [93m********[0m      [91m.))))))[0m  
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m,******[0m      [91m/)))))[0m  
+        [94m%%%%%%[0m      [94m.%%%%%%#[0m      [94m*%%%%%%,[0m    [92m,/////.[0m       [93m******[0m      [91m))))))[0m 
+      [94m#%[0m      [94m%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////,[0m      [93m*****/[0m     [91m,)))))[0m 
+    [94m#%%[0m  [94m%%%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+  [94m#%%%%.[0m      [94m%%%%%#[0m      [94m/%%%%%%*[0m      [94m#%%%%%%[0m   [92m/////)[0m     [93m******[0m      [91m))))),[0m
+    [94m#%%%%##%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+      [94m##[0m     [94m%%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////.[0m      [93m*****/[0m     [91m,)))))[0m 
+        [94m#%%%%#[0m      [94m/%%%%%%/[0m      [94m(%%%%%%[0m      [92m/)/)//[0m       [93m******[0m      [91m))))))[0m 
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m*******[0m      [91m))))))[0m  
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**.[0m             [93m/*******[0m      [91m.))))))[0m  
+              [94m*%%%%%%/[0m      [94m(%%%%%%[0m   [93m********/*..,*/*********[0m       [91m*))))))[0m   
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m*********************/[0m        [91m)))))))[0m    
+                        [94m*%%%%%%,[0m         [93m,**************/[0m         [91m,))))))/[0m     
+                      [94m(%%%%%%[0m   [91m()[0m                              [91m))))))))[0m       
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m,)))))))),[0m        
+                        [94m#,[0m    [91m())))))))))[0m                [91m,)))))))))).[0m          
+                                 [91m()))))))))))))))))))))))))))))))/[0m             
+                                    [91m())))))))))))))))))))))))).[0m                
+                                         [91m())))))))))))))),[0m                     
+
+-=# [1;94m geomeTRIC started. Version: 1.1.1 [0m #=-
+Current date and time: 2026-12-14 17:30:42
+#========================================================#
+#| [92m    Arguments passed to driver run_optimizer():     [0m |#
+#========================================================#
+constraints               run2/MW.scan00.constraints.txt 
+convergence_set           GAU_LOOSE 
+customengine              <pyscf.geomopt.geometric_solver.PySCFEngine object at 0x704a76d9b0d0> 
+enforce                   0.1 
+input                     /tmp/tmpm3owi5_1/8a00331e-aa24-464b-b1c3-7958b8deaae3 
+logIni                    /home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/pyscf/geomopt/log.ini 
+maxiter                   18 
+prefix                    run2/MW.scan00 
+tmax                      0.15 
+trust                     0.1 
+----------------------------------------------------------
+Custom engine selected.
+$freeze
+xyz 1
+xyz 2
+xyz 6
+xyz 8
+xyz 14
+xyz 17
+xyz 21
+xyz 24
+xyz 30
+xyz 32
+xyz 33
+$set
+distance 12 52 3.3000
+Bonds will be generated from interatomic distances less than 1.20 times sum of covalent radii
+225 internal coordinates being used (instead of 225 Cartesians)
+Internal coordinate system (atoms numbered from 1):
+Cartesian-X 1
+Cartesian-Y 1
+Cartesian-Z 1
+Cartesian-X 2
+Cartesian-Y 2
+Cartesian-Z 2
+Cartesian-X 6
+Cartesian-Y 6
+Cartesian-Z 6
+Cartesian-X 8
+Cartesian-Y 8
+Cartesian-Z 8
+Cartesian-X 14
+Cartesian-Y 14
+Cartesian-Z 14
+Cartesian-X 17
+Cartesian-Y 17
+Cartesian-Z 17
+Cartesian-X 21
+Cartesian-Y 21
+Cartesian-Z 21
+Cartesian-X 24
+Cartesian-Y 24
+Cartesian-Z 24
+Cartesian-X 30
+Cartesian-Y 30
+Cartesian-Z 30
+Cartesian-X 32
+Cartesian-Y 32
+Cartesian-Z 32
+Cartesian-X 33
+Cartesian-Y 33
+Cartesian-Z 33
+Distance 12-52
+Distance 1-2
+Distance 1-3
+Distance 1-4
+Distance 4-5
+Distance 4-6
+Distance 6-7
+Distance 6-8
+Distance 6-9
+Distance 9-10
+Distance 9-11
+Distance 9-12
+Distance 13-20
+Distance 14-15
+Distance 14-16
+Distance 14-17
+Distance 14-18
+Distance 18-19
+Distance 18-20
+Distance 21-22
+Distance 21-23
+Distance 21-24
+Distance 21-25
+Distance 25-26
+Distance 25-27
+Distance 27-28
+Distance 27-29
+Distance 30-31
+Distance 30-32
+Distance 30-33
+Distance 30-34
+Distance 34-35
+Distance 34-47
+Distance 35-36
+Distance 35-37
+Distance 37-38
+Distance 37-43
+Distance 38-39
+Distance 38-40
+Distance 40-41
+Distance 40-42
+Distance 43-44
+Distance 43-45
+Distance 45-46
+Distance 45-47
+Distance 47-48
+Distance 49-50
+Distance 50-51
+Distance 50-60
+Distance 51-52
+Distance 51-61
+Distance 52-53
+Distance 52-62
+Distance 53-54
+Distance 53-55
+Distance 53-63
+Distance 54-64
+Distance 55-56
+Distance 55-65
+Distance 55-66
+Distance 56-57
+Distance 56-67
+Distance 56-68
+Distance 57-58
+Distance 57-69
+Distance 57-70
+Distance 58-59
+Distance 58-71
+Distance 58-72
+Distance 59-73
+Distance 59-74
+Distance 59-75
+Angle 2-1-4
+Angle 3-1-4
+Angle 1-4-6
+Angle 5-4-6
+Angle 4-6-7
+Angle 4-6-8
+Angle 4-6-9
+Angle 7-6-8
+Angle 7-6-9
+Angle 8-6-9
+Angle 6-9-10
+Angle 6-9-11
+Angle 6-9-12
+Angle 10-9-11
+Angle 10-9-12
+Angle 11-9-12
+Angle 15-14-16
+Angle 15-14-17
+Angle 15-14-18
+Angle 16-14-17
+Angle 16-14-18
+Angle 17-14-18
+Angle 14-18-20
+Angle 19-18-20
+Angle 13-20-18
+Angle 22-21-23
+Angle 22-21-24
+Angle 22-21-25
+Angle 23-21-24
+Angle 23-21-25
+Angle 24-21-25
+Angle 21-25-27
+Angle 26-25-27
+Angle 25-27-29
+Angle 28-27-29
+Angle 31-30-32
+Angle 31-30-33
+Angle 31-30-34
+Angle 32-30-33
+Angle 32-30-34
+Angle 33-30-34
+Angle 30-34-47
+Angle 35-34-47
+Angle 34-35-37
+Angle 36-35-37
+Angle 35-37-43
+Angle 38-37-43
+Angle 37-38-40
+Angle 39-38-40
+Angle 38-40-42
+Angle 41-40-42
+Angle 37-43-45
+Angle 44-43-45
+Angle 43-45-47
+Angle 46-45-47
+Angle 34-47-48
+Angle 45-47-48
+Angle 49-50-60
+Angle 51-50-60
+Angle 50-51-61
+Angle 52-51-61
+Angle 51-52-62
+Angle 53-52-62
+Angle 52-53-54
+Angle 52-53-55
+Angle 52-53-63
+Angle 54-53-55
+Angle 54-53-63
+Angle 55-53-63
+Angle 53-54-64
+Angle 53-55-56
+Angle 53-55-65
+Angle 53-55-66
+Angle 56-55-65
+Angle 56-55-66
+Angle 65-55-66
+Angle 55-56-57
+Angle 55-56-67
+Angle 55-56-68
+Angle 57-56-67
+Angle 57-56-68
+Angle 67-56-68
+Angle 56-57-58
+Angle 56-57-69
+Angle 56-57-70
+Angle 58-57-69
+Angle 58-57-70
+Angle 69-57-70
+Angle 57-58-59
+Angle 57-58-71
+Angle 57-58-72
+Angle 59-58-71
+Angle 59-58-72
+Angle 71-58-72
+Angle 58-59-73
+Angle 58-59-74
+Angle 58-59-75
+Angle 73-59-74
+Angle 73-59-75
+Angle 74-59-75
+Out-of-Plane 1-2-3-4
+Out-of-Plane 4-1-5-6
+Out-of-Plane 18-14-19-20
+Out-of-Plane 25-21-26-27
+Out-of-Plane 27-25-28-29
+Out-of-Plane 34-30-35-47
+Out-of-Plane 35-34-36-37
+Out-of-Plane 37-35-38-43
+Out-of-Plane 38-37-39-40
+Out-of-Plane 40-38-41-42
+Out-of-Plane 43-37-44-45
+Out-of-Plane 45-43-46-47
+Out-of-Plane 47-34-45-48
+Out-of-Plane 50-49-51-60
+Out-of-Plane 51-50-52-61
+Out-of-Plane 52-51-53-62
+Dihedral 2-1-4-5
+Dihedral 2-1-4-6
+Dihedral 3-1-4-5
+Dihedral 3-1-4-6
+Dihedral 1-4-6-7
+Dihedral 1-4-6-8
+Dihedral 1-4-6-9
+Dihedral 5-4-6-7
+Dihedral 5-4-6-8
+Dihedral 5-4-6-9
+Dihedral 4-6-9-10
+Dihedral 4-6-9-11
+Dihedral 4-6-9-12
+Dihedral 7-6-9-10
+Dihedral 7-6-9-11
+Dihedral 7-6-9-12
+Dihedral 8-6-9-10
+Dihedral 8-6-9-11
+Dihedral 8-6-9-12
+Dihedral 15-14-18-19
+Dihedral 15-14-18-20
+Dihedral 16-14-18-19
+Dihedral 16-14-18-20
+Dihedral 17-14-18-19
+Dihedral 17-14-18-20
+Dihedral 14-18-20-13
+Dihedral 19-18-20-13
+Dihedral 22-21-25-26
+Dihedral 22-21-25-27
+Dihedral 23-21-25-26
+Dihedral 23-21-25-27
+Dihedral 24-21-25-26
+Dihedral 24-21-25-27
+Dihedral 21-25-27-28
+Dihedral 21-25-27-29
+Dihedral 26-25-27-28
+Dihedral 26-25-27-29
+Dihedral 31-30-34-35
+Dihedral 31-30-34-47
+Dihedral 32-30-34-35
+Dihedral 32-30-34-47
+Dihedral 33-30-34-35
+Dihedral 33-30-34-47
+Dihedral 30-34-35-36
+Dihedral 30-34-35-37
+Dihedral 47-34-35-36
+Dihedral 47-34-35-37
+Dihedral 30-34-47-45
+Dihedral 30-34-47-48
+Dihedral 35-34-47-45
+Dihedral 35-34-47-48
+Dihedral 34-35-37-38
+Dihedral 34-35-37-43
+Dihedral 36-35-37-38
+Dihedral 36-35-37-43
+Dihedral 35-37-38-39
+Dihedral 35-37-38-40
+Dihedral 43-37-38-39
+Dihedral 43-37-38-40
+Dihedral 35-37-43-44
+Dihedral 35-37-43-45
+Dihedral 38-37-43-44
+Dihedral 38-37-43-45
+Dihedral 37-38-40-41
+Dihedral 37-38-40-42
+Dihedral 39-38-40-41
+Dihedral 39-38-40-42
+Dihedral 37-43-45-46
+Dihedral 37-43-45-47
+Dihedral 44-43-45-46
+Dihedral 44-43-45-47
+Dihedral 43-45-47-34
+Dihedral 43-45-47-48
+Dihedral 46-45-47-34
+Dihedral 46-45-47-48
+Dihedral 49-50-51-52
+Dihedral 49-50-51-61
+Dihedral 60-50-51-52
+Dihedral 60-50-51-61
+Dihedral 50-51-52-53
+Dihedral 50-51-52-62
+Dihedral 61-51-52-53
+Dihedral 61-51-52-62
+Dihedral 51-52-53-54
+Dihedral 51-52-53-55
+Dihedral 51-52-53-63
+Dihedral 62-52-53-54
+Dihedral 62-52-53-55
+Dihedral 62-52-53-63
+Dihedral 52-53-54-64
+Dihedral 55-53-54-64
+Dihedral 63-53-54-64
+Dihedral 52-53-55-56
+Dihedral 52-53-55-65
+Dihedral 52-53-55-66
+Dihedral 54-53-55-56
+Dihedral 54-53-55-65
+Dihedral 54-53-55-66
+Dihedral 63-53-55-56
+Dihedral 63-53-55-65
+Dihedral 63-53-55-66
+Dihedral 53-55-56-57
+Dihedral 53-55-56-67
+Dihedral 53-55-56-68
+Dihedral 65-55-56-57
+Dihedral 65-55-56-67
+Dihedral 65-55-56-68
+Dihedral 66-55-56-57
+Dihedral 66-55-56-67
+Dihedral 66-55-56-68
+Dihedral 55-56-57-58
+Dihedral 55-56-57-69
+Dihedral 55-56-57-70
+Dihedral 67-56-57-58
+Dihedral 67-56-57-69
+Dihedral 67-56-57-70
+Dihedral 68-56-57-58
+Dihedral 68-56-57-69
+Dihedral 68-56-57-70
+Dihedral 56-57-58-59
+Dihedral 56-57-58-71
+Dihedral 56-57-58-72
+Dihedral 69-57-58-59
+Dihedral 69-57-58-71
+Dihedral 69-57-58-72
+Dihedral 70-57-58-59
+Dihedral 70-57-58-71
+Dihedral 70-57-58-72
+Dihedral 57-58-59-73
+Dihedral 57-58-59-74
+Dihedral 57-58-59-75
+Dihedral 71-58-59-73
+Dihedral 71-58-59-74
+Dihedral 71-58-59-75
+Dihedral 72-58-59-73
+Dihedral 72-58-59-74
+Dihedral 72-58-59-75
+Translation-X 1-12
+Translation-X 13-20
+Translation-X 21-29
+Translation-X 30-48
+Translation-X 49-75
+Translation-Y 1-12
+Translation-Y 13-20
+Translation-Y 21-29
+Translation-Y 30-48
+Translation-Y 49-75
+Translation-Z 1-12
+Translation-Z 13-20
+Translation-Z 21-29
+Translation-Z 30-48
+Translation-Z 49-75
+Rotation-A 1-12
+Rotation-A 13-20
+Rotation-A 21-29
+Rotation-A 30-48
+Rotation-A 49-75
+Rotation-B 1-12
+Rotation-B 13-20
+Rotation-B 21-29
+Rotation-B 30-48
+Rotation-B 49-75
+Rotation-C 1-12
+Rotation-C 13-20
+Rotation-C 21-29
+Rotation-C 30-48
+Rotation-C 49-75
+<class 'geometric.internal.CartesianX'> : 11
+<class 'geometric.internal.CartesianY'> : 11
+<class 'geometric.internal.CartesianZ'> : 11
+<class 'geometric.internal.Distance'> : 72
+<class 'geometric.internal.Angle'> : 100
+<class 'geometric.internal.OutOfPlane'> : 16
+<class 'geometric.internal.Dihedral'> : 137
+<class 'geometric.internal.TranslationX'> : 5
+<class 'geometric.internal.TranslationY'> : 5
+<class 'geometric.internal.TranslationZ'> : 5
+<class 'geometric.internal.RotationA'> : 5
+<class 'geometric.internal.RotationB'> : 5
+<class 'geometric.internal.RotationC'> : 5
+Constraint                         Current      Target       Diff.
+Cartesian-X 1                     22.74482    22.74482     0.00000
+Cartesian-Y 1                    -43.20564   -43.20564     0.00000
+Cartesian-Z 1                    -69.90358   -69.90358     0.00000
+Cartesian-X 2                     22.62339    22.62339     0.00000
+Cartesian-Y 2                    -42.56423   -42.56423     0.00000
+Cartesian-Z 2                    -69.01013   -69.01013     0.00000
+Cartesian-X 6                     23.08999    23.08999     0.00000
+Cartesian-Y 6                    -45.57023   -45.57023     0.00000
+Cartesian-Z 6                    -70.72952   -70.72952     0.00000
+Cartesian-X 8                     22.41313    22.41313     0.00000
+Cartesian-Y 8                    -45.68901   -45.68901     0.00000
+Cartesian-Z 8                    -71.58506   -71.58506     0.00000
+Cartesian-X 14                    20.31804    20.31804     0.00000
+Cartesian-Y 14                   -53.74773   -53.74773     0.00000
+Cartesian-Z 14                   -65.63145   -65.63145     0.00000
+Cartesian-X 17                    21.15317    21.15317     0.00000
+Cartesian-Y 17                   -53.28742   -53.28742     0.00000
+Cartesian-Z 17                   -66.19305   -66.19305     0.00000
+Cartesian-X 21                    23.68356    23.68356     0.00000
+Cartesian-Y 21                   -42.68936   -42.68936     0.00000
+Cartesian-Z 21                   -63.99596   -63.99596     0.00000
+Cartesian-X 24                    23.87085    23.87085     0.00000
+Cartesian-Y 24                   -42.25758   -42.25758     0.00000
+Cartesian-Z 24                   -63.01622   -63.01622     0.00000
+Cartesian-X 30                    26.08587    26.08587     0.00000
+Cartesian-Y 30                   -47.80335   -47.80335     0.00000
+Cartesian-Z 30                   -67.26092   -67.26092     0.00000
+Cartesian-X 32                    26.89713    26.89713     0.00000
+Cartesian-Y 32                   -47.32024   -47.32024     0.00000
+Cartesian-Z 32                   -66.60417   -66.60417     0.00000
+Cartesian-X 33                    26.10968    26.10968     0.00000
+Cartesian-Y 33                   -47.48510   -47.48510     0.00000
+Cartesian-Z 33                   -68.45856   -68.45856     0.00000
+Distance 12-52                     3.83983     3.30000     0.53983
+> ===== Optimization Info: ====
+> Job type: Energy minimization
+> Maximum number of optimization cycles: 18
+> Initial / maximum trust radius (Angstrom): 0.100 / 0.150
+> Convergence Criteria:
+> Will converge when all 5 criteria are reached:
+>  |Delta-E| < 1.00e-06
+>  RMS-Ortho-Grad < 1.70e-03
+>  Max-Ortho-Grad < 2.50e-03
+>  RMS-Disp  < 6.70e-03
+>  Max-Disp  < 1.00e-02
+> 
+> Constraints are requested. The following criterion is added:
+>  Max Constraint Violation (in Angstroms/degrees) < 1.00e-02 
+> === End Optimization Info ===
+WARN: Mole.unit (angstrom) is changed to Bohr
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    0 : Gradient = 7.056e-04/2.699e-03 (rms/max) Energy = -2043.1687508384
+Hessian Eigenvalues: 2.30000e-02 2.30000e-02 2.30000e-02 ... 9.18734e-01 9.28993e-01 9.71796e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    1 : Displace = [0m9.631e-02[0m/[0m3.890e-01[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m3.612e-03[0m/[0m1.487e-02[0m (rms/max) E (change) = -2043.1600851320 ([0m+8.666e-03[0m) Quality = [0m0.183[0m
+Constraint                         Current      Target       Diff.
+Distance 12-52                     3.35420     3.30000     0.05420
+Hessian Eigenvalues: 8.19389e-03 2.30000e-02 2.30000e-02 ... 9.18830e-01 9.29005e-01 9.71807e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    2 : Displace = [0m5.273e-02[0m/[0m1.692e-01[0m (rms/max) Trust = 4.816e-02 ([91m-[0m) Grad_T = [0m2.568e-03[0m/[0m1.281e-02[0m (rms/max) E (change) = -2043.1611285986 ([0m-1.043e-03[0m) Quality = [0m0.521[0m
+Constraint                         Current      Target       Diff.
+Distance 12-52                     3.30436     3.30000     0.00436
+Hessian Eigenvalues: 8.37525e-03 2.10901e-02 2.30000e-02 ... 9.19219e-01 9.29075e-01 9.71822e-01
+<<< Enforcing constraint satisfaction >>>
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    3 : Displace = [0m4.826e-02[0m/[0m1.498e-01[0m (rms/max) Trust = 4.816e-02 (=) Grad_T = [0m3.350e-03[0m/[0m1.436e-02[0m (rms/max) E (change) = -2043.1617918809 ([0m-6.633e-04[0m) Quality = [0m0.259[0m
+Hessian Eigenvalues: 7.96845e-03 1.90937e-02 2.30000e-02 ... 9.28444e-01 9.38149e-01 9.71817e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    4 : Displace = [0m3.628e-02[0m/[0m1.090e-01[0m (rms/max) Trust = 4.816e-02 (=) Grad_T = [0m1.835e-03[0m/[0m6.842e-03[0m (rms/max) E (change) = -2043.1636100828 ([0m-1.818e-03[0m) Quality = [0m0.772[0m
+Hessian Eigenvalues: 7.24963e-03 1.72773e-02 2.30000e-02 ... 9.29049e-01 9.46964e-01 9.71817e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    5 : Displace = [0m6.565e-02[0m/[0m3.189e-01[0m (rms/max) Trust = 6.810e-02 ([92m+[0m) Grad_T = [0m2.029e-03[0m/[0m9.922e-03[0m (rms/max) E (change) = -2043.1631588390 ([91m+4.512e-04[0m) Quality = [91m-0.334[0m
+Hessian Eigenvalues: 6.75878e-03 1.68059e-02 2.29456e-02 ... 9.28985e-01 9.41293e-01 9.71822e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    6 : Displace = [0m3.426e-02[0m/[0m1.601e-01[0m (rms/max) Trust = 3.283e-02 ([91m-[0m) Grad_T = [92m1.185e-03[0m/[0m6.092e-03[0m (rms/max) E (change) = -2043.1643646166 ([0m-1.206e-03[0m) Quality = [0m0.952[0m
+Hessian Eigenvalues: 6.76441e-03 1.67670e-02 2.29573e-02 ... 9.28960e-01 9.32919e-01 9.71815e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    7 : Displace = [0m2.421e-02[0m/[0m1.046e-01[0m (rms/max) Trust = 4.642e-02 ([92m+[0m) Grad_T = [92m1.079e-03[0m/[0m3.102e-03[0m (rms/max) E (change) = -2043.1646519725 ([0m-2.874e-04[0m) Quality = [0m0.431[0m
+Hessian Eigenvalues: 6.51031e-03 1.33860e-02 2.19826e-02 ... 9.29070e-01 9.41031e-01 9.71820e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    8 : Displace = [0m3.050e-02[0m/[0m9.472e-02[0m (rms/max) Trust = 4.642e-02 (=) Grad_T = [92m9.080e-04[0m/[0m4.205e-03[0m (rms/max) E (change) = -2043.1651309972 ([0m-4.790e-04[0m) Quality = [0m0.956[0m
+Hessian Eigenvalues: 5.47908e-03 1.13727e-02 2.21767e-02 ... 9.29016e-01 9.70667e-01 9.73919e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    9 : Displace = [0m3.293e-02[0m/[0m1.360e-01[0m (rms/max) Trust = 6.565e-02 ([92m+[0m) Grad_T = [92m8.676e-04[0m/[0m2.961e-03[0m (rms/max) E (change) = -2043.1654248737 ([0m-2.939e-04[0m) Quality = [0m0.775[0m
+Hessian Eigenvalues: 4.16616e-03 9.66644e-03 2.16817e-02 ... 9.29486e-01 9.56146e-01 9.71898e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   10 : Displace = [0m3.096e-02[0m/[0m9.716e-02[0m (rms/max) Trust = 9.285e-02 ([92m+[0m) Grad_T = [92m6.405e-04[0m/[92m2.381e-03[0m (rms/max) E (change) = -2043.1658074769 ([0m-3.826e-04[0m) Quality = [0m1.288[0m
+Hessian Eigenvalues: 2.30182e-03 8.98868e-03 2.06183e-02 ... 9.30433e-01 9.55734e-01 9.71781e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   11 : Displace = [0m5.648e-02[0m/[0m1.390e-01[0m (rms/max) Trust = 1.313e-01 ([92m+[0m) Grad_T = [92m8.279e-04[0m/[0m3.663e-03[0m (rms/max) E (change) = -2043.1660754372 ([0m-2.680e-04[0m) Quality = [0m0.726[0m
+Hessian Eigenvalues: 2.22002e-03 9.13752e-03 1.90502e-02 ... 9.30504e-01 9.71695e-01 9.81114e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   12 : Displace = [0m1.817e-02[0m/[0m5.243e-02[0m (rms/max) Trust = 1.313e-01 (=) Grad_T = [92m4.223e-04[0m/[92m1.162e-03[0m (rms/max) E (change) = -2043.1663304207 ([0m-2.550e-04[0m) Quality = [0m1.259[0m
+Hessian Eigenvalues: 2.22188e-03 8.21232e-03 1.27800e-02 ... 9.30504e-01 9.62820e-01 9.71775e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   13 : Displace = [0m3.191e-02[0m/[0m9.327e-02[0m (rms/max) Trust = 1.500e-01 ([92m+[0m) Grad_T = [92m6.413e-04[0m/[0m2.620e-03[0m (rms/max) E (change) = -2043.1666176971 ([0m-2.873e-04[0m) Quality = [0m1.436[0m
+Hessian Eigenvalues: 1.71722e-03 3.91743e-03 1.05779e-02 ... 9.30609e-01 9.71757e-01 9.96743e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   14 : Displace = [0m9.573e-02[0m/[0m2.609e-01[0m (rms/max) Trust = 1.500e-01 (=) Grad_T = [92m1.331e-03[0m/[0m3.817e-03[0m (rms/max) E (change) = -2043.1671140045 ([0m-4.963e-04[0m) Quality = [0m1.184[0m
+Hessian Eigenvalues: 1.10502e-03 3.62995e-03 1.04408e-02 ... 9.30638e-01 9.71949e-01 1.03115e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   15 : Displace = [0m8.754e-02[0m/[0m2.170e-01[0m (rms/max) Trust = 1.500e-01 (=) Grad_T = [92m1.301e-03[0m/[0m3.843e-03[0m (rms/max) E (change) = -2043.1676597988 ([0m-5.458e-04[0m) Quality = [0m1.378[0m
+Hessian Eigenvalues: 8.10518e-04 3.43613e-03 1.04753e-02 ... 9.30611e-01 9.71724e-01 9.96467e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   16 : Displace = [0m1.236e-01[0m/[0m3.234e-01[0m (rms/max) Trust = 1.500e-01 (=) Grad_T = [92m1.400e-03[0m/[0m3.911e-03[0m (rms/max) E (change) = -2043.1683620382 ([0m-7.022e-04[0m) Quality = [0m1.199[0m
+Hessian Eigenvalues: 4.56342e-04 3.50100e-03 9.80458e-03 ... 9.31426e-01 9.71759e-01 1.10608e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   17 : Displace = [0m1.499e-01[0m/[0m3.616e-01[0m (rms/max) Trust = 1.500e-01 (=) Grad_T = [0m1.817e-03[0m/[0m4.840e-03[0m (rms/max) E (change) = -2043.1694958749 ([0m-1.134e-03[0m) Quality = [0m1.291[0m
+Hessian Eigenvalues: 2.45208e-04 3.52224e-03 6.71830e-03 ... 9.30741e-01 9.71912e-01 1.03815e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   18 : Displace = [0m1.438e-01[0m/[0m3.350e-01[0m (rms/max) Trust = 1.500e-01 (=) Grad_T = [0m2.466e-03[0m/[0m8.248e-03[0m (rms/max) E (change) = -2043.1713575898 ([0m-1.862e-03[0m) Quality = [0m1.072[0m
+Hessian Eigenvalues: 2.45208e-04 3.52224e-03 6.71830e-03 ... 9.30741e-01 9.71912e-01 1.03815e+00
+Maximum iterations reached (18); increase --maxiter for more
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: run2/MW.scan00.pyscf.log
+output file: run2/MW.scan00.final.log
+SCAN run2/MW 3.300 -2043.17135757    0.00 conv=False
+geometric-optimize called with the following command line:
+scan2.py run2/Mstart.xyz run2/MW 11 51 3.3,3.0,2.7,2.4,2.15,1.9 --maxsteps 18
+
+                                        [91m())))))))))))))))/[0m                     
+                                    [91m())))))))))))))))))))))))),[0m                
+                                [91m*)))))))))))))))))))))))))))))))))[0m             
+                        [94m#,[0m    [91m()))))))))/[0m                [91m.)))))))))),[0m          
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m.))))))))*[0m        
+                      [94m*%%%%%%,[0m  [91m))[0m              [93m..[0m              [91m,))))))).[0m      
+                        [94m*%%%%%%,[0m         [93m***************/.[0m        [91m.)))))))[0m     
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m/*********************.[0m       [91m)))))))[0m    
+              [94m.%%%%%%#[0m      [94m*%%%%%%,[0m  [93m*******/,[0m     [93m**********,[0m      [91m.))))))[0m   
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**[0m              [93m********[0m      [91m.))))))[0m  
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m,******[0m      [91m/)))))[0m  
+        [94m%%%%%%[0m      [94m.%%%%%%#[0m      [94m*%%%%%%,[0m    [92m,/////.[0m       [93m******[0m      [91m))))))[0m 
+      [94m#%[0m      [94m%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////,[0m      [93m*****/[0m     [91m,)))))[0m 
+    [94m#%%[0m  [94m%%%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+  [94m#%%%%.[0m      [94m%%%%%#[0m      [94m/%%%%%%*[0m      [94m#%%%%%%[0m   [92m/////)[0m     [93m******[0m      [91m))))),[0m
+    [94m#%%%%##%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+      [94m##[0m     [94m%%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////.[0m      [93m*****/[0m     [91m,)))))[0m 
+        [94m#%%%%#[0m      [94m/%%%%%%/[0m      [94m(%%%%%%[0m      [92m/)/)//[0m       [93m******[0m      [91m))))))[0m 
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m*******[0m      [91m))))))[0m  
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**.[0m             [93m/*******[0m      [91m.))))))[0m  
+              [94m*%%%%%%/[0m      [94m(%%%%%%[0m   [93m********/*..,*/*********[0m       [91m*))))))[0m   
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m*********************/[0m        [91m)))))))[0m    
+                        [94m*%%%%%%,[0m         [93m,**************/[0m         [91m,))))))/[0m     
+                      [94m(%%%%%%[0m   [91m()[0m                              [91m))))))))[0m       
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m,)))))))),[0m        
+                        [94m#,[0m    [91m())))))))))[0m                [91m,)))))))))).[0m          
+                                 [91m()))))))))))))))))))))))))))))))/[0m             
+                                    [91m())))))))))))))))))))))))).[0m                
+                                         [91m())))))))))))))),[0m                     
+
+-=# [1;94m geomeTRIC started. Version: 1.1.1 [0m #=-
+Current date and time: 2026-12-14 18:11:15
+#========================================================#
+#| [92m    Arguments passed to driver run_optimizer():     [0m |#
+#========================================================#
+constraints               run2/MW.scan01.constraints.txt 
+convergence_set           GAU_LOOSE 
+customengine              <pyscf.geomopt.geometric_solver.PySCFEngine object at 0x704a75944580> 
+enforce                   0.1 
+input                     /tmp/tmpbpbm9ll8/60b6d3cb-1b22-4a6e-9679-4e09acccb8ad 
+logIni                    /home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/pyscf/geomopt/log.ini 
+maxiter                   18 
+prefix                    run2/MW.scan01 
+tmax                      0.15 
+trust                     0.1 
+----------------------------------------------------------
+Custom engine selected.
+$freeze
+xyz 1
+xyz 2
+xyz 6
+xyz 8
+xyz 14
+xyz 17
+xyz 21
+xyz 24
+xyz 30
+xyz 32
+xyz 33
+$set
+distance 12 52 3.0000
+Bonds will be generated from interatomic distances less than 1.20 times sum of covalent radii
+225 internal coordinates being used (instead of 225 Cartesians)
+Internal coordinate system (atoms numbered from 1):
+Cartesian-X 1
+Cartesian-Y 1
+Cartesian-Z 1
+Cartesian-X 2
+Cartesian-Y 2
+Cartesian-Z 2
+Cartesian-X 6
+Cartesian-Y 6
+Cartesian-Z 6
+Cartesian-X 8
+Cartesian-Y 8
+Cartesian-Z 8
+Cartesian-X 14
+Cartesian-Y 14
+Cartesian-Z 14
+Cartesian-X 17
+Cartesian-Y 17
+Cartesian-Z 17
+Cartesian-X 21
+Cartesian-Y 21
+Cartesian-Z 21
+Cartesian-X 24
+Cartesian-Y 24
+Cartesian-Z 24
+Cartesian-X 30
+Cartesian-Y 30
+Cartesian-Z 30
+Cartesian-X 32
+Cartesian-Y 32
+Cartesian-Z 32
+Cartesian-X 33
+Cartesian-Y 33
+Cartesian-Z 33
+Distance 12-52
+Distance 1-2
+Distance 1-3
+Distance 1-4
+Distance 4-5
+Distance 4-6
+Distance 6-7
+Distance 6-8
+Distance 6-9
+Distance 9-10
+Distance 9-11
+Distance 9-12
+Distance 13-20
+Distance 14-15
+Distance 14-16
+Distance 14-17
+Distance 14-18
+Distance 18-19
+Distance 18-20
+Distance 21-22
+Distance 21-23
+Distance 21-24
+Distance 21-25
+Distance 25-26
+Distance 25-27
+Distance 27-28
+Distance 27-29
+Distance 30-31
+Distance 30-32
+Distance 30-33
+Distance 30-34
+Distance 34-35
+Distance 34-47
+Distance 35-36
+Distance 35-37
+Distance 37-38
+Distance 37-43
+Distance 38-39
+Distance 38-40
+Distance 40-41
+Distance 40-42
+Distance 43-44
+Distance 43-45
+Distance 45-46
+Distance 45-47
+Distance 47-48
+Distance 49-50
+Distance 50-51
+Distance 50-60
+Distance 51-52
+Distance 51-61
+Distance 52-53
+Distance 52-62
+Distance 53-54
+Distance 53-55
+Distance 53-63
+Distance 54-64
+Distance 55-56
+Distance 55-65
+Distance 55-66
+Distance 56-57
+Distance 56-67
+Distance 56-68
+Distance 57-58
+Distance 57-69
+Distance 57-70
+Distance 58-59
+Distance 58-71
+Distance 58-72
+Distance 59-73
+Distance 59-74
+Distance 59-75
+Angle 2-1-4
+Angle 3-1-4
+Angle 1-4-6
+Angle 5-4-6
+Angle 4-6-7
+Angle 4-6-8
+Angle 4-6-9
+Angle 7-6-8
+Angle 7-6-9
+Angle 8-6-9
+Angle 6-9-10
+Angle 6-9-11
+Angle 6-9-12
+Angle 10-9-11
+Angle 10-9-12
+Angle 11-9-12
+Angle 15-14-16
+Angle 15-14-17
+Angle 15-14-18
+Angle 16-14-17
+Angle 16-14-18
+Angle 17-14-18
+Angle 14-18-20
+Angle 19-18-20
+Angle 13-20-18
+Angle 22-21-23
+Angle 22-21-24
+Angle 22-21-25
+Angle 23-21-24
+Angle 23-21-25
+Angle 24-21-25
+Angle 21-25-27
+Angle 26-25-27
+Angle 25-27-29
+Angle 28-27-29
+Angle 31-30-32
+Angle 31-30-33
+Angle 31-30-34
+Angle 32-30-33
+Angle 32-30-34
+Angle 33-30-34
+Angle 30-34-47
+Angle 35-34-47
+Angle 34-35-37
+Angle 36-35-37
+Angle 35-37-43
+Angle 38-37-43
+Angle 37-38-40
+Angle 39-38-40
+Angle 38-40-42
+Angle 41-40-42
+Angle 37-43-45
+Angle 44-43-45
+Angle 43-45-47
+Angle 46-45-47
+Angle 34-47-48
+Angle 45-47-48
+Angle 49-50-60
+Angle 51-50-60
+Angle 50-51-61
+Angle 52-51-61
+Angle 51-52-62
+Angle 53-52-62
+Angle 52-53-54
+Angle 52-53-55
+Angle 52-53-63
+Angle 54-53-55
+Angle 54-53-63
+Angle 55-53-63
+Angle 53-54-64
+Angle 53-55-56
+Angle 53-55-65
+Angle 53-55-66
+Angle 56-55-65
+Angle 56-55-66
+Angle 65-55-66
+Angle 55-56-57
+Angle 55-56-67
+Angle 55-56-68
+Angle 57-56-67
+Angle 57-56-68
+Angle 67-56-68
+Angle 56-57-58
+Angle 56-57-69
+Angle 56-57-70
+Angle 58-57-69
+Angle 58-57-70
+Angle 69-57-70
+Angle 57-58-59
+Angle 57-58-71
+Angle 57-58-72
+Angle 59-58-71
+Angle 59-58-72
+Angle 71-58-72
+Angle 58-59-73
+Angle 58-59-74
+Angle 58-59-75
+Angle 73-59-74
+Angle 73-59-75
+Angle 74-59-75
+Out-of-Plane 1-2-3-4
+Out-of-Plane 4-1-5-6
+Out-of-Plane 18-14-19-20
+Out-of-Plane 25-21-26-27
+Out-of-Plane 27-25-28-29
+Out-of-Plane 34-30-35-47
+Out-of-Plane 35-34-36-37
+Out-of-Plane 37-35-38-43
+Out-of-Plane 38-37-39-40
+Out-of-Plane 40-38-41-42
+Out-of-Plane 43-37-44-45
+Out-of-Plane 45-43-46-47
+Out-of-Plane 47-34-45-48
+Out-of-Plane 50-49-51-60
+Out-of-Plane 51-50-52-61
+Out-of-Plane 52-51-53-62
+Dihedral 2-1-4-5
+Dihedral 2-1-4-6
+Dihedral 3-1-4-5
+Dihedral 3-1-4-6
+Dihedral 1-4-6-7
+Dihedral 1-4-6-8
+Dihedral 1-4-6-9
+Dihedral 5-4-6-7
+Dihedral 5-4-6-8
+Dihedral 5-4-6-9
+Dihedral 4-6-9-10
+Dihedral 4-6-9-11
+Dihedral 4-6-9-12
+Dihedral 7-6-9-10
+Dihedral 7-6-9-11
+Dihedral 7-6-9-12
+Dihedral 8-6-9-10
+Dihedral 8-6-9-11
+Dihedral 8-6-9-12
+Dihedral 15-14-18-19
+Dihedral 15-14-18-20
+Dihedral 16-14-18-19
+Dihedral 16-14-18-20
+Dihedral 17-14-18-19
+Dihedral 17-14-18-20
+Dihedral 14-18-20-13
+Dihedral 19-18-20-13
+Dihedral 22-21-25-26
+Dihedral 22-21-25-27
+Dihedral 23-21-25-26
+Dihedral 23-21-25-27
+Dihedral 24-21-25-26
+Dihedral 24-21-25-27
+Dihedral 21-25-27-28
+Dihedral 21-25-27-29
+Dihedral 26-25-27-28
+Dihedral 26-25-27-29
+Dihedral 31-30-34-35
+Dihedral 31-30-34-47
+Dihedral 32-30-34-35
+Dihedral 32-30-34-47
+Dihedral 33-30-34-35
+Dihedral 33-30-34-47
+Dihedral 30-34-35-36
+Dihedral 30-34-35-37
+Dihedral 47-34-35-36
+Dihedral 47-34-35-37
+Dihedral 30-34-47-45
+Dihedral 30-34-47-48
+Dihedral 35-34-47-45
+Dihedral 35-34-47-48
+Dihedral 34-35-37-38
+Dihedral 34-35-37-43
+Dihedral 36-35-37-38
+Dihedral 36-35-37-43
+Dihedral 35-37-38-39
+Dihedral 35-37-38-40
+Dihedral 43-37-38-39
+Dihedral 43-37-38-40
+Dihedral 35-37-43-44
+Dihedral 35-37-43-45
+Dihedral 38-37-43-44
+Dihedral 38-37-43-45
+Dihedral 37-38-40-41
+Dihedral 37-38-40-42
+Dihedral 39-38-40-41
+Dihedral 39-38-40-42
+Dihedral 37-43-45-46
+Dihedral 37-43-45-47
+Dihedral 44-43-45-46
+Dihedral 44-43-45-47
+Dihedral 43-45-47-34
+Dihedral 43-45-47-48
+Dihedral 46-45-47-34
+Dihedral 46-45-47-48
+Dihedral 49-50-51-52
+Dihedral 49-50-51-61
+Dihedral 60-50-51-52
+Dihedral 60-50-51-61
+Dihedral 50-51-52-53
+Dihedral 50-51-52-62
+Dihedral 61-51-52-53
+Dihedral 61-51-52-62
+Dihedral 51-52-53-54
+Dihedral 51-52-53-55
+Dihedral 51-52-53-63
+Dihedral 62-52-53-54
+Dihedral 62-52-53-55
+Dihedral 62-52-53-63
+Dihedral 52-53-54-64
+Dihedral 55-53-54-64
+Dihedral 63-53-54-64
+Dihedral 52-53-55-56
+Dihedral 52-53-55-65
+Dihedral 52-53-55-66
+Dihedral 54-53-55-56
+Dihedral 54-53-55-65
+Dihedral 54-53-55-66
+Dihedral 63-53-55-56
+Dihedral 63-53-55-65
+Dihedral 63-53-55-66
+Dihedral 53-55-56-57
+Dihedral 53-55-56-67
+Dihedral 53-55-56-68
+Dihedral 65-55-56-57
+Dihedral 65-55-56-67
+Dihedral 65-55-56-68
+Dihedral 66-55-56-57
+Dihedral 66-55-56-67
+Dihedral 66-55-56-68
+Dihedral 55-56-57-58
+Dihedral 55-56-57-69
+Dihedral 55-56-57-70
+Dihedral 67-56-57-58
+Dihedral 67-56-57-69
+Dihedral 67-56-57-70
+Dihedral 68-56-57-58
+Dihedral 68-56-57-69
+Dihedral 68-56-57-70
+Dihedral 56-57-58-59
+Dihedral 56-57-58-71
+Dihedral 56-57-58-72
+Dihedral 69-57-58-59
+Dihedral 69-57-58-71
+Dihedral 69-57-58-72
+Dihedral 70-57-58-59
+Dihedral 70-57-58-71
+Dihedral 70-57-58-72
+Dihedral 57-58-59-73
+Dihedral 57-58-59-74
+Dihedral 57-58-59-75
+Dihedral 71-58-59-73
+Dihedral 71-58-59-74
+Dihedral 71-58-59-75
+Dihedral 72-58-59-73
+Dihedral 72-58-59-74
+Dihedral 72-58-59-75
+Translation-X 1-12
+Translation-X 13-20
+Translation-X 21-29
+Translation-X 30-48
+Translation-X 49-75
+Translation-Y 1-12
+Translation-Y 13-20
+Translation-Y 21-29
+Translation-Y 30-48
+Translation-Y 49-75
+Translation-Z 1-12
+Translation-Z 13-20
+Translation-Z 21-29
+Translation-Z 30-48
+Translation-Z 49-75
+Rotation-A 1-12
+Rotation-A 13-20
+Rotation-A 21-29
+Rotation-A 30-48
+Rotation-A 49-75
+Rotation-B 1-12
+Rotation-B 13-20
+Rotation-B 21-29
+Rotation-B 30-48
+Rotation-B 49-75
+Rotation-C 1-12
+Rotation-C 13-20
+Rotation-C 21-29
+Rotation-C 30-48
+Rotation-C 49-75
+<class 'geometric.internal.CartesianX'> : 11
+<class 'geometric.internal.CartesianY'> : 11
+<class 'geometric.internal.CartesianZ'> : 11
+<class 'geometric.internal.Distance'> : 72
+<class 'geometric.internal.Angle'> : 100
+<class 'geometric.internal.OutOfPlane'> : 16
+<class 'geometric.internal.Dihedral'> : 137
+<class 'geometric.internal.TranslationX'> : 5
+<class 'geometric.internal.TranslationY'> : 5
+<class 'geometric.internal.TranslationZ'> : 5
+<class 'geometric.internal.RotationA'> : 5
+<class 'geometric.internal.RotationB'> : 5
+<class 'geometric.internal.RotationC'> : 5
+Constraint                         Current      Target       Diff.
+Cartesian-X 1                     22.74482    22.74482     0.00000
+Cartesian-Y 1                    -43.20564   -43.20564     0.00000
+Cartesian-Z 1                    -69.90358   -69.90358     0.00000
+Cartesian-X 2                     22.62339    22.62339     0.00000
+Cartesian-Y 2                    -42.56423   -42.56423     0.00000
+Cartesian-Z 2                    -69.01013   -69.01013     0.00000
+Cartesian-X 6                     23.08999    23.08999     0.00000
+Cartesian-Y 6                    -45.57023   -45.57023     0.00000
+Cartesian-Z 6                    -70.72952   -70.72952     0.00000
+Cartesian-X 8                     22.41313    22.41313     0.00000
+Cartesian-Y 8                    -45.68901   -45.68901     0.00000
+Cartesian-Z 8                    -71.58506   -71.58506     0.00000
+Cartesian-X 14                    20.31804    20.31804     0.00000
+Cartesian-Y 14                   -53.74773   -53.74773     0.00000
+Cartesian-Z 14                   -65.63145   -65.63145     0.00000
+Cartesian-X 17                    21.15317    21.15317     0.00000
+Cartesian-Y 17                   -53.28742   -53.28742     0.00000
+Cartesian-Z 17                   -66.19305   -66.19305     0.00000
+Cartesian-X 21                    23.68356    23.68356     0.00000
+Cartesian-Y 21                   -42.68936   -42.68936     0.00000
+Cartesian-Z 21                   -63.99596   -63.99596     0.00000
+Cartesian-X 24                    23.87085    23.87085     0.00000
+Cartesian-Y 24                   -42.25758   -42.25758     0.00000
+Cartesian-Z 24                   -63.01622   -63.01622     0.00000
+Cartesian-X 30                    26.08587    26.08587     0.00000
+Cartesian-Y 30                   -47.80335   -47.80335     0.00000
+Cartesian-Z 30                   -67.26092   -67.26092     0.00000
+Cartesian-X 32                    26.89713    26.89713     0.00000
+Cartesian-Y 32                   -47.32024   -47.32024     0.00000
+Cartesian-Z 32                   -66.60417   -66.60417     0.00000
+Cartesian-X 33                    26.10968    26.10968     0.00000
+Cartesian-Y 33                   -47.48510   -47.48510     0.00000
+Cartesian-Z 33                   -68.45856   -68.45856     0.00000
+Distance 12-52                     3.30000     3.00000     0.30000
+> ===== Optimization Info: ====
+> Job type: Energy minimization
+> Maximum number of optimization cycles: 18
+> Initial / maximum trust radius (Angstrom): 0.100 / 0.150
+> Convergence Criteria:
+> Will converge when all 5 criteria are reached:
+>  |Delta-E| < 1.00e-06
+>  RMS-Ortho-Grad < 1.70e-03
+>  Max-Ortho-Grad < 2.50e-03
+>  RMS-Disp  < 6.70e-03
+>  Max-Disp  < 1.00e-02
+> 
+> Constraints are requested. The following criterion is added:
+>  Max Constraint Violation (in Angstroms/degrees) < 1.00e-02 
+> === End Optimization Info ===
+WARN: Mole.unit (angstrom) is changed to Bohr
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    0 : Gradient = 2.462e-03/8.269e-03 (rms/max) Energy = -2043.1713575714
+Hessian Eigenvalues: 2.30000e-02 2.30000e-02 2.30000e-02 ... 9.28230e-01 9.36511e-01 9.74144e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    1 : Displace = [0m5.256e-02[0m/[0m1.859e-01[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m3.490e-03[0m/[0m1.361e-02[0m (rms/max) E (change) = -2043.1683506050 ([0m+3.007e-03[0m) Quality = [0m0.214[0m
+Constraint                         Current      Target       Diff.
+Distance 12-52                     3.02763     3.00000     0.02763
+Hessian Eigenvalues: 8.18781e-03 2.30000e-02 2.30000e-02 ... 9.28285e-01 9.40499e-01 9.74152e-01
+<<< Enforcing constraint satisfaction >>>
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    2 : Displace = [0m2.623e-02[0m/[0m1.356e-01[0m (rms/max) Trust = 2.628e-02 ([91m-[0m) Grad_T = [0m2.480e-03[0m/[0m9.691e-03[0m (rms/max) E (change) = -2043.1689080526 ([0m-5.574e-04[0m) Quality = [0m0.369[0m
+Hessian Eigenvalues: 9.18695e-03 2.29568e-02 2.30000e-02 ... 9.28264e-01 9.74113e-01 1.01350e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    3 : Displace = [0m2.628e-02[0m/[0m1.137e-01[0m (rms/max) Trust = 2.628e-02 (=) Grad_T = [0m1.701e-03[0m/[0m6.493e-03[0m (rms/max) E (change) = -2043.1699125688 ([0m-1.005e-03[0m) Quality = [0m0.741[0m
+Hessian Eigenvalues: 8.64951e-03 2.26676e-02 2.30000e-02 ... 9.28543e-01 9.74104e-01 9.91017e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    4 : Displace = [0m2.794e-02[0m/[0m9.586e-02[0m (rms/max) Trust = 2.628e-02 (=) Grad_T = [92m1.456e-03[0m/[0m6.006e-03[0m (rms/max) E (change) = -2043.1707244983 ([0m-8.119e-04[0m) Quality = [0m0.773[0m
+Hessian Eigenvalues: 7.90125e-03 2.10405e-02 2.30000e-02 ... 9.31651e-01 9.74117e-01 9.77755e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    5 : Displace = [0m3.780e-02[0m/[0m6.969e-02[0m (rms/max) Trust = 3.716e-02 ([92m+[0m) Grad_T = [92m1.272e-03[0m/[0m4.344e-03[0m (rms/max) E (change) = -2043.1718294482 ([0m-1.105e-03[0m) Quality = [0m1.020[0m
+Hessian Eigenvalues: 5.87615e-03 1.56713e-02 2.30000e-02 ... 9.30369e-01 9.74120e-01 9.77382e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    6 : Displace = [0m5.378e-02[0m/[0m1.913e-01[0m (rms/max) Trust = 5.256e-02 ([92m+[0m) Grad_T = [92m1.452e-03[0m/[0m5.344e-03[0m (rms/max) E (change) = -2043.1723617774 ([0m-5.323e-04[0m) Quality = [0m0.559[0m
+Hessian Eigenvalues: 5.82699e-03 1.34275e-02 2.30000e-02 ... 9.30636e-01 9.74143e-01 9.79505e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    7 : Displace = [0m2.975e-02[0m/[0m6.458e-02[0m (rms/max) Trust = 5.256e-02 (=) Grad_T = [92m1.424e-03[0m/[0m4.400e-03[0m (rms/max) E (change) = -2043.1729005469 ([0m-5.388e-04[0m) Quality = [0m0.760[0m
+Hessian Eigenvalues: 5.64049e-03 1.26221e-02 2.17989e-02 ... 9.30396e-01 9.74164e-01 9.84985e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    8 : Displace = [0m2.045e-02[0m/[0m5.145e-02[0m (rms/max) Trust = 7.432e-02 ([92m+[0m) Grad_T = [92m8.423e-04[0m/[0m2.555e-03[0m (rms/max) E (change) = -2043.1734349306 ([0m-5.344e-04[0m) Quality = [0m1.054[0m
+Hessian Eigenvalues: 5.50947e-03 9.43700e-03 1.88234e-02 ... 9.30612e-01 9.74185e-01 9.81713e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    9 : Displace = [0m3.040e-02[0m/[0m7.096e-02[0m (rms/max) Trust = 1.051e-01 ([92m+[0m) Grad_T = [92m9.781e-04[0m/[0m3.267e-03[0m (rms/max) E (change) = -2043.1738437902 ([0m-4.089e-04[0m) Quality = [0m1.069[0m
+Hessian Eigenvalues: 3.19955e-03 7.33356e-03 1.77342e-02 ... 9.31092e-01 9.74207e-01 9.90231e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   10 : Displace = [0m7.176e-02[0m/[0m2.196e-01[0m (rms/max) Trust = 1.486e-01 ([92m+[0m) Grad_T = [92m1.045e-03[0m/[0m2.943e-03[0m (rms/max) E (change) = -2043.1743272288 ([0m-4.834e-04[0m) Quality = [0m0.829[0m
+Hessian Eigenvalues: 2.27652e-03 7.07958e-03 1.76502e-02 ... 9.31569e-01 9.74207e-01 1.00045e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   11 : Displace = [0m4.076e-02[0m/[0m1.065e-01[0m (rms/max) Trust = 1.500e-01 ([92m+[0m) Grad_T = [92m8.459e-04[0m/[92m2.428e-03[0m (rms/max) E (change) = -2043.1746830789 ([0m-3.559e-04[0m) Quality = [0m0.954[0m
+Hessian Eigenvalues: 2.09675e-03 6.93370e-03 1.55879e-02 ... 9.31307e-01 9.74149e-01 9.75954e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   12 : Displace = [0m3.682e-02[0m/[0m1.058e-01[0m (rms/max) Trust = 1.500e-01 (=) Grad_T = [92m7.550e-04[0m/[92m2.341e-03[0m (rms/max) E (change) = -2043.1751065639 ([0m-4.235e-04[0m) Quality = [0m1.042[0m
+Hessian Eigenvalues: 1.79277e-03 7.22314e-03 9.23409e-03 ... 9.33799e-01 9.74205e-01 1.00514e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   13 : Displace = [0m4.647e-02[0m/[0m1.214e-01[0m (rms/max) Trust = 1.500e-01 (=) Grad_T = [92m9.302e-04[0m/[0m3.316e-03[0m (rms/max) E (change) = -2043.1755664621 ([0m-4.599e-04[0m) Quality = [0m1.284[0m
+Hessian Eigenvalues: 1.02150e-03 5.21500e-03 8.17983e-03 ... 9.33043e-01 9.74219e-01 1.00588e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   14 : Displace = [0m1.314e-01[0m/[0m3.494e-01[0m (rms/max) Trust = 1.500e-01 (=) Grad_T = [92m1.495e-03[0m/[0m5.917e-03[0m (rms/max) E (change) = -2043.1758439045 ([0m-2.774e-04[0m) Quality = [0m0.370[0m
+Hessian Eigenvalues: 1.11563e-03 4.74075e-03 7.45345e-03 ... 9.32844e-01 9.74260e-01 1.00189e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   15 : Displace = [0m2.113e-02[0m/[0m5.911e-02[0m (rms/max) Trust = 1.500e-01 (=) Grad_T = [92m7.420e-04[0m/[92m2.405e-03[0m (rms/max) E (change) = -2043.1763261766 ([0m-4.823e-04[0m) Quality = [0m1.187[0m
+Hessian Eigenvalues: 1.13075e-03 4.52063e-03 7.34005e-03 ... 9.34394e-01 9.74605e-01 1.01093e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   16 : Displace = [0m1.662e-02[0m/[0m4.668e-02[0m (rms/max) Trust = 1.500e-01 (=) Grad_T = [92m5.972e-04[0m/[92m1.731e-03[0m (rms/max) E (change) = -2043.1765076419 ([0m-1.815e-04[0m) Quality = [0m1.049[0m
+Hessian Eigenvalues: 1.06109e-03 4.21025e-03 7.03222e-03 ... 9.31946e-01 9.74500e-01 1.01195e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   17 : Displace = [0m3.742e-02[0m/[0m1.023e-01[0m (rms/max) Trust = 1.500e-01 (=) Grad_T = [92m5.884e-04[0m/[92m1.611e-03[0m (rms/max) E (change) = -2043.1766739460 ([0m-1.663e-04[0m) Quality = [0m1.109[0m
+Hessian Eigenvalues: 1.00998e-03 3.67664e-03 7.28460e-03 ... 9.33571e-01 9.74374e-01 1.03302e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   18 : Displace = [0m1.924e-02[0m/[0m5.789e-02[0m (rms/max) Trust = 1.500e-01 (=) Grad_T = [92m5.686e-04[0m/[92m1.507e-03[0m (rms/max) E (change) = -2043.1768309263 ([0m-1.570e-04[0m) Quality = [0m1.694[0m
+Hessian Eigenvalues: 1.00998e-03 3.67664e-03 7.28460e-03 ... 9.33571e-01 9.74374e-01 1.03302e+00
+Maximum iterations reached (18); increase --maxiter for more
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: run2/MW.scan01.pyscf.log
+output file: run2/MW.scan01.final.log
+SCAN run2/MW 3.000 -2043.17683074   -3.43 conv=False
+geometric-optimize called with the following command line:
+scan2.py run2/Mstart.xyz run2/MW 11 51 3.3,3.0,2.7,2.4,2.15,1.9 --maxsteps 18
+
+                                        [91m())))))))))))))))/[0m                     
+                                    [91m())))))))))))))))))))))))),[0m                
+                                [91m*)))))))))))))))))))))))))))))))))[0m             
+                        [94m#,[0m    [91m()))))))))/[0m                [91m.)))))))))),[0m          
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m.))))))))*[0m        
+                      [94m*%%%%%%,[0m  [91m))[0m              [93m..[0m              [91m,))))))).[0m      
+                        [94m*%%%%%%,[0m         [93m***************/.[0m        [91m.)))))))[0m     
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m/*********************.[0m       [91m)))))))[0m    
+              [94m.%%%%%%#[0m      [94m*%%%%%%,[0m  [93m*******/,[0m     [93m**********,[0m      [91m.))))))[0m   
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**[0m              [93m********[0m      [91m.))))))[0m  
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m,******[0m      [91m/)))))[0m  
+        [94m%%%%%%[0m      [94m.%%%%%%#[0m      [94m*%%%%%%,[0m    [92m,/////.[0m       [93m******[0m      [91m))))))[0m 
+      [94m#%[0m      [94m%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////,[0m      [93m*****/[0m     [91m,)))))[0m 
+    [94m#%%[0m  [94m%%%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+  [94m#%%%%.[0m      [94m%%%%%#[0m      [94m/%%%%%%*[0m      [94m#%%%%%%[0m   [92m/////)[0m     [93m******[0m      [91m))))),[0m
+    [94m#%%%%##%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+      [94m##[0m     [94m%%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////.[0m      [93m*****/[0m     [91m,)))))[0m 
+        [94m#%%%%#[0m      [94m/%%%%%%/[0m      [94m(%%%%%%[0m      [92m/)/)//[0m       [93m******[0m      [91m))))))[0m 
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m*******[0m      [91m))))))[0m  
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**.[0m             [93m/*******[0m      [91m.))))))[0m  
+              [94m*%%%%%%/[0m      [94m(%%%%%%[0m   [93m********/*..,*/*********[0m       [91m*))))))[0m   
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m*********************/[0m        [91m)))))))[0m    
+                        [94m*%%%%%%,[0m         [93m,**************/[0m         [91m,))))))/[0m     
+                      [94m(%%%%%%[0m   [91m()[0m                              [91m))))))))[0m       
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m,)))))))),[0m        
+                        [94m#,[0m    [91m())))))))))[0m                [91m,)))))))))).[0m          
+                                 [91m()))))))))))))))))))))))))))))))/[0m             
+                                    [91m())))))))))))))))))))))))).[0m                
+                                         [91m())))))))))))))),[0m                     
+
+-=# [1;94m geomeTRIC started. Version: 1.1.1 [0m #=-
+Current date and time: 2026-12-14 18:51:54
+#========================================================#
+#| [92m    Arguments passed to driver run_optimizer():     [0m |#
+#========================================================#
+constraints               run2/MW.scan02.constraints.txt 
+convergence_set           GAU_LOOSE 
+customengine              <pyscf.geomopt.geometric_solver.PySCFEngine object at 0x704a75d1a1d0> 
+enforce                   0.1 
+input                     /tmp/tmpbrmqhibs/30f236d5-8159-4b27-b486-26774a7c5eee 
+logIni                    /home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/pyscf/geomopt/log.ini 
+maxiter                   18 
+prefix                    run2/MW.scan02 
+tmax                      0.15 
+trust                     0.1 
+----------------------------------------------------------
+Custom engine selected.
+$freeze
+xyz 1
+xyz 2
+xyz 6
+xyz 8
+xyz 14
+xyz 17
+xyz 21
+xyz 24
+xyz 30
+xyz 32
+xyz 33
+$set
+distance 12 52 2.7000
+Bonds will be generated from interatomic distances less than 1.20 times sum of covalent radii
+225 internal coordinates being used (instead of 225 Cartesians)
+Internal coordinate system (atoms numbered from 1):
+Cartesian-X 1
+Cartesian-Y 1
+Cartesian-Z 1
+Cartesian-X 2
+Cartesian-Y 2
+Cartesian-Z 2
+Cartesian-X 6
+Cartesian-Y 6
+Cartesian-Z 6
+Cartesian-X 8
+Cartesian-Y 8
+Cartesian-Z 8
+Cartesian-X 14
+Cartesian-Y 14
+Cartesian-Z 14
+Cartesian-X 17
+Cartesian-Y 17
+Cartesian-Z 17
+Cartesian-X 21
+Cartesian-Y 21
+Cartesian-Z 21
+Cartesian-X 24
+Cartesian-Y 24
+Cartesian-Z 24
+Cartesian-X 30
+Cartesian-Y 30
+Cartesian-Z 30
+Cartesian-X 32
+Cartesian-Y 32
+Cartesian-Z 32
+Cartesian-X 33
+Cartesian-Y 33
+Cartesian-Z 33
+Distance 12-52
+Distance 1-2
+Distance 1-3
+Distance 1-4
+Distance 4-5
+Distance 4-6
+Distance 6-7
+Distance 6-8
+Distance 6-9
+Distance 9-10
+Distance 9-11
+Distance 9-12
+Distance 13-20
+Distance 14-15
+Distance 14-16
+Distance 14-17
+Distance 14-18
+Distance 18-19
+Distance 18-20
+Distance 21-22
+Distance 21-23
+Distance 21-24
+Distance 21-25
+Distance 25-26
+Distance 25-27
+Distance 27-28
+Distance 27-29
+Distance 30-31
+Distance 30-32
+Distance 30-33
+Distance 30-34
+Distance 34-35
+Distance 34-47
+Distance 35-36
+Distance 35-37
+Distance 37-38
+Distance 37-43
+Distance 38-39
+Distance 38-40
+Distance 40-41
+Distance 40-42
+Distance 43-44
+Distance 43-45
+Distance 45-46
+Distance 45-47
+Distance 47-48
+Distance 49-50
+Distance 50-51
+Distance 50-60
+Distance 51-52
+Distance 51-61
+Distance 52-53
+Distance 52-62
+Distance 53-54
+Distance 53-55
+Distance 53-63
+Distance 54-64
+Distance 55-56
+Distance 55-65
+Distance 55-66
+Distance 56-57
+Distance 56-67
+Distance 56-68
+Distance 57-58
+Distance 57-69
+Distance 57-70
+Distance 58-59
+Distance 58-71
+Distance 58-72
+Distance 59-73
+Distance 59-74
+Distance 59-75
+Angle 2-1-4
+Angle 3-1-4
+Angle 1-4-6
+Angle 5-4-6
+Angle 4-6-7
+Angle 4-6-8
+Angle 4-6-9
+Angle 7-6-8
+Angle 7-6-9
+Angle 8-6-9
+Angle 6-9-10
+Angle 6-9-11
+Angle 6-9-12
+Angle 10-9-11
+Angle 10-9-12
+Angle 11-9-12
+Angle 15-14-16
+Angle 15-14-17
+Angle 15-14-18
+Angle 16-14-17
+Angle 16-14-18
+Angle 17-14-18
+Angle 14-18-20
+Angle 19-18-20
+Angle 13-20-18
+Angle 22-21-23
+Angle 22-21-24
+Angle 22-21-25
+Angle 23-21-24
+Angle 23-21-25
+Angle 24-21-25
+Angle 21-25-27
+Angle 26-25-27
+Angle 25-27-29
+Angle 28-27-29
+Angle 31-30-32
+Angle 31-30-33
+Angle 31-30-34
+Angle 32-30-33
+Angle 32-30-34
+Angle 33-30-34
+Angle 30-34-47
+Angle 35-34-47
+Angle 34-35-37
+Angle 36-35-37
+Angle 35-37-43
+Angle 38-37-43
+Angle 37-38-40
+Angle 39-38-40
+Angle 38-40-42
+Angle 41-40-42
+Angle 37-43-45
+Angle 44-43-45
+Angle 43-45-47
+Angle 46-45-47
+Angle 34-47-48
+Angle 45-47-48
+Angle 49-50-60
+Angle 51-50-60
+Angle 50-51-61
+Angle 52-51-61
+Angle 51-52-62
+Angle 53-52-62
+Angle 52-53-54
+Angle 52-53-55
+Angle 52-53-63
+Angle 54-53-55
+Angle 54-53-63
+Angle 55-53-63
+Angle 53-54-64
+Angle 53-55-56
+Angle 53-55-65
+Angle 53-55-66
+Angle 56-55-65
+Angle 56-55-66
+Angle 65-55-66
+Angle 55-56-57
+Angle 55-56-67
+Angle 55-56-68
+Angle 57-56-67
+Angle 57-56-68
+Angle 67-56-68
+Angle 56-57-58
+Angle 56-57-69
+Angle 56-57-70
+Angle 58-57-69
+Angle 58-57-70
+Angle 69-57-70
+Angle 57-58-59
+Angle 57-58-71
+Angle 57-58-72
+Angle 59-58-71
+Angle 59-58-72
+Angle 71-58-72
+Angle 58-59-73
+Angle 58-59-74
+Angle 58-59-75
+Angle 73-59-74
+Angle 73-59-75
+Angle 74-59-75
+Out-of-Plane 1-2-3-4
+Out-of-Plane 4-1-5-6
+Out-of-Plane 18-14-19-20
+Out-of-Plane 25-21-26-27
+Out-of-Plane 27-25-28-29
+Out-of-Plane 34-30-35-47
+Out-of-Plane 35-34-36-37
+Out-of-Plane 37-35-38-43
+Out-of-Plane 38-37-39-40
+Out-of-Plane 40-38-41-42
+Out-of-Plane 43-37-44-45
+Out-of-Plane 45-43-46-47
+Out-of-Plane 47-34-45-48
+Out-of-Plane 50-49-51-60
+Out-of-Plane 51-50-52-61
+Out-of-Plane 52-51-53-62
+Dihedral 2-1-4-5
+Dihedral 2-1-4-6
+Dihedral 3-1-4-5
+Dihedral 3-1-4-6
+Dihedral 1-4-6-7
+Dihedral 1-4-6-8
+Dihedral 1-4-6-9
+Dihedral 5-4-6-7
+Dihedral 5-4-6-8
+Dihedral 5-4-6-9
+Dihedral 4-6-9-10
+Dihedral 4-6-9-11
+Dihedral 4-6-9-12
+Dihedral 7-6-9-10
+Dihedral 7-6-9-11
+Dihedral 7-6-9-12
+Dihedral 8-6-9-10
+Dihedral 8-6-9-11
+Dihedral 8-6-9-12
+Dihedral 15-14-18-19
+Dihedral 15-14-18-20
+Dihedral 16-14-18-19
+Dihedral 16-14-18-20
+Dihedral 17-14-18-19
+Dihedral 17-14-18-20
+Dihedral 14-18-20-13
+Dihedral 19-18-20-13
+Dihedral 22-21-25-26
+Dihedral 22-21-25-27
+Dihedral 23-21-25-26
+Dihedral 23-21-25-27
+Dihedral 24-21-25-26
+Dihedral 24-21-25-27
+Dihedral 21-25-27-28
+Dihedral 21-25-27-29
+Dihedral 26-25-27-28
+Dihedral 26-25-27-29
+Dihedral 31-30-34-35
+Dihedral 31-30-34-47
+Dihedral 32-30-34-35
+Dihedral 32-30-34-47
+Dihedral 33-30-34-35
+Dihedral 33-30-34-47
+Dihedral 30-34-35-36
+Dihedral 30-34-35-37
+Dihedral 47-34-35-36
+Dihedral 47-34-35-37
+Dihedral 30-34-47-45
+Dihedral 30-34-47-48
+Dihedral 35-34-47-45
+Dihedral 35-34-47-48
+Dihedral 34-35-37-38
+Dihedral 34-35-37-43
+Dihedral 36-35-37-38
+Dihedral 36-35-37-43
+Dihedral 35-37-38-39
+Dihedral 35-37-38-40
+Dihedral 43-37-38-39
+Dihedral 43-37-38-40
+Dihedral 35-37-43-44
+Dihedral 35-37-43-45
+Dihedral 38-37-43-44
+Dihedral 38-37-43-45
+Dihedral 37-38-40-41
+Dihedral 37-38-40-42
+Dihedral 39-38-40-41
+Dihedral 39-38-40-42
+Dihedral 37-43-45-46
+Dihedral 37-43-45-47
+Dihedral 44-43-45-46
+Dihedral 44-43-45-47
+Dihedral 43-45-47-34
+Dihedral 43-45-47-48
+Dihedral 46-45-47-34
+Dihedral 46-45-47-48
+Dihedral 49-50-51-52
+Dihedral 49-50-51-61
+Dihedral 60-50-51-52
+Dihedral 60-50-51-61
+Dihedral 50-51-52-53
+Dihedral 50-51-52-62
+Dihedral 61-51-52-53
+Dihedral 61-51-52-62
+Dihedral 51-52-53-54
+Dihedral 51-52-53-55
+Dihedral 51-52-53-63
+Dihedral 62-52-53-54
+Dihedral 62-52-53-55
+Dihedral 62-52-53-63
+Dihedral 52-53-54-64
+Dihedral 55-53-54-64
+Dihedral 63-53-54-64
+Dihedral 52-53-55-56
+Dihedral 52-53-55-65
+Dihedral 52-53-55-66
+Dihedral 54-53-55-56
+Dihedral 54-53-55-65
+Dihedral 54-53-55-66
+Dihedral 63-53-55-56
+Dihedral 63-53-55-65
+Dihedral 63-53-55-66
+Dihedral 53-55-56-57
+Dihedral 53-55-56-67
+Dihedral 53-55-56-68
+Dihedral 65-55-56-57
+Dihedral 65-55-56-67
+Dihedral 65-55-56-68
+Dihedral 66-55-56-57
+Dihedral 66-55-56-67
+Dihedral 66-55-56-68
+Dihedral 55-56-57-58
+Dihedral 55-56-57-69
+Dihedral 55-56-57-70
+Dihedral 67-56-57-58
+Dihedral 67-56-57-69
+Dihedral 67-56-57-70
+Dihedral 68-56-57-58
+Dihedral 68-56-57-69
+Dihedral 68-56-57-70
+Dihedral 56-57-58-59
+Dihedral 56-57-58-71
+Dihedral 56-57-58-72
+Dihedral 69-57-58-59
+Dihedral 69-57-58-71
+Dihedral 69-57-58-72
+Dihedral 70-57-58-59
+Dihedral 70-57-58-71
+Dihedral 70-57-58-72
+Dihedral 57-58-59-73
+Dihedral 57-58-59-74
+Dihedral 57-58-59-75
+Dihedral 71-58-59-73
+Dihedral 71-58-59-74
+Dihedral 71-58-59-75
+Dihedral 72-58-59-73
+Dihedral 72-58-59-74
+Dihedral 72-58-59-75
+Translation-X 1-12
+Translation-X 13-20
+Translation-X 21-29
+Translation-X 30-48
+Translation-X 49-75
+Translation-Y 1-12
+Translation-Y 13-20
+Translation-Y 21-29
+Translation-Y 30-48
+Translation-Y 49-75
+Translation-Z 1-12
+Translation-Z 13-20
+Translation-Z 21-29
+Translation-Z 30-48
+Translation-Z 49-75
+Rotation-A 1-12
+Rotation-A 13-20
+Rotation-A 21-29
+Rotation-A 30-48
+Rotation-A 49-75
+Rotation-B 1-12
+Rotation-B 13-20
+Rotation-B 21-29
+Rotation-B 30-48
+Rotation-B 49-75
+Rotation-C 1-12
+Rotation-C 13-20
+Rotation-C 21-29
+Rotation-C 30-48
+Rotation-C 49-75
+<class 'geometric.internal.CartesianX'> : 11
+<class 'geometric.internal.CartesianY'> : 11
+<class 'geometric.internal.CartesianZ'> : 11
+<class 'geometric.internal.Distance'> : 72
+<class 'geometric.internal.Angle'> : 100
+<class 'geometric.internal.OutOfPlane'> : 16
+<class 'geometric.internal.Dihedral'> : 137
+<class 'geometric.internal.TranslationX'> : 5
+<class 'geometric.internal.TranslationY'> : 5
+<class 'geometric.internal.TranslationZ'> : 5
+<class 'geometric.internal.RotationA'> : 5
+<class 'geometric.internal.RotationB'> : 5
+<class 'geometric.internal.RotationC'> : 5
+Constraint                         Current      Target       Diff.
+Cartesian-X 1                     22.74482    22.74482     0.00000
+Cartesian-Y 1                    -43.20564   -43.20564     0.00000
+Cartesian-Z 1                    -69.90358   -69.90358     0.00000
+Cartesian-X 2                     22.62339    22.62339     0.00000
+Cartesian-Y 2                    -42.56423   -42.56423     0.00000
+Cartesian-Z 2                    -69.01013   -69.01013     0.00000
+Cartesian-X 6                     23.08999    23.08999     0.00000
+Cartesian-Y 6                    -45.57023   -45.57023     0.00000
+Cartesian-Z 6                    -70.72952   -70.72952     0.00000
+Cartesian-X 8                     22.41313    22.41313     0.00000
+Cartesian-Y 8                    -45.68901   -45.68901     0.00000
+Cartesian-Z 8                    -71.58506   -71.58506     0.00000
+Cartesian-X 14                    20.31804    20.31804     0.00000
+Cartesian-Y 14                   -53.74773   -53.74773     0.00000
+Cartesian-Z 14                   -65.63145   -65.63145     0.00000
+Cartesian-X 17                    21.15317    21.15317     0.00000
+Cartesian-Y 17                   -53.28742   -53.28742     0.00000
+Cartesian-Z 17                   -66.19305   -66.19305     0.00000
+Cartesian-X 21                    23.68356    23.68356     0.00000
+Cartesian-Y 21                   -42.68936   -42.68936     0.00000
+Cartesian-Z 21                   -63.99596   -63.99596     0.00000
+Cartesian-X 24                    23.87085    23.87085     0.00000
+Cartesian-Y 24                   -42.25758   -42.25758     0.00000
+Cartesian-Z 24                   -63.01622   -63.01622     0.00000
+Cartesian-X 30                    26.08587    26.08587     0.00000
+Cartesian-Y 30                   -47.80335   -47.80335     0.00000
+Cartesian-Z 30                   -67.26092   -67.26092     0.00000
+Cartesian-X 32                    26.89713    26.89713     0.00000
+Cartesian-Y 32                   -47.32024   -47.32024     0.00000
+Cartesian-Z 32                   -66.60417   -66.60417     0.00000
+Cartesian-X 33                    26.10968    26.10968     0.00000
+Cartesian-Y 33                   -47.48510   -47.48510     0.00000
+Cartesian-Z 33                   -68.45856   -68.45856     0.00000
+Distance 12-52                     3.00000     2.70000     0.30000
+> ===== Optimization Info: ====
+> Job type: Energy minimization
+> Maximum number of optimization cycles: 18
+> Initial / maximum trust radius (Angstrom): 0.100 / 0.150
+> Convergence Criteria:
+> Will converge when all 5 criteria are reached:
+>  |Delta-E| < 1.00e-06
+>  RMS-Ortho-Grad < 1.70e-03
+>  Max-Ortho-Grad < 2.50e-03
+>  RMS-Disp  < 6.70e-03
+>  Max-Disp  < 1.00e-02
+> 
+> Constraints are requested. The following criterion is added:
+>  Max Constraint Violation (in Angstroms/degrees) < 1.00e-02 
+> === End Optimization Info ===
+WARN: Mole.unit (angstrom) is changed to Bohr
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    0 : Gradient = 5.651e-04/1.498e-03 (rms/max) Energy = -2043.1768307405
+Hessian Eigenvalues: 2.30000e-02 2.30000e-02 2.30000e-02 ... 9.21700e-01 9.24084e-01 9.70239e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    1 : Displace = [0m5.578e-02[0m/[0m1.755e-01[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m2.801e-03[0m/[0m1.455e-02[0m (rms/max) E (change) = -2043.1696685610 ([0m+7.162e-03[0m) Quality = [0m0.403[0m
+Constraint                         Current      Target       Diff.
+Distance 12-52                     2.72428     2.70000     0.02428
+Hessian Eigenvalues: 9.24573e-03 2.30000e-02 2.30000e-02 ... 9.21694e-01 9.24118e-01 9.70247e-01
+<<< Enforcing constraint satisfaction >>>
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    2 : Displace = [0m7.460e-02[0m/[0m3.672e-01[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m2.563e-03[0m/[0m1.006e-02[0m (rms/max) E (change) = -2043.1687335831 ([91m+9.350e-04[0m) Quality = [91m-0.562[0m
+Hessian Eigenvalues: 1.06199e-02 2.14731e-02 2.30000e-02 ... 9.24087e-01 9.70241e-01 1.00983e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    3 : Displace = [0m3.966e-02[0m/[0m1.927e-01[0m (rms/max) Trust = 3.730e-02 ([91m-[0m) Grad_T = [92m1.355e-03[0m/[0m6.851e-03[0m (rms/max) E (change) = -2043.1705893245 ([0m-1.856e-03[0m) Quality = [0m0.758[0m
+Hessian Eigenvalues: 1.06192e-02 2.19282e-02 2.29910e-02 ... 9.24084e-01 9.70243e-01 1.16091e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    4 : Displace = [0m3.943e-02[0m/[0m1.060e-01[0m (rms/max) Trust = 5.275e-02 ([92m+[0m) Grad_T = [0m1.752e-03[0m/[0m7.625e-03[0m (rms/max) E (change) = -2043.1703836270 ([91m+2.057e-04[0m) Quality = [91m-0.252[0m
+Hessian Eigenvalues: 9.65838e-03 1.75068e-02 2.26509e-02 ... 9.24083e-01 9.70243e-01 1.15962e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    5 : Displace = [0m2.146e-02[0m/[0m7.072e-02[0m (rms/max) Trust = 1.971e-02 ([91m-[0m) Grad_T = [92m6.503e-04[0m/[92m2.180e-03[0m (rms/max) E (change) = -2043.1710931111 ([0m-7.095e-04[0m) Quality = [0m0.803[0m
+Hessian Eigenvalues: 9.63578e-03 1.78064e-02 2.26505e-02 ... 9.24113e-01 9.70250e-01 1.15576e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    6 : Displace = [0m1.760e-02[0m/[0m7.017e-02[0m (rms/max) Trust = 2.788e-02 ([92m+[0m) Grad_T = [92m7.598e-04[0m/[0m3.390e-03[0m (rms/max) E (change) = -2043.1711717059 ([0m-7.859e-05[0m) Quality = [0m0.364[0m
+Hessian Eigenvalues: 9.50859e-03 1.71896e-02 2.02329e-02 ... 9.24153e-01 9.70244e-01 1.14907e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    7 : Displace = [0m1.171e-02[0m/[0m3.930e-02[0m (rms/max) Trust = 2.788e-02 (=) Grad_T = [92m4.467e-04[0m/[92m1.571e-03[0m (rms/max) E (change) = -2043.1713058509 ([0m-1.341e-04[0m) Quality = [0m0.742[0m
+Hessian Eigenvalues: 9.33363e-03 1.60129e-02 2.07442e-02 ... 9.24165e-01 9.70248e-01 1.15142e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    8 : Displace = [0m1.386e-02[0m/[0m3.176e-02[0m (rms/max) Trust = 2.788e-02 (=) Grad_T = [92m4.944e-04[0m/[92m1.925e-03[0m (rms/max) E (change) = -2043.1713393754 ([0m-3.352e-05[0m) Quality = [0m0.376[0m
+Hessian Eigenvalues: 8.46404e-03 1.42579e-02 1.96532e-02 ... 9.24393e-01 9.70258e-01 1.15505e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    9 : Displace = [0m9.893e-03[0m/[0m3.550e-02[0m (rms/max) Trust = 2.788e-02 (=) Grad_T = [92m4.611e-04[0m/[92m1.927e-03[0m (rms/max) E (change) = -2043.1714102501 ([0m-7.087e-05[0m) Quality = [0m0.928[0m
+Hessian Eigenvalues: 7.82711e-03 1.16725e-02 1.79962e-02 ... 9.24092e-01 9.70250e-01 1.14358e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   10 : Displace = [0m1.270e-02[0m/[0m2.548e-02[0m (rms/max) Trust = 3.943e-02 ([92m+[0m) Grad_T = [92m3.477e-04[0m/[92m1.550e-03[0m (rms/max) E (change) = -2043.1714785744 ([0m-6.832e-05[0m) Quality = [0m0.873[0m
+Hessian Eigenvalues: 6.10064e-03 9.78954e-03 1.82927e-02 ... 9.24070e-01 9.70253e-01 1.19837e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   11 : Displace = [0m1.357e-02[0m/[0m2.637e-02[0m (rms/max) Trust = 5.576e-02 ([92m+[0m) Grad_T = [92m2.556e-04[0m/[92m7.361e-04[0m (rms/max) E (change) = -2043.1715344248 ([0m-5.585e-05[0m) Quality = [0m1.206[0m
+Hessian Eigenvalues: 2.85864e-03 9.61552e-03 1.82887e-02 ... 9.24119e-01 9.70302e-01 1.15757e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   12 : Displace = [0m2.668e-02[0m/[0m5.323e-02[0m (rms/max) Trust = 7.885e-02 ([92m+[0m) Grad_T = [92m3.267e-04[0m/[92m1.325e-03[0m (rms/max) E (change) = -2043.1715642202 ([0m-2.980e-05[0m) Quality = [0m0.465[0m
+Hessian Eigenvalues: 2.12909e-03 9.44430e-03 1.84043e-02 ... 9.24190e-01 9.70287e-01 1.18623e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   13 : Displace = [0m1.232e-02[0m/[0m2.615e-02[0m (rms/max) Trust = 7.885e-02 (=) Grad_T = [92m2.727e-04[0m/[92m9.963e-04[0m (rms/max) E (change) = -2043.1715915046 ([0m-2.728e-05[0m) Quality = [0m0.621[0m
+Hessian Eigenvalues: 2.26144e-03 9.21787e-03 1.72265e-02 ... 9.24272e-01 9.70286e-01 1.17332e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   14 : Displace = [0m7.463e-03[0m/[0m1.955e-02[0m (rms/max) Trust = 7.885e-02 (=) Grad_T = [92m2.076e-04[0m/[92m6.312e-04[0m (rms/max) E (change) = -2043.1716413832 ([0m-4.988e-05[0m) Quality = [0m1.748[0m
+Hessian Eigenvalues: 2.26203e-03 8.38644e-03 1.32263e-02 ... 9.24280e-01 9.70165e-01 1.18908e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   15 : Displace = [0m9.089e-03[0m/[0m2.518e-02[0m (rms/max) Trust = 1.115e-01 ([92m+[0m) Grad_T = [92m1.901e-04[0m/[92m6.122e-04[0m (rms/max) E (change) = -2043.1716761861 ([0m-3.480e-05[0m) Quality = [0m1.400[0m
+Hessian Eigenvalues: 2.04756e-03 6.31883e-03 1.05027e-02 ... 9.25659e-01 9.70290e-01 1.18945e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   16 : Displace = [0m1.194e-02[0m/[0m2.934e-02[0m (rms/max) Trust = 1.500e-01 ([92m+[0m) Grad_T = [92m1.531e-04[0m/[92m3.470e-04[0m (rms/max) E (change) = -2043.1717128469 ([0m-3.666e-05[0m) Quality = [0m1.502[0m
+Hessian Eigenvalues: 1.47731e-03 5.48977e-03 9.43702e-03 ... 9.25702e-01 9.70428e-01 1.18964e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   17 : Displace = [0m1.392e-02[0m/[0m3.899e-02[0m (rms/max) Trust = 1.500e-01 (=) Grad_T = [92m1.676e-04[0m/[92m4.537e-04[0m (rms/max) E (change) = -2043.1717515141 ([0m-3.867e-05[0m) Quality = [0m1.680[0m
+Hessian Eigenvalues: 8.80244e-04 4.38244e-03 9.01637e-03 ... 9.28708e-01 9.70426e-01 1.19976e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   18 : Displace = [0m2.946e-02[0m/[0m9.715e-02[0m (rms/max) Trust = 1.500e-01 (=) Grad_T = [92m2.703e-04[0m/[92m7.447e-04[0m (rms/max) E (change) = -2043.1718367999 ([0m-8.529e-05[0m) Quality = [0m1.697[0m
+Hessian Eigenvalues: 8.80244e-04 4.38244e-03 9.01637e-03 ... 9.28708e-01 9.70426e-01 1.19976e+00
+Maximum iterations reached (18); increase --maxiter for more
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: run2/MW.scan02.pyscf.log
+output file: run2/MW.scan02.final.log
+SCAN run2/MW 2.700 -2043.17183665   -0.30 conv=False
+geometric-optimize called with the following command line:
+scan2.py run2/Mstart.xyz run2/MW 11 51 3.3,3.0,2.7,2.4,2.15,1.9 --maxsteps 18
+
+                                        [91m())))))))))))))))/[0m                     
+                                    [91m())))))))))))))))))))))))),[0m                
+                                [91m*)))))))))))))))))))))))))))))))))[0m             
+                        [94m#,[0m    [91m()))))))))/[0m                [91m.)))))))))),[0m          
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m.))))))))*[0m        
+                      [94m*%%%%%%,[0m  [91m))[0m              [93m..[0m              [91m,))))))).[0m      
+                        [94m*%%%%%%,[0m         [93m***************/.[0m        [91m.)))))))[0m     
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m/*********************.[0m       [91m)))))))[0m    
+              [94m.%%%%%%#[0m      [94m*%%%%%%,[0m  [93m*******/,[0m     [93m**********,[0m      [91m.))))))[0m   
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**[0m              [93m********[0m      [91m.))))))[0m  
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m,******[0m      [91m/)))))[0m  
+        [94m%%%%%%[0m      [94m.%%%%%%#[0m      [94m*%%%%%%,[0m    [92m,/////.[0m       [93m******[0m      [91m))))))[0m 
+      [94m#%[0m      [94m%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////,[0m      [93m*****/[0m     [91m,)))))[0m 
+    [94m#%%[0m  [94m%%%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+  [94m#%%%%.[0m      [94m%%%%%#[0m      [94m/%%%%%%*[0m      [94m#%%%%%%[0m   [92m/////)[0m     [93m******[0m      [91m))))),[0m
+    [94m#%%%%##%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+      [94m##[0m     [94m%%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////.[0m      [93m*****/[0m     [91m,)))))[0m 
+        [94m#%%%%#[0m      [94m/%%%%%%/[0m      [94m(%%%%%%[0m      [92m/)/)//[0m       [93m******[0m      [91m))))))[0m 
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m*******[0m      [91m))))))[0m  
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**.[0m             [93m/*******[0m      [91m.))))))[0m  
+              [94m*%%%%%%/[0m      [94m(%%%%%%[0m   [93m********/*..,*/*********[0m       [91m*))))))[0m   
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m*********************/[0m        [91m)))))))[0m    
+                        [94m*%%%%%%,[0m         [93m,**************/[0m         [91m,))))))/[0m     
+                      [94m(%%%%%%[0m   [91m()[0m                              [91m))))))))[0m       
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m,)))))))),[0m        
+                        [94m#,[0m    [91m())))))))))[0m                [91m,)))))))))).[0m          
+                                 [91m()))))))))))))))))))))))))))))))/[0m             
+                                    [91m())))))))))))))))))))))))).[0m                
+                                         [91m())))))))))))))),[0m                     
+
+-=# [1;94m geomeTRIC started. Version: 1.1.1 [0m #=-
+Current date and time: 2026-12-14 19:30:19
+#========================================================#
+#| [92m    Arguments passed to driver run_optimizer():     [0m |#
+#========================================================#
+constraints               run2/MW.scan03.constraints.txt 
+convergence_set           GAU_LOOSE 
+customengine              <pyscf.geomopt.geometric_solver.PySCFEngine object at 0x704a755b9840> 
+enforce                   0.1 
+input                     /tmp/tmpzi53f2_2/749a6695-e0d7-43d5-bd49-3acf301a4eb7 
+logIni                    /home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/pyscf/geomopt/log.ini 
+maxiter                   18 
+prefix                    run2/MW.scan03 
+tmax                      0.15 
+trust                     0.1 
+----------------------------------------------------------
+Custom engine selected.
+$freeze
+xyz 1
+xyz 2
+xyz 6
+xyz 8
+xyz 14
+xyz 17
+xyz 21
+xyz 24
+xyz 30
+xyz 32
+xyz 33
+$set
+distance 12 52 2.4000
+Bonds will be generated from interatomic distances less than 1.20 times sum of covalent radii
+225 internal coordinates being used (instead of 225 Cartesians)
+Internal coordinate system (atoms numbered from 1):
+Cartesian-X 1
+Cartesian-Y 1
+Cartesian-Z 1
+Cartesian-X 2
+Cartesian-Y 2
+Cartesian-Z 2
+Cartesian-X 6
+Cartesian-Y 6
+Cartesian-Z 6
+Cartesian-X 8
+Cartesian-Y 8
+Cartesian-Z 8
+Cartesian-X 14
+Cartesian-Y 14
+Cartesian-Z 14
+Cartesian-X 17
+Cartesian-Y 17
+Cartesian-Z 17
+Cartesian-X 21
+Cartesian-Y 21
+Cartesian-Z 21
+Cartesian-X 24
+Cartesian-Y 24
+Cartesian-Z 24
+Cartesian-X 30
+Cartesian-Y 30
+Cartesian-Z 30
+Cartesian-X 32
+Cartesian-Y 32
+Cartesian-Z 32
+Cartesian-X 33
+Cartesian-Y 33
+Cartesian-Z 33
+Distance 12-52
+Distance 1-2
+Distance 1-3
+Distance 1-4
+Distance 4-5
+Distance 4-6
+Distance 6-7
+Distance 6-8
+Distance 6-9
+Distance 9-10
+Distance 9-11
+Distance 9-12
+Distance 13-20
+Distance 14-15
+Distance 14-16
+Distance 14-17
+Distance 14-18
+Distance 18-19
+Distance 18-20
+Distance 21-22
+Distance 21-23
+Distance 21-24
+Distance 21-25
+Distance 25-26
+Distance 25-27
+Distance 27-28
+Distance 27-29
+Distance 30-31
+Distance 30-32
+Distance 30-33
+Distance 30-34
+Distance 34-35
+Distance 34-47
+Distance 35-36
+Distance 35-37
+Distance 37-38
+Distance 37-43
+Distance 38-39
+Distance 38-40
+Distance 40-41
+Distance 40-42
+Distance 43-44
+Distance 43-45
+Distance 45-46
+Distance 45-47
+Distance 47-48
+Distance 49-50
+Distance 50-51
+Distance 50-60
+Distance 51-52
+Distance 51-61
+Distance 52-53
+Distance 52-62
+Distance 53-54
+Distance 53-55
+Distance 53-63
+Distance 54-64
+Distance 55-56
+Distance 55-65
+Distance 55-66
+Distance 56-57
+Distance 56-67
+Distance 56-68
+Distance 57-58
+Distance 57-69
+Distance 57-70
+Distance 58-59
+Distance 58-71
+Distance 58-72
+Distance 59-73
+Distance 59-74
+Distance 59-75
+Angle 2-1-4
+Angle 3-1-4
+Angle 1-4-6
+Angle 5-4-6
+Angle 4-6-7
+Angle 4-6-8
+Angle 4-6-9
+Angle 7-6-8
+Angle 7-6-9
+Angle 8-6-9
+Angle 6-9-10
+Angle 6-9-11
+Angle 6-9-12
+Angle 10-9-11
+Angle 10-9-12
+Angle 11-9-12
+Angle 15-14-16
+Angle 15-14-17
+Angle 15-14-18
+Angle 16-14-17
+Angle 16-14-18
+Angle 17-14-18
+Angle 14-18-20
+Angle 19-18-20
+Angle 13-20-18
+Angle 22-21-23
+Angle 22-21-24
+Angle 22-21-25
+Angle 23-21-24
+Angle 23-21-25
+Angle 24-21-25
+Angle 21-25-27
+Angle 26-25-27
+Angle 25-27-29
+Angle 28-27-29
+Angle 31-30-32
+Angle 31-30-33
+Angle 31-30-34
+Angle 32-30-33
+Angle 32-30-34
+Angle 33-30-34
+Angle 30-34-47
+Angle 35-34-47
+Angle 34-35-37
+Angle 36-35-37
+Angle 35-37-43
+Angle 38-37-43
+Angle 37-38-40
+Angle 39-38-40
+Angle 38-40-42
+Angle 41-40-42
+Angle 37-43-45
+Angle 44-43-45
+Angle 43-45-47
+Angle 46-45-47
+Angle 34-47-48
+Angle 45-47-48
+Angle 49-50-60
+Angle 51-50-60
+Angle 50-51-61
+Angle 52-51-61
+Angle 51-52-62
+Angle 53-52-62
+Angle 52-53-54
+Angle 52-53-55
+Angle 52-53-63
+Angle 54-53-55
+Angle 54-53-63
+Angle 55-53-63
+Angle 53-54-64
+Angle 53-55-56
+Angle 53-55-65
+Angle 53-55-66
+Angle 56-55-65
+Angle 56-55-66
+Angle 65-55-66
+Angle 55-56-57
+Angle 55-56-67
+Angle 55-56-68
+Angle 57-56-67
+Angle 57-56-68
+Angle 67-56-68
+Angle 56-57-58
+Angle 56-57-69
+Angle 56-57-70
+Angle 58-57-69
+Angle 58-57-70
+Angle 69-57-70
+Angle 57-58-59
+Angle 57-58-71
+Angle 57-58-72
+Angle 59-58-71
+Angle 59-58-72
+Angle 71-58-72
+Angle 58-59-73
+Angle 58-59-74
+Angle 58-59-75
+Angle 73-59-74
+Angle 73-59-75
+Angle 74-59-75
+Out-of-Plane 1-2-3-4
+Out-of-Plane 4-1-5-6
+Out-of-Plane 18-14-19-20
+Out-of-Plane 25-21-26-27
+Out-of-Plane 27-25-28-29
+Out-of-Plane 34-30-35-47
+Out-of-Plane 35-34-36-37
+Out-of-Plane 37-35-38-43
+Out-of-Plane 38-37-39-40
+Out-of-Plane 40-38-41-42
+Out-of-Plane 43-37-44-45
+Out-of-Plane 45-43-46-47
+Out-of-Plane 47-34-45-48
+Out-of-Plane 50-49-51-60
+Out-of-Plane 51-50-52-61
+Out-of-Plane 52-51-53-62
+Dihedral 2-1-4-5
+Dihedral 2-1-4-6
+Dihedral 3-1-4-5
+Dihedral 3-1-4-6
+Dihedral 1-4-6-7
+Dihedral 1-4-6-8
+Dihedral 1-4-6-9
+Dihedral 5-4-6-7
+Dihedral 5-4-6-8
+Dihedral 5-4-6-9
+Dihedral 4-6-9-10
+Dihedral 4-6-9-11
+Dihedral 4-6-9-12
+Dihedral 7-6-9-10
+Dihedral 7-6-9-11
+Dihedral 7-6-9-12
+Dihedral 8-6-9-10
+Dihedral 8-6-9-11
+Dihedral 8-6-9-12
+Dihedral 15-14-18-19
+Dihedral 15-14-18-20
+Dihedral 16-14-18-19
+Dihedral 16-14-18-20
+Dihedral 17-14-18-19
+Dihedral 17-14-18-20
+Dihedral 14-18-20-13
+Dihedral 19-18-20-13
+Dihedral 22-21-25-26
+Dihedral 22-21-25-27
+Dihedral 23-21-25-26
+Dihedral 23-21-25-27
+Dihedral 24-21-25-26
+Dihedral 24-21-25-27
+Dihedral 21-25-27-28
+Dihedral 21-25-27-29
+Dihedral 26-25-27-28
+Dihedral 26-25-27-29
+Dihedral 31-30-34-35
+Dihedral 31-30-34-47
+Dihedral 32-30-34-35
+Dihedral 32-30-34-47
+Dihedral 33-30-34-35
+Dihedral 33-30-34-47
+Dihedral 30-34-35-36
+Dihedral 30-34-35-37
+Dihedral 47-34-35-36
+Dihedral 47-34-35-37
+Dihedral 30-34-47-45
+Dihedral 30-34-47-48
+Dihedral 35-34-47-45
+Dihedral 35-34-47-48
+Dihedral 34-35-37-38
+Dihedral 34-35-37-43
+Dihedral 36-35-37-38
+Dihedral 36-35-37-43
+Dihedral 35-37-38-39
+Dihedral 35-37-38-40
+Dihedral 43-37-38-39
+Dihedral 43-37-38-40
+Dihedral 35-37-43-44
+Dihedral 35-37-43-45
+Dihedral 38-37-43-44
+Dihedral 38-37-43-45
+Dihedral 37-38-40-41
+Dihedral 37-38-40-42
+Dihedral 39-38-40-41
+Dihedral 39-38-40-42
+Dihedral 37-43-45-46
+Dihedral 37-43-45-47
+Dihedral 44-43-45-46
+Dihedral 44-43-45-47
+Dihedral 43-45-47-34
+Dihedral 43-45-47-48
+Dihedral 46-45-47-34
+Dihedral 46-45-47-48
+Dihedral 49-50-51-52
+Dihedral 49-50-51-61
+Dihedral 60-50-51-52
+Dihedral 60-50-51-61
+Dihedral 50-51-52-53
+Dihedral 50-51-52-62
+Dihedral 61-51-52-53
+Dihedral 61-51-52-62
+Dihedral 51-52-53-54
+Dihedral 51-52-53-55
+Dihedral 51-52-53-63
+Dihedral 62-52-53-54
+Dihedral 62-52-53-55
+Dihedral 62-52-53-63
+Dihedral 52-53-54-64
+Dihedral 55-53-54-64
+Dihedral 63-53-54-64
+Dihedral 52-53-55-56
+Dihedral 52-53-55-65
+Dihedral 52-53-55-66
+Dihedral 54-53-55-56
+Dihedral 54-53-55-65
+Dihedral 54-53-55-66
+Dihedral 63-53-55-56
+Dihedral 63-53-55-65
+Dihedral 63-53-55-66
+Dihedral 53-55-56-57
+Dihedral 53-55-56-67
+Dihedral 53-55-56-68
+Dihedral 65-55-56-57
+Dihedral 65-55-56-67
+Dihedral 65-55-56-68
+Dihedral 66-55-56-57
+Dihedral 66-55-56-67
+Dihedral 66-55-56-68
+Dihedral 55-56-57-58
+Dihedral 55-56-57-69
+Dihedral 55-56-57-70
+Dihedral 67-56-57-58
+Dihedral 67-56-57-69
+Dihedral 67-56-57-70
+Dihedral 68-56-57-58
+Dihedral 68-56-57-69
+Dihedral 68-56-57-70
+Dihedral 56-57-58-59
+Dihedral 56-57-58-71
+Dihedral 56-57-58-72
+Dihedral 69-57-58-59
+Dihedral 69-57-58-71
+Dihedral 69-57-58-72
+Dihedral 70-57-58-59
+Dihedral 70-57-58-71
+Dihedral 70-57-58-72
+Dihedral 57-58-59-73
+Dihedral 57-58-59-74
+Dihedral 57-58-59-75
+Dihedral 71-58-59-73
+Dihedral 71-58-59-74
+Dihedral 71-58-59-75
+Dihedral 72-58-59-73
+Dihedral 72-58-59-74
+Dihedral 72-58-59-75
+Translation-X 1-12
+Translation-X 13-20
+Translation-X 21-29
+Translation-X 30-48
+Translation-X 49-75
+Translation-Y 1-12
+Translation-Y 13-20
+Translation-Y 21-29
+Translation-Y 30-48
+Translation-Y 49-75
+Translation-Z 1-12
+Translation-Z 13-20
+Translation-Z 21-29
+Translation-Z 30-48
+Translation-Z 49-75
+Rotation-A 1-12
+Rotation-A 13-20
+Rotation-A 21-29
+Rotation-A 30-48
+Rotation-A 49-75
+Rotation-B 1-12
+Rotation-B 13-20
+Rotation-B 21-29
+Rotation-B 30-48
+Rotation-B 49-75
+Rotation-C 1-12
+Rotation-C 13-20
+Rotation-C 21-29
+Rotation-C 30-48
+Rotation-C 49-75
+<class 'geometric.internal.CartesianX'> : 11
+<class 'geometric.internal.CartesianY'> : 11
+<class 'geometric.internal.CartesianZ'> : 11
+<class 'geometric.internal.Distance'> : 72
+<class 'geometric.internal.Angle'> : 100
+<class 'geometric.internal.OutOfPlane'> : 16
+<class 'geometric.internal.Dihedral'> : 137
+<class 'geometric.internal.TranslationX'> : 5
+<class 'geometric.internal.TranslationY'> : 5
+<class 'geometric.internal.TranslationZ'> : 5
+<class 'geometric.internal.RotationA'> : 5
+<class 'geometric.internal.RotationB'> : 5
+<class 'geometric.internal.RotationC'> : 5
+Constraint                         Current      Target       Diff.
+Cartesian-X 1                     22.74482    22.74482     0.00000
+Cartesian-Y 1                    -43.20564   -43.20564     0.00000
+Cartesian-Z 1                    -69.90358   -69.90358     0.00000
+Cartesian-X 2                     22.62339    22.62339     0.00000
+Cartesian-Y 2                    -42.56423   -42.56423     0.00000
+Cartesian-Z 2                    -69.01013   -69.01013     0.00000
+Cartesian-X 6                     23.08999    23.08999     0.00000
+Cartesian-Y 6                    -45.57023   -45.57023     0.00000
+Cartesian-Z 6                    -70.72952   -70.72952     0.00000
+Cartesian-X 8                     22.41313    22.41313     0.00000
+Cartesian-Y 8                    -45.68901   -45.68901     0.00000
+Cartesian-Z 8                    -71.58506   -71.58506     0.00000
+Cartesian-X 14                    20.31804    20.31804     0.00000
+Cartesian-Y 14                   -53.74773   -53.74773     0.00000
+Cartesian-Z 14                   -65.63145   -65.63145     0.00000
+Cartesian-X 17                    21.15317    21.15317     0.00000
+Cartesian-Y 17                   -53.28742   -53.28742     0.00000
+Cartesian-Z 17                   -66.19305   -66.19305     0.00000
+Cartesian-X 21                    23.68356    23.68356     0.00000
+Cartesian-Y 21                   -42.68936   -42.68936     0.00000
+Cartesian-Z 21                   -63.99596   -63.99596     0.00000
+Cartesian-X 24                    23.87085    23.87085     0.00000
+Cartesian-Y 24                   -42.25758   -42.25758     0.00000
+Cartesian-Z 24                   -63.01622   -63.01622     0.00000
+Cartesian-X 30                    26.08587    26.08587     0.00000
+Cartesian-Y 30                   -47.80335   -47.80335     0.00000
+Cartesian-Z 30                   -67.26092   -67.26092     0.00000
+Cartesian-X 32                    26.89713    26.89713     0.00000
+Cartesian-Y 32                   -47.32024   -47.32024     0.00000
+Cartesian-Z 32                   -66.60417   -66.60417     0.00000
+Cartesian-X 33                    26.10968    26.10968     0.00000
+Cartesian-Y 33                   -47.48510   -47.48510     0.00000
+Cartesian-Z 33                   -68.45856   -68.45856     0.00000
+Distance 12-52                     2.70000     2.40000     0.30000
+> ===== Optimization Info: ====
+> Job type: Energy minimization
+> Maximum number of optimization cycles: 18
+> Initial / maximum trust radius (Angstrom): 0.100 / 0.150
+> Convergence Criteria:
+> Will converge when all 5 criteria are reached:
+>  |Delta-E| < 1.00e-06
+>  RMS-Ortho-Grad < 1.70e-03
+>  Max-Ortho-Grad < 2.50e-03
+>  RMS-Disp  < 6.70e-03
+>  Max-Disp  < 1.00e-02
+> 
+> Constraints are requested. The following criterion is added:
+>  Max Constraint Violation (in Angstroms/degrees) < 1.00e-02 
+> === End Optimization Info ===
+WARN: Mole.unit (angstrom) is changed to Bohr
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    0 : Gradient = 2.667e-04/7.391e-04 (rms/max) Energy = -2043.1718366521
+Hessian Eigenvalues: 2.30000e-02 2.30000e-02 2.30000e-02 ... 9.17222e-01 9.22828e-01 9.71092e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    1 : Displace = [0m4.858e-02[0m/[0m1.800e-01[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m4.094e-03[0m/[0m2.363e-02[0m (rms/max) E (change) = -2043.1593605637 ([0m+1.248e-02[0m) Quality = [0m0.573[0m
+Constraint                         Current      Target       Diff.
+Distance 12-52                     2.42472     2.40000     0.02472
+Hessian Eigenvalues: 1.51051e-02 2.30000e-02 2.30000e-02 ... 9.17239e-01 9.22866e-01 9.71099e-01
+<<< Enforcing constraint satisfaction >>>
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    2 : Displace = [0m7.211e-02[0m/[0m3.368e-01[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m3.755e-03[0m/[0m1.650e-02[0m (rms/max) E (change) = -2043.1573976333 ([91m+1.963e-03[0m) Quality = [91m-1.634[0m
+[93mRejecting step - quality is lower than -1.0[0m
+Hessian Eigenvalues: 1.51051e-02 2.30000e-02 2.30000e-02 ... 9.17239e-01 9.22866e-01 9.71099e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    3 : Displace = [0m3.453e-02[0m/[0m1.737e-01[0m (rms/max) Trust = 3.606e-02 ([1;91mx[0m) Grad_T = [0m3.528e-03[0m/[0m1.999e-02[0m (rms/max) E (change) = -2043.1584836918 ([91m+8.769e-04[0m) Quality = [91m-7.923[0m
+[93mRejecting step - quality is lower than -1.0[0m
+Hessian Eigenvalues: 1.51051e-02 2.30000e-02 2.30000e-02 ... 9.17239e-01 9.22866e-01 9.71099e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    4 : Displace = [92m5.055e-03[0m/[0m1.631e-02[0m (rms/max) Trust = 1.727e-02 ([1;91mx[0m) Grad_T = [0m4.351e-03[0m/[0m2.573e-02[0m (rms/max) E (change) = -2043.1578575935 ([0m+1.503e-03[0m) Quality = [0m1.007[0m
+Hessian Eigenvalues: 1.07622e-02 2.28157e-02 2.30000e-02 ... 9.17368e-01 9.22809e-01 9.71091e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    5 : Displace = [0m2.537e-02[0m/[0m1.258e-01[0m (rms/max) Trust = 2.442e-02 ([92m+[0m) Grad_T = [0m3.291e-03[0m/[0m1.972e-02[0m (rms/max) E (change) = -2043.1588615492 ([0m-1.004e-03[0m) Quality = [0m0.664[0m
+Hessian Eigenvalues: 9.57801e-03 2.29056e-02 2.29938e-02 ... 9.22741e-01 9.71080e-01 1.09900e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    6 : Displace = [0m2.437e-02[0m/[0m1.039e-01[0m (rms/max) Trust = 2.442e-02 (=) Grad_T = [0m2.444e-03[0m/[0m1.610e-02[0m (rms/max) E (change) = -2043.1597421739 ([0m-8.806e-04[0m) Quality = [0m0.766[0m
+Hessian Eigenvalues: 1.00121e-02 2.14795e-02 2.29922e-02 ... 9.22778e-01 9.71084e-01 1.19722e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    7 : Displace = [0m3.468e-02[0m/[0m8.652e-02[0m (rms/max) Trust = 3.453e-02 ([92m+[0m) Grad_T = [0m2.210e-03[0m/[0m1.332e-02[0m (rms/max) E (change) = -2043.1606628757 ([0m-9.207e-04[0m) Quality = [0m0.637[0m
+Hessian Eigenvalues: 7.42070e-03 2.23115e-02 2.29925e-02 ... 9.22769e-01 9.71089e-01 1.16125e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    8 : Displace = [0m3.370e-02[0m/[0m8.448e-02[0m (rms/max) Trust = 3.453e-02 (=) Grad_T = [92m1.235e-03[0m/[0m4.593e-03[0m (rms/max) E (change) = -2043.1613705159 ([0m-7.076e-04[0m) Quality = [0m0.685[0m
+Hessian Eigenvalues: 6.13777e-03 2.18430e-02 2.29989e-02 ... 9.22877e-01 9.71098e-01 1.12600e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    9 : Displace = [0m1.643e-02[0m/[0m6.648e-02[0m (rms/max) Trust = 3.453e-02 (=) Grad_T = [92m1.190e-03[0m/[0m4.579e-03[0m (rms/max) E (change) = -2043.1614546191 ([0m-8.410e-05[0m) Quality = [0m0.224[0m
+Hessian Eigenvalues: 6.13818e-03 2.00469e-02 2.29358e-02 ... 9.23559e-01 9.71027e-01 1.15703e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   10 : Displace = [0m7.995e-03[0m/[0m3.155e-02[0m (rms/max) Trust = 8.213e-03 ([91m-[0m) Grad_T = [92m5.373e-04[0m/[92m2.187e-03[0m (rms/max) E (change) = -2043.1616842424 ([0m-2.296e-04[0m) Quality = [0m0.908[0m
+Hessian Eigenvalues: 6.14132e-03 2.00968e-02 2.29640e-02 ... 9.22958e-01 9.71019e-01 1.11107e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   11 : Displace = [0m1.216e-02[0m/[0m3.957e-02[0m (rms/max) Trust = 1.161e-02 ([92m+[0m) Grad_T = [92m6.368e-04[0m/[0m2.851e-03[0m (rms/max) E (change) = -2043.1616733747 ([91m+1.087e-05[0m) Quality = [91m-0.082[0m
+Hessian Eigenvalues: 6.03682e-03 1.62656e-02 2.23825e-02 ... 9.22811e-01 9.71026e-01 1.10114e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   12 : Displace = [92m6.103e-03[0m/[0m1.834e-02[0m (rms/max) Trust = 5.807e-03 ([91m-[0m) Grad_T = [92m3.162e-04[0m/[92m1.102e-03[0m (rms/max) E (change) = -2043.1617659081 ([0m-9.253e-05[0m) Quality = [0m0.968[0m
+Hessian Eigenvalues: 6.04350e-03 1.62841e-02 2.23977e-02 ... 9.22812e-01 9.71022e-01 1.16542e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   13 : Displace = [0m8.380e-03[0m/[0m2.406e-02[0m (rms/max) Trust = 8.213e-03 ([92m+[0m) Grad_T = [92m2.681e-04[0m/[92m6.832e-04[0m (rms/max) E (change) = -2043.1618586710 ([0m-9.276e-05[0m) Quality = [0m1.413[0m
+Hessian Eigenvalues: 4.74949e-03 9.40438e-03 2.23984e-02 ... 9.22880e-01 9.71020e-01 1.16862e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   14 : Displace = [0m1.184e-02[0m/[0m3.043e-02[0m (rms/max) Trust = 1.161e-02 ([92m+[0m) Grad_T = [92m3.088e-04[0m/[92m8.913e-04[0m (rms/max) E (change) = -2043.1619400072 ([0m-8.134e-05[0m) Quality = [0m1.142[0m
+Hessian Eigenvalues: 2.81300e-03 8.10002e-03 2.23501e-02 ... 9.23537e-01 9.71022e-01 1.20804e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   15 : Displace = [0m1.649e-02[0m/[0m3.958e-02[0m (rms/max) Trust = 1.643e-02 ([92m+[0m) Grad_T = [92m2.516e-04[0m/[92m6.484e-04[0m (rms/max) E (change) = -2043.1620495823 ([0m-1.096e-04[0m) Quality = [0m1.327[0m
+Hessian Eigenvalues: 1.11159e-03 7.77788e-03 2.17948e-02 ... 9.24135e-01 9.71063e-01 1.23495e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   16 : Displace = [0m2.300e-02[0m/[0m5.699e-02[0m (rms/max) Trust = 2.323e-02 ([92m+[0m) Grad_T = [92m3.008e-04[0m/[92m6.900e-04[0m (rms/max) E (change) = -2043.1622023890 ([0m-1.528e-04[0m) Quality = [0m1.127[0m
+Hessian Eigenvalues: 5.78714e-04 7.20042e-03 1.94548e-02 ... 9.29916e-01 9.71561e-01 1.17957e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   17 : Displace = [0m3.174e-02[0m/[0m8.151e-02[0m (rms/max) Trust = 3.285e-02 ([92m+[0m) Grad_T = [92m4.839e-04[0m/[92m1.747e-03[0m (rms/max) E (change) = -2043.1624104465 ([0m-2.081e-04[0m) Quality = [0m1.117[0m
+Hessian Eigenvalues: 2.25757e-04 8.90408e-03 1.53791e-02 ... 9.57266e-01 9.71300e-01 1.33265e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   18 : Displace = [0m4.407e-02[0m/[0m1.204e-01[0m (rms/max) Trust = 4.646e-02 ([92m+[0m) Grad_T = [92m7.500e-04[0m/[0m2.815e-03[0m (rms/max) E (change) = -2043.1626977666 ([0m-2.873e-04[0m) Quality = [0m1.073[0m
+Hessian Eigenvalues: 2.25757e-04 8.90408e-03 1.53791e-02 ... 9.57266e-01 9.71300e-01 1.33265e+00
+Maximum iterations reached (18); increase --maxiter for more
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: run2/MW.scan03.pyscf.log
+output file: run2/MW.scan03.final.log
+SCAN run2/MW 2.400 -2043.16269777    5.43 conv=False
+geometric-optimize called with the following command line:
+scan2.py run2/Mstart.xyz run2/MW 11 51 3.3,3.0,2.7,2.4,2.15,1.9 --maxsteps 18
+
+                                        [91m())))))))))))))))/[0m                     
+                                    [91m())))))))))))))))))))))))),[0m                
+                                [91m*)))))))))))))))))))))))))))))))))[0m             
+                        [94m#,[0m    [91m()))))))))/[0m                [91m.)))))))))),[0m          
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m.))))))))*[0m        
+                      [94m*%%%%%%,[0m  [91m))[0m              [93m..[0m              [91m,))))))).[0m      
+                        [94m*%%%%%%,[0m         [93m***************/.[0m        [91m.)))))))[0m     
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m/*********************.[0m       [91m)))))))[0m    
+              [94m.%%%%%%#[0m      [94m*%%%%%%,[0m  [93m*******/,[0m     [93m**********,[0m      [91m.))))))[0m   
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**[0m              [93m********[0m      [91m.))))))[0m  
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m,******[0m      [91m/)))))[0m  
+        [94m%%%%%%[0m      [94m.%%%%%%#[0m      [94m*%%%%%%,[0m    [92m,/////.[0m       [93m******[0m      [91m))))))[0m 
+      [94m#%[0m      [94m%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////,[0m      [93m*****/[0m     [91m,)))))[0m 
+    [94m#%%[0m  [94m%%%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+  [94m#%%%%.[0m      [94m%%%%%#[0m      [94m/%%%%%%*[0m      [94m#%%%%%%[0m   [92m/////)[0m     [93m******[0m      [91m))))),[0m
+    [94m#%%%%##%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+      [94m##[0m     [94m%%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////.[0m      [93m*****/[0m     [91m,)))))[0m 
+        [94m#%%%%#[0m      [94m/%%%%%%/[0m      [94m(%%%%%%[0m      [92m/)/)//[0m       [93m******[0m      [91m))))))[0m 
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m*******[0m      [91m))))))[0m  
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**.[0m             [93m/*******[0m      [91m.))))))[0m  
+              [94m*%%%%%%/[0m      [94m(%%%%%%[0m   [93m********/*..,*/*********[0m       [91m*))))))[0m   
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m*********************/[0m        [91m)))))))[0m    
+                        [94m*%%%%%%,[0m         [93m,**************/[0m         [91m,))))))/[0m     
+                      [94m(%%%%%%[0m   [91m()[0m                              [91m))))))))[0m       
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m,)))))))),[0m        
+                        [94m#,[0m    [91m())))))))))[0m                [91m,)))))))))).[0m          
+                                 [91m()))))))))))))))))))))))))))))))/[0m             
+                                    [91m())))))))))))))))))))))))).[0m                
+                                         [91m())))))))))))))),[0m                     
+
+-=# [1;94m geomeTRIC started. Version: 1.1.1 [0m #=-
+Current date and time: 2026-12-14 20:10:47
+#========================================================#
+#| [92m    Arguments passed to driver run_optimizer():     [0m |#
+#========================================================#
+constraints               run2/MW.scan04.constraints.txt 
+convergence_set           GAU_LOOSE 
+customengine              <pyscf.geomopt.geometric_solver.PySCFEngine object at 0x704a74d77f40> 
+enforce                   0.1 
+input                     /tmp/tmp6m5mme8e/c2898596-665c-45a0-a0ba-2f28eff5178c 
+logIni                    /home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/pyscf/geomopt/log.ini 
+maxiter                   18 
+prefix                    run2/MW.scan04 
+tmax                      0.15 
+trust                     0.1 
+----------------------------------------------------------
+Custom engine selected.
+$freeze
+xyz 1
+xyz 2
+xyz 6
+xyz 8
+xyz 14
+xyz 17
+xyz 21
+xyz 24
+xyz 30
+xyz 32
+xyz 33
+$set
+distance 12 52 2.1500
+Bonds will be generated from interatomic distances less than 1.20 times sum of covalent radii
+225 internal coordinates being used (instead of 225 Cartesians)
+Internal coordinate system (atoms numbered from 1):
+Cartesian-X 1
+Cartesian-Y 1
+Cartesian-Z 1
+Cartesian-X 2
+Cartesian-Y 2
+Cartesian-Z 2
+Cartesian-X 6
+Cartesian-Y 6
+Cartesian-Z 6
+Cartesian-X 8
+Cartesian-Y 8
+Cartesian-Z 8
+Cartesian-X 14
+Cartesian-Y 14
+Cartesian-Z 14
+Cartesian-X 17
+Cartesian-Y 17
+Cartesian-Z 17
+Cartesian-X 21
+Cartesian-Y 21
+Cartesian-Z 21
+Cartesian-X 24
+Cartesian-Y 24
+Cartesian-Z 24
+Cartesian-X 30
+Cartesian-Y 30
+Cartesian-Z 30
+Cartesian-X 32
+Cartesian-Y 32
+Cartesian-Z 32
+Cartesian-X 33
+Cartesian-Y 33
+Cartesian-Z 33
+Distance 12-52
+Distance 1-2
+Distance 1-3
+Distance 1-4
+Distance 4-5
+Distance 4-6
+Distance 6-7
+Distance 6-8
+Distance 6-9
+Distance 9-10
+Distance 9-11
+Distance 9-12
+Distance 13-20
+Distance 14-15
+Distance 14-16
+Distance 14-17
+Distance 14-18
+Distance 18-19
+Distance 18-20
+Distance 21-22
+Distance 21-23
+Distance 21-24
+Distance 21-25
+Distance 25-26
+Distance 25-27
+Distance 27-28
+Distance 27-29
+Distance 30-31
+Distance 30-32
+Distance 30-33
+Distance 30-34
+Distance 34-35
+Distance 34-47
+Distance 35-36
+Distance 35-37
+Distance 37-38
+Distance 37-43
+Distance 38-39
+Distance 38-40
+Distance 40-41
+Distance 40-42
+Distance 43-44
+Distance 43-45
+Distance 45-46
+Distance 45-47
+Distance 47-48
+Distance 49-50
+Distance 50-51
+Distance 50-60
+Distance 51-52
+Distance 51-61
+Distance 52-53
+Distance 52-62
+Distance 53-54
+Distance 53-55
+Distance 53-63
+Distance 54-64
+Distance 55-56
+Distance 55-65
+Distance 55-66
+Distance 56-57
+Distance 56-67
+Distance 56-68
+Distance 57-58
+Distance 57-69
+Distance 57-70
+Distance 58-59
+Distance 58-71
+Distance 58-72
+Distance 59-73
+Distance 59-74
+Distance 59-75
+Angle 2-1-4
+Angle 3-1-4
+Angle 1-4-6
+Angle 5-4-6
+Angle 4-6-7
+Angle 4-6-8
+Angle 4-6-9
+Angle 7-6-8
+Angle 7-6-9
+Angle 8-6-9
+Angle 6-9-10
+Angle 6-9-11
+Angle 6-9-12
+Angle 10-9-11
+Angle 10-9-12
+Angle 11-9-12
+Angle 15-14-16
+Angle 15-14-17
+Angle 15-14-18
+Angle 16-14-17
+Angle 16-14-18
+Angle 17-14-18
+Angle 14-18-20
+Angle 19-18-20
+Angle 13-20-18
+Angle 22-21-23
+Angle 22-21-24
+Angle 22-21-25
+Angle 23-21-24
+Angle 23-21-25
+Angle 24-21-25
+Angle 21-25-27
+Angle 26-25-27
+Angle 25-27-29
+Angle 28-27-29
+Angle 31-30-32
+Angle 31-30-33
+Angle 31-30-34
+Angle 32-30-33
+Angle 32-30-34
+Angle 33-30-34
+Angle 30-34-47
+Angle 35-34-47
+Angle 34-35-37
+Angle 36-35-37
+Angle 35-37-43
+Angle 38-37-43
+Angle 37-38-40
+Angle 39-38-40
+Angle 38-40-42
+Angle 41-40-42
+Angle 37-43-45
+Angle 44-43-45
+Angle 43-45-47
+Angle 46-45-47
+Angle 34-47-48
+Angle 45-47-48
+Angle 49-50-60
+Angle 51-50-60
+Angle 50-51-61
+Angle 52-51-61
+Angle 51-52-62
+Angle 53-52-62
+Angle 52-53-54
+Angle 52-53-55
+Angle 52-53-63
+Angle 54-53-55
+Angle 54-53-63
+Angle 55-53-63
+Angle 53-54-64
+Angle 53-55-56
+Angle 53-55-65
+Angle 53-55-66
+Angle 56-55-65
+Angle 56-55-66
+Angle 65-55-66
+Angle 55-56-57
+Angle 55-56-67
+Angle 55-56-68
+Angle 57-56-67
+Angle 57-56-68
+Angle 67-56-68
+Angle 56-57-58
+Angle 56-57-69
+Angle 56-57-70
+Angle 58-57-69
+Angle 58-57-70
+Angle 69-57-70
+Angle 57-58-59
+Angle 57-58-71
+Angle 57-58-72
+Angle 59-58-71
+Angle 59-58-72
+Angle 71-58-72
+Angle 58-59-73
+Angle 58-59-74
+Angle 58-59-75
+Angle 73-59-74
+Angle 73-59-75
+Angle 74-59-75
+Out-of-Plane 1-2-3-4
+Out-of-Plane 4-1-5-6
+Out-of-Plane 18-14-19-20
+Out-of-Plane 25-21-26-27
+Out-of-Plane 27-25-28-29
+Out-of-Plane 34-30-35-47
+Out-of-Plane 35-34-36-37
+Out-of-Plane 37-35-38-43
+Out-of-Plane 38-37-39-40
+Out-of-Plane 40-38-41-42
+Out-of-Plane 43-37-44-45
+Out-of-Plane 45-43-46-47
+Out-of-Plane 47-34-45-48
+Out-of-Plane 50-49-51-60
+Out-of-Plane 51-50-52-61
+Out-of-Plane 52-51-53-62
+Dihedral 2-1-4-5
+Dihedral 2-1-4-6
+Dihedral 3-1-4-5
+Dihedral 3-1-4-6
+Dihedral 1-4-6-7
+Dihedral 1-4-6-8
+Dihedral 1-4-6-9
+Dihedral 5-4-6-7
+Dihedral 5-4-6-8
+Dihedral 5-4-6-9
+Dihedral 4-6-9-10
+Dihedral 4-6-9-11
+Dihedral 4-6-9-12
+Dihedral 7-6-9-10
+Dihedral 7-6-9-11
+Dihedral 7-6-9-12
+Dihedral 8-6-9-10
+Dihedral 8-6-9-11
+Dihedral 8-6-9-12
+Dihedral 15-14-18-19
+Dihedral 15-14-18-20
+Dihedral 16-14-18-19
+Dihedral 16-14-18-20
+Dihedral 17-14-18-19
+Dihedral 17-14-18-20
+Dihedral 14-18-20-13
+Dihedral 19-18-20-13
+Dihedral 22-21-25-26
+Dihedral 22-21-25-27
+Dihedral 23-21-25-26
+Dihedral 23-21-25-27
+Dihedral 24-21-25-26
+Dihedral 24-21-25-27
+Dihedral 21-25-27-28
+Dihedral 21-25-27-29
+Dihedral 26-25-27-28
+Dihedral 26-25-27-29
+Dihedral 31-30-34-35
+Dihedral 31-30-34-47
+Dihedral 32-30-34-35
+Dihedral 32-30-34-47
+Dihedral 33-30-34-35
+Dihedral 33-30-34-47
+Dihedral 30-34-35-36
+Dihedral 30-34-35-37
+Dihedral 47-34-35-36
+Dihedral 47-34-35-37
+Dihedral 30-34-47-45
+Dihedral 30-34-47-48
+Dihedral 35-34-47-45
+Dihedral 35-34-47-48
+Dihedral 34-35-37-38
+Dihedral 34-35-37-43
+Dihedral 36-35-37-38
+Dihedral 36-35-37-43
+Dihedral 35-37-38-39
+Dihedral 35-37-38-40
+Dihedral 43-37-38-39
+Dihedral 43-37-38-40
+Dihedral 35-37-43-44
+Dihedral 35-37-43-45
+Dihedral 38-37-43-44
+Dihedral 38-37-43-45
+Dihedral 37-38-40-41
+Dihedral 37-38-40-42
+Dihedral 39-38-40-41
+Dihedral 39-38-40-42
+Dihedral 37-43-45-46
+Dihedral 37-43-45-47
+Dihedral 44-43-45-46
+Dihedral 44-43-45-47
+Dihedral 43-45-47-34
+Dihedral 43-45-47-48
+Dihedral 46-45-47-34
+Dihedral 46-45-47-48
+Dihedral 49-50-51-52
+Dihedral 49-50-51-61
+Dihedral 60-50-51-52
+Dihedral 60-50-51-61
+Dihedral 50-51-52-53
+Dihedral 50-51-52-62
+Dihedral 61-51-52-53
+Dihedral 61-51-52-62
+Dihedral 51-52-53-54
+Dihedral 51-52-53-55
+Dihedral 51-52-53-63
+Dihedral 62-52-53-54
+Dihedral 62-52-53-55
+Dihedral 62-52-53-63
+Dihedral 52-53-54-64
+Dihedral 55-53-54-64
+Dihedral 63-53-54-64
+Dihedral 52-53-55-56
+Dihedral 52-53-55-65
+Dihedral 52-53-55-66
+Dihedral 54-53-55-56
+Dihedral 54-53-55-65
+Dihedral 54-53-55-66
+Dihedral 63-53-55-56
+Dihedral 63-53-55-65
+Dihedral 63-53-55-66
+Dihedral 53-55-56-57
+Dihedral 53-55-56-67
+Dihedral 53-55-56-68
+Dihedral 65-55-56-57
+Dihedral 65-55-56-67
+Dihedral 65-55-56-68
+Dihedral 66-55-56-57
+Dihedral 66-55-56-67
+Dihedral 66-55-56-68
+Dihedral 55-56-57-58
+Dihedral 55-56-57-69
+Dihedral 55-56-57-70
+Dihedral 67-56-57-58
+Dihedral 67-56-57-69
+Dihedral 67-56-57-70
+Dihedral 68-56-57-58
+Dihedral 68-56-57-69
+Dihedral 68-56-57-70
+Dihedral 56-57-58-59
+Dihedral 56-57-58-71
+Dihedral 56-57-58-72
+Dihedral 69-57-58-59
+Dihedral 69-57-58-71
+Dihedral 69-57-58-72
+Dihedral 70-57-58-59
+Dihedral 70-57-58-71
+Dihedral 70-57-58-72
+Dihedral 57-58-59-73
+Dihedral 57-58-59-74
+Dihedral 57-58-59-75
+Dihedral 71-58-59-73
+Dihedral 71-58-59-74
+Dihedral 71-58-59-75
+Dihedral 72-58-59-73
+Dihedral 72-58-59-74
+Dihedral 72-58-59-75
+Translation-X 1-12
+Translation-X 13-20
+Translation-X 21-29
+Translation-X 30-48
+Translation-X 49-75
+Translation-Y 1-12
+Translation-Y 13-20
+Translation-Y 21-29
+Translation-Y 30-48
+Translation-Y 49-75
+Translation-Z 1-12
+Translation-Z 13-20
+Translation-Z 21-29
+Translation-Z 30-48
+Translation-Z 49-75
+Rotation-A 1-12
+Rotation-A 13-20
+Rotation-A 21-29
+Rotation-A 30-48
+Rotation-A 49-75
+Rotation-B 1-12
+Rotation-B 13-20
+Rotation-B 21-29
+Rotation-B 30-48
+Rotation-B 49-75
+Rotation-C 1-12
+Rotation-C 13-20
+Rotation-C 21-29
+Rotation-C 30-48
+Rotation-C 49-75
+<class 'geometric.internal.CartesianX'> : 11
+<class 'geometric.internal.CartesianY'> : 11
+<class 'geometric.internal.CartesianZ'> : 11
+<class 'geometric.internal.Distance'> : 72
+<class 'geometric.internal.Angle'> : 100
+<class 'geometric.internal.OutOfPlane'> : 16
+<class 'geometric.internal.Dihedral'> : 137
+<class 'geometric.internal.TranslationX'> : 5
+<class 'geometric.internal.TranslationY'> : 5
+<class 'geometric.internal.TranslationZ'> : 5
+<class 'geometric.internal.RotationA'> : 5
+<class 'geometric.internal.RotationB'> : 5
+<class 'geometric.internal.RotationC'> : 5
+Constraint                         Current      Target       Diff.
+Cartesian-X 1                     22.74482    22.74482     0.00000
+Cartesian-Y 1                    -43.20564   -43.20564     0.00000
+Cartesian-Z 1                    -69.90358   -69.90358     0.00000
+Cartesian-X 2                     22.62339    22.62339     0.00000
+Cartesian-Y 2                    -42.56423   -42.56423     0.00000
+Cartesian-Z 2                    -69.01013   -69.01013     0.00000
+Cartesian-X 6                     23.08999    23.08999     0.00000
+Cartesian-Y 6                    -45.57023   -45.57023     0.00000
+Cartesian-Z 6                    -70.72952   -70.72952     0.00000
+Cartesian-X 8                     22.41313    22.41313     0.00000
+Cartesian-Y 8                    -45.68901   -45.68901     0.00000
+Cartesian-Z 8                    -71.58506   -71.58506     0.00000
+Cartesian-X 14                    20.31804    20.31804     0.00000
+Cartesian-Y 14                   -53.74773   -53.74773     0.00000
+Cartesian-Z 14                   -65.63145   -65.63145     0.00000
+Cartesian-X 17                    21.15317    21.15317     0.00000
+Cartesian-Y 17                   -53.28742   -53.28742     0.00000
+Cartesian-Z 17                   -66.19305   -66.19305     0.00000
+Cartesian-X 21                    23.68356    23.68356     0.00000
+Cartesian-Y 21                   -42.68936   -42.68936     0.00000
+Cartesian-Z 21                   -63.99596   -63.99596     0.00000
+Cartesian-X 24                    23.87085    23.87085     0.00000
+Cartesian-Y 24                   -42.25758   -42.25758     0.00000
+Cartesian-Z 24                   -63.01622   -63.01622     0.00000
+Cartesian-X 30                    26.08587    26.08587     0.00000
+Cartesian-Y 30                   -47.80335   -47.80335     0.00000
+Cartesian-Z 30                   -67.26092   -67.26092     0.00000
+Cartesian-X 32                    26.89713    26.89713     0.00000
+Cartesian-Y 32                   -47.32024   -47.32024     0.00000
+Cartesian-Z 32                   -66.60417   -66.60417     0.00000
+Cartesian-X 33                    26.10968    26.10968     0.00000
+Cartesian-Y 33                   -47.48510   -47.48510     0.00000
+Cartesian-Z 33                   -68.45856   -68.45856     0.00000
+Distance 12-52                     2.40000     2.15000     0.25000
+> ===== Optimization Info: ====
+> Job type: Energy minimization
+> Maximum number of optimization cycles: 18
+> Initial / maximum trust radius (Angstrom): 0.100 / 0.150
+> Convergence Criteria:
+> Will converge when all 5 criteria are reached:
+>  |Delta-E| < 1.00e-06
+>  RMS-Ortho-Grad < 1.70e-03
+>  Max-Ortho-Grad < 2.50e-03
+>  RMS-Disp  < 6.70e-03
+>  Max-Disp  < 1.00e-02
+> 
+> Constraints are requested. The following criterion is added:
+>  Max Constraint Violation (in Angstroms/degrees) < 1.00e-02 
+> === End Optimization Info ===
+WARN: Mole.unit (angstrom) is changed to Bohr
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    0 : Gradient = 7.773e-04/3.006e-03 (rms/max) Energy = -2043.1626977695
+Hessian Eigenvalues: 2.30000e-02 2.30000e-02 2.30000e-02 ... 9.10257e-01 9.24025e-01 9.69900e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    1 : Displace = [0m6.096e-02[0m/[0m2.223e-01[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m5.332e-03[0m/[0m3.157e-02[0m (rms/max) E (change) = -2043.1510885794 ([0m+1.161e-02[0m) Quality = [0m0.683[0m
+Constraint                         Current      Target       Diff.
+Distance 12-52                     2.16924     2.15000     0.01924
+Hessian Eigenvalues: 8.03016e-03 2.30000e-02 2.30000e-02 ... 9.11575e-01 9.24249e-01 9.69907e-01
+<<< Enforcing constraint satisfaction >>>
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    2 : Displace = [0m1.070e-01[0m/[0m5.529e-01[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m7.176e-03[0m/[0m2.807e-02[0m (rms/max) E (change) = -2043.1451788582 ([91m+5.910e-03[0m) Quality = [91m-1.607[0m
+[93mRejecting step - quality is lower than -1.0[0m
+Hessian Eigenvalues: 8.03016e-03 2.30000e-02 2.30000e-02 ... 9.11575e-01 9.24249e-01 9.69907e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    3 : Displace = [0m5.432e-02[0m/[0m2.509e-01[0m (rms/max) Trust = 5.000e-02 ([1;91mx[0m) Grad_T = [0m5.078e-03[0m/[0m2.791e-02[0m (rms/max) E (change) = -2043.1524422715 ([0m-1.354e-03[0m) Quality = [0m0.523[0m
+Hessian Eigenvalues: 9.14403e-03 2.29560e-02 2.30000e-02 ... 9.24014e-01 9.69899e-01 1.67996e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    4 : Displace = [0m5.365e-02[0m/[0m2.004e-01[0m (rms/max) Trust = 5.000e-02 (=) Grad_T = [0m3.716e-03[0m/[0m1.641e-02[0m (rms/max) E (change) = -2043.1530071821 ([0m-5.649e-04[0m) Quality = [0m0.130[0m
+Hessian Eigenvalues: 8.42942e-03 2.24382e-02 2.30000e-02 ... 9.24324e-01 9.69899e-01 1.74806e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    5 : Displace = [0m2.563e-02[0m/[0m1.055e-01[0m (rms/max) Trust = 2.500e-02 ([91m-[0m) Grad_T = [0m2.575e-03[0m/[0m1.406e-02[0m (rms/max) E (change) = -2043.1551592568 ([0m-2.152e-03[0m) Quality = [0m0.946[0m
+Hessian Eigenvalues: 8.14132e-03 2.26699e-02 2.29988e-02 ... 9.24028e-01 9.69901e-01 1.70203e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    6 : Displace = [0m3.607e-02[0m/[0m1.485e-01[0m (rms/max) Trust = 3.536e-02 ([92m+[0m) Grad_T = [0m2.047e-03[0m/[0m8.521e-03[0m (rms/max) E (change) = -2043.1567598484 ([0m-1.601e-03[0m) Quality = [0m0.788[0m
+Hessian Eigenvalues: 5.37304e-03 1.99520e-02 2.29887e-02 ... 9.24108e-01 9.69909e-01 1.69351e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    7 : Displace = [0m4.332e-02[0m/[0m1.161e-01[0m (rms/max) Trust = 5.000e-02 ([92m+[0m) Grad_T = [0m2.804e-03[0m/[0m1.243e-02[0m (rms/max) E (change) = -2043.1565104302 ([91m+2.494e-04[0m) Quality = [91m-0.181[0m
+Hessian Eigenvalues: 5.10532e-03 1.67840e-02 2.29961e-02 ... 9.24366e-01 9.69921e-01 1.76837e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    8 : Displace = [0m2.246e-02[0m/[0m8.438e-02[0m (rms/max) Trust = 2.166e-02 ([91m-[0m) Grad_T = [92m1.431e-03[0m/[0m6.559e-03[0m (rms/max) E (change) = -2043.1578784928 ([0m-1.368e-03[0m) Quality = [0m0.910[0m
+Hessian Eigenvalues: 5.26560e-03 1.71986e-02 2.29202e-02 ... 9.24064e-01 9.69890e-01 2.06363e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    9 : Displace = [0m2.698e-02[0m/[0m7.346e-02[0m (rms/max) Trust = 3.063e-02 ([92m+[0m) Grad_T = [92m1.388e-03[0m/[0m7.052e-03[0m (rms/max) E (change) = -2043.1583192838 ([0m-4.408e-04[0m) Quality = [0m0.642[0m
+Hessian Eigenvalues: 5.00700e-03 9.41343e-03 2.19694e-02 ... 9.24481e-01 9.69971e-01 2.01603e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   10 : Displace = [0m3.294e-02[0m/[0m7.941e-02[0m (rms/max) Trust = 3.063e-02 (=) Grad_T = [92m1.065e-03[0m/[0m3.550e-03[0m (rms/max) E (change) = -2043.1590690182 ([0m-7.497e-04[0m) Quality = [0m0.878[0m
+Hessian Eigenvalues: 4.06696e-03 8.16776e-03 2.26047e-02 ... 9.24388e-01 9.69899e-01 2.04651e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   11 : Displace = [0m4.548e-02[0m/[0m1.038e-01[0m (rms/max) Trust = 4.332e-02 ([92m+[0m) Grad_T = [92m1.291e-03[0m/[0m6.489e-03[0m (rms/max) E (change) = -2043.1596269389 ([0m-5.579e-04[0m) Quality = [0m0.625[0m
+Hessian Eigenvalues: 2.54924e-03 9.53227e-03 2.27505e-02 ... 9.24466e-01 9.69851e-01 2.02592e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   12 : Displace = [0m4.451e-02[0m/[0m1.100e-01[0m (rms/max) Trust = 4.332e-02 (=) Grad_T = [0m1.856e-03[0m/[0m9.545e-03[0m (rms/max) E (change) = -2043.1599465980 ([0m-3.197e-04[0m) Quality = [0m0.368[0m
+Hessian Eigenvalues: 2.41310e-03 9.34045e-03 2.28056e-02 ... 9.24605e-01 9.69852e-01 1.98601e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   13 : Displace = [0m4.066e-02[0m/[0m9.033e-02[0m (rms/max) Trust = 4.332e-02 (=) Grad_T = [92m8.498e-04[0m/[92m2.291e-03[0m (rms/max) E (change) = -2043.1606657933 ([0m-7.192e-04[0m) Quality = [0m0.951[0m
+Hessian Eigenvalues: 1.89954e-03 1.05849e-02 2.18192e-02 ... 9.24610e-01 9.69859e-01 1.99121e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   14 : Displace = [0m2.374e-02[0m/[0m6.133e-02[0m (rms/max) Trust = 6.126e-02 ([92m+[0m) Grad_T = [92m1.541e-03[0m/[0m5.749e-03[0m (rms/max) E (change) = -2043.1606357926 ([91m+3.000e-05[0m) Quality = [91m-0.072[0m
+Hessian Eigenvalues: 1.88976e-03 1.00714e-02 1.91018e-02 ... 9.25076e-01 9.69821e-01 1.99567e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   15 : Displace = [0m1.279e-02[0m/[0m4.510e-02[0m (rms/max) Trust = 1.187e-02 ([91m-[0m) Grad_T = [92m5.568e-04[0m/[92m1.926e-03[0m (rms/max) E (change) = -2043.1610971924 ([0m-4.614e-04[0m) Quality = [0m1.032[0m
+Hessian Eigenvalues: 1.87251e-03 1.00709e-02 1.81461e-02 ... 9.24654e-01 9.69819e-01 2.06859e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   16 : Displace = [0m1.686e-02[0m/[0m3.652e-02[0m (rms/max) Trust = 1.679e-02 ([92m+[0m) Grad_T = [92m5.229e-04[0m/[92m1.448e-03[0m (rms/max) E (change) = -2043.1612349192 ([0m-1.377e-04[0m) Quality = [0m0.862[0m
+Hessian Eigenvalues: 2.00548e-03 8.36209e-03 1.44169e-02 ... 9.25092e-01 9.69823e-01 2.35976e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   17 : Displace = [0m1.671e-02[0m/[0m4.173e-02[0m (rms/max) Trust = 2.374e-02 ([92m+[0m) Grad_T = [92m4.059e-04[0m/[92m1.553e-03[0m (rms/max) E (change) = -2043.1614275852 ([0m-1.927e-04[0m) Quality = [0m1.537[0m
+Hessian Eigenvalues: 1.72507e-03 4.02236e-03 1.11675e-02 ... 9.25196e-01 9.69837e-01 2.63670e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   18 : Displace = [0m3.375e-02[0m/[0m6.543e-02[0m (rms/max) Trust = 3.358e-02 ([92m+[0m) Grad_T = [92m5.038e-04[0m/[92m1.359e-03[0m (rms/max) E (change) = -2043.1616991507 ([0m-2.716e-04[0m) Quality = [0m0.978[0m
+Hessian Eigenvalues: 1.72507e-03 4.02236e-03 1.11675e-02 ... 9.25196e-01 9.69837e-01 2.63670e+00
+Maximum iterations reached (18); increase --maxiter for more
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: run2/MW.scan04.pyscf.log
+output file: run2/MW.scan04.final.log
+SCAN run2/MW 2.150 -2043.16169919    6.06 conv=False
+geometric-optimize called with the following command line:
+scan2.py run2/Mstart.xyz run2/MW 11 51 3.3,3.0,2.7,2.4,2.15,1.9 --maxsteps 18
+
+                                        [91m())))))))))))))))/[0m                     
+                                    [91m())))))))))))))))))))))))),[0m                
+                                [91m*)))))))))))))))))))))))))))))))))[0m             
+                        [94m#,[0m    [91m()))))))))/[0m                [91m.)))))))))),[0m          
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m.))))))))*[0m        
+                      [94m*%%%%%%,[0m  [91m))[0m              [93m..[0m              [91m,))))))).[0m      
+                        [94m*%%%%%%,[0m         [93m***************/.[0m        [91m.)))))))[0m     
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m/*********************.[0m       [91m)))))))[0m    
+              [94m.%%%%%%#[0m      [94m*%%%%%%,[0m  [93m*******/,[0m     [93m**********,[0m      [91m.))))))[0m   
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**[0m              [93m********[0m      [91m.))))))[0m  
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m,******[0m      [91m/)))))[0m  
+        [94m%%%%%%[0m      [94m.%%%%%%#[0m      [94m*%%%%%%,[0m    [92m,/////.[0m       [93m******[0m      [91m))))))[0m 
+      [94m#%[0m      [94m%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////,[0m      [93m*****/[0m     [91m,)))))[0m 
+    [94m#%%[0m  [94m%%%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+  [94m#%%%%.[0m      [94m%%%%%#[0m      [94m/%%%%%%*[0m      [94m#%%%%%%[0m   [92m/////)[0m     [93m******[0m      [91m))))),[0m
+    [94m#%%%%##%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+      [94m##[0m     [94m%%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////.[0m      [93m*****/[0m     [91m,)))))[0m 
+        [94m#%%%%#[0m      [94m/%%%%%%/[0m      [94m(%%%%%%[0m      [92m/)/)//[0m       [93m******[0m      [91m))))))[0m 
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m*******[0m      [91m))))))[0m  
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**.[0m             [93m/*******[0m      [91m.))))))[0m  
+              [94m*%%%%%%/[0m      [94m(%%%%%%[0m   [93m********/*..,*/*********[0m       [91m*))))))[0m   
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m*********************/[0m        [91m)))))))[0m    
+                        [94m*%%%%%%,[0m         [93m,**************/[0m         [91m,))))))/[0m     
+                      [94m(%%%%%%[0m   [91m()[0m                              [91m))))))))[0m       
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m,)))))))),[0m        
+                        [94m#,[0m    [91m())))))))))[0m                [91m,)))))))))).[0m          
+                                 [91m()))))))))))))))))))))))))))))))/[0m             
+                                    [91m())))))))))))))))))))))))).[0m                
+                                         [91m())))))))))))))),[0m                     
+
+-=# [1;94m geomeTRIC started. Version: 1.1.1 [0m #=-
+Current date and time: 2026-12-14 20:52:40
+#========================================================#
+#| [92m    Arguments passed to driver run_optimizer():     [0m |#
+#========================================================#
+constraints               run2/MW.scan05.constraints.txt 
+convergence_set           GAU_LOOSE 
+customengine              <pyscf.geomopt.geometric_solver.PySCFEngine object at 0x704a7559f820> 
+enforce                   0.1 
+input                     /tmp/tmpxps2k7iv/d8b854bd-9b02-4731-91fc-e5aa9d3006eb 
+logIni                    /home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/pyscf/geomopt/log.ini 
+maxiter                   18 
+prefix                    run2/MW.scan05 
+tmax                      0.15 
+trust                     0.1 
+----------------------------------------------------------
+Custom engine selected.
+$freeze
+xyz 1
+xyz 2
+xyz 6
+xyz 8
+xyz 14
+xyz 17
+xyz 21
+xyz 24
+xyz 30
+xyz 32
+xyz 33
+$set
+distance 12 52 1.9000
+Bonds will be generated from interatomic distances less than 1.20 times sum of covalent radii
+225 internal coordinates being used (instead of 225 Cartesians)
+Internal coordinate system (atoms numbered from 1):
+Cartesian-X 1
+Cartesian-Y 1
+Cartesian-Z 1
+Cartesian-X 2
+Cartesian-Y 2
+Cartesian-Z 2
+Cartesian-X 6
+Cartesian-Y 6
+Cartesian-Z 6
+Cartesian-X 8
+Cartesian-Y 8
+Cartesian-Z 8
+Cartesian-X 14
+Cartesian-Y 14
+Cartesian-Z 14
+Cartesian-X 17
+Cartesian-Y 17
+Cartesian-Z 17
+Cartesian-X 21
+Cartesian-Y 21
+Cartesian-Z 21
+Cartesian-X 24
+Cartesian-Y 24
+Cartesian-Z 24
+Cartesian-X 30
+Cartesian-Y 30
+Cartesian-Z 30
+Cartesian-X 32
+Cartesian-Y 32
+Cartesian-Z 32
+Cartesian-X 33
+Cartesian-Y 33
+Cartesian-Z 33
+Distance 12-52
+Distance 1-2
+Distance 1-3
+Distance 1-4
+Distance 4-5
+Distance 4-6
+Distance 6-7
+Distance 6-8
+Distance 6-9
+Distance 9-10
+Distance 9-11
+Distance 9-12
+Distance 13-20
+Distance 14-15
+Distance 14-16
+Distance 14-17
+Distance 14-18
+Distance 18-19
+Distance 18-20
+Distance 21-22
+Distance 21-23
+Distance 21-24
+Distance 21-25
+Distance 25-26
+Distance 25-27
+Distance 27-28
+Distance 27-29
+Distance 30-31
+Distance 30-32
+Distance 30-33
+Distance 30-34
+Distance 34-35
+Distance 34-47
+Distance 35-36
+Distance 35-37
+Distance 37-38
+Distance 37-43
+Distance 38-39
+Distance 38-40
+Distance 40-41
+Distance 40-42
+Distance 43-44
+Distance 43-45
+Distance 45-46
+Distance 45-47
+Distance 47-48
+Distance 49-50
+Distance 50-51
+Distance 50-60
+Distance 51-52
+Distance 51-61
+Distance 52-53
+Distance 52-62
+Distance 53-54
+Distance 53-55
+Distance 53-63
+Distance 54-64
+Distance 55-56
+Distance 55-65
+Distance 55-66
+Distance 56-57
+Distance 56-67
+Distance 56-68
+Distance 57-58
+Distance 57-69
+Distance 57-70
+Distance 58-59
+Distance 58-71
+Distance 58-72
+Distance 59-73
+Distance 59-74
+Distance 59-75
+Angle 2-1-4
+Angle 3-1-4
+Angle 1-4-6
+Angle 5-4-6
+Angle 4-6-7
+Angle 4-6-8
+Angle 4-6-9
+Angle 7-6-8
+Angle 7-6-9
+Angle 8-6-9
+Angle 6-9-10
+Angle 6-9-11
+Angle 6-9-12
+Angle 10-9-11
+Angle 10-9-12
+Angle 11-9-12
+Angle 9-12-52
+Angle 15-14-16
+Angle 15-14-17
+Angle 15-14-18
+Angle 16-14-17
+Angle 16-14-18
+Angle 17-14-18
+Angle 14-18-20
+Angle 19-18-20
+Angle 13-20-18
+Angle 22-21-23
+Angle 22-21-24
+Angle 22-21-25
+Angle 23-21-24
+Angle 23-21-25
+Angle 24-21-25
+Angle 21-25-27
+Angle 26-25-27
+Angle 25-27-29
+Angle 28-27-29
+Angle 31-30-32
+Angle 31-30-33
+Angle 31-30-34
+Angle 32-30-33
+Angle 32-30-34
+Angle 33-30-34
+Angle 30-34-47
+Angle 35-34-47
+Angle 34-35-37
+Angle 36-35-37
+Angle 35-37-43
+Angle 38-37-43
+Angle 37-38-40
+Angle 39-38-40
+Angle 38-40-42
+Angle 41-40-42
+Angle 37-43-45
+Angle 44-43-45
+Angle 43-45-47
+Angle 46-45-47
+Angle 34-47-48
+Angle 45-47-48
+Angle 49-50-60
+Angle 51-50-60
+Angle 50-51-61
+Angle 52-51-61
+Angle 12-52-51
+Angle 12-52-53
+Angle 12-52-62
+Angle 51-52-53
+Angle 51-52-62
+Angle 53-52-62
+Angle 52-53-54
+Angle 52-53-55
+Angle 52-53-63
+Angle 54-53-55
+Angle 54-53-63
+Angle 55-53-63
+Angle 53-54-64
+Angle 53-55-56
+Angle 53-55-65
+Angle 53-55-66
+Angle 56-55-65
+Angle 56-55-66
+Angle 65-55-66
+Angle 55-56-57
+Angle 55-56-67
+Angle 55-56-68
+Angle 57-56-67
+Angle 57-56-68
+Angle 67-56-68
+Angle 56-57-58
+Angle 56-57-69
+Angle 56-57-70
+Angle 58-57-69
+Angle 58-57-70
+Angle 69-57-70
+Angle 57-58-59
+Angle 57-58-71
+Angle 57-58-72
+Angle 59-58-71
+Angle 59-58-72
+Angle 71-58-72
+Angle 58-59-73
+Angle 58-59-74
+Angle 58-59-75
+Angle 73-59-74
+Angle 73-59-75
+Angle 74-59-75
+Out-of-Plane 1-2-3-4
+Out-of-Plane 4-1-5-6
+Out-of-Plane 18-14-19-20
+Out-of-Plane 25-21-26-27
+Out-of-Plane 27-25-28-29
+Out-of-Plane 34-30-35-47
+Out-of-Plane 35-34-36-37
+Out-of-Plane 37-35-38-43
+Out-of-Plane 38-37-39-40
+Out-of-Plane 40-38-41-42
+Out-of-Plane 43-37-44-45
+Out-of-Plane 45-43-46-47
+Out-of-Plane 47-34-45-48
+Out-of-Plane 50-49-51-60
+Out-of-Plane 51-50-52-61
+Dihedral 2-1-4-5
+Dihedral 2-1-4-6
+Dihedral 3-1-4-5
+Dihedral 3-1-4-6
+Dihedral 1-4-6-7
+Dihedral 1-4-6-8
+Dihedral 1-4-6-9
+Dihedral 5-4-6-7
+Dihedral 5-4-6-8
+Dihedral 5-4-6-9
+Dihedral 4-6-9-10
+Dihedral 4-6-9-11
+Dihedral 4-6-9-12
+Dihedral 7-6-9-10
+Dihedral 7-6-9-11
+Dihedral 7-6-9-12
+Dihedral 8-6-9-10
+Dihedral 8-6-9-11
+Dihedral 8-6-9-12
+Dihedral 6-9-12-52
+Dihedral 10-9-12-52
+Dihedral 11-9-12-52
+Dihedral 9-12-52-51
+Dihedral 9-12-52-53
+Dihedral 9-12-52-62
+Dihedral 15-14-18-19
+Dihedral 15-14-18-20
+Dihedral 16-14-18-19
+Dihedral 16-14-18-20
+Dihedral 17-14-18-19
+Dihedral 17-14-18-20
+Dihedral 14-18-20-13
+Dihedral 19-18-20-13
+Dihedral 22-21-25-26
+Dihedral 22-21-25-27
+Dihedral 23-21-25-26
+Dihedral 23-21-25-27
+Dihedral 24-21-25-26
+Dihedral 24-21-25-27
+Dihedral 21-25-27-28
+Dihedral 21-25-27-29
+Dihedral 26-25-27-28
+Dihedral 26-25-27-29
+Dihedral 31-30-34-35
+Dihedral 31-30-34-47
+Dihedral 32-30-34-35
+Dihedral 32-30-34-47
+Dihedral 33-30-34-35
+Dihedral 33-30-34-47
+Dihedral 30-34-35-36
+Dihedral 30-34-35-37
+Dihedral 47-34-35-36
+Dihedral 47-34-35-37
+Dihedral 30-34-47-45
+Dihedral 30-34-47-48
+Dihedral 35-34-47-45
+Dihedral 35-34-47-48
+Dihedral 34-35-37-38
+Dihedral 34-35-37-43
+Dihedral 36-35-37-38
+Dihedral 36-35-37-43
+Dihedral 35-37-38-39
+Dihedral 35-37-38-40
+Dihedral 43-37-38-39
+Dihedral 43-37-38-40
+Dihedral 35-37-43-44
+Dihedral 35-37-43-45
+Dihedral 38-37-43-44
+Dihedral 38-37-43-45
+Dihedral 37-38-40-41
+Dihedral 37-38-40-42
+Dihedral 39-38-40-41
+Dihedral 39-38-40-42
+Dihedral 37-43-45-46
+Dihedral 37-43-45-47
+Dihedral 44-43-45-46
+Dihedral 44-43-45-47
+Dihedral 43-45-47-34
+Dihedral 43-45-47-48
+Dihedral 46-45-47-34
+Dihedral 46-45-47-48
+Dihedral 49-50-51-52
+Dihedral 49-50-51-61
+Dihedral 60-50-51-52
+Dihedral 60-50-51-61
+Dihedral 50-51-52-12
+Dihedral 50-51-52-53
+Dihedral 50-51-52-62
+Dihedral 61-51-52-12
+Dihedral 61-51-52-53
+Dihedral 61-51-52-62
+Dihedral 12-52-53-54
+Dihedral 12-52-53-55
+Dihedral 12-52-53-63
+Dihedral 51-52-53-54
+Dihedral 51-52-53-55
+Dihedral 51-52-53-63
+Dihedral 62-52-53-54
+Dihedral 62-52-53-55
+Dihedral 62-52-53-63
+Dihedral 52-53-54-64
+Dihedral 55-53-54-64
+Dihedral 63-53-54-64
+Dihedral 52-53-55-56
+Dihedral 52-53-55-65
+Dihedral 52-53-55-66
+Dihedral 54-53-55-56
+Dihedral 54-53-55-65
+Dihedral 54-53-55-66
+Dihedral 63-53-55-56
+Dihedral 63-53-55-65
+Dihedral 63-53-55-66
+Dihedral 53-55-56-57
+Dihedral 53-55-56-67
+Dihedral 53-55-56-68
+Dihedral 65-55-56-57
+Dihedral 65-55-56-67
+Dihedral 65-55-56-68
+Dihedral 66-55-56-57
+Dihedral 66-55-56-67
+Dihedral 66-55-56-68
+Dihedral 55-56-57-58
+Dihedral 55-56-57-69
+Dihedral 55-56-57-70
+Dihedral 67-56-57-58
+Dihedral 67-56-57-69
+Dihedral 67-56-57-70
+Dihedral 68-56-57-58
+Dihedral 68-56-57-69
+Dihedral 68-56-57-70
+Dihedral 56-57-58-59
+Dihedral 56-57-58-71
+Dihedral 56-57-58-72
+Dihedral 69-57-58-59
+Dihedral 69-57-58-71
+Dihedral 69-57-58-72
+Dihedral 70-57-58-59
+Dihedral 70-57-58-71
+Dihedral 70-57-58-72
+Dihedral 57-58-59-73
+Dihedral 57-58-59-74
+Dihedral 57-58-59-75
+Dihedral 71-58-59-73
+Dihedral 71-58-59-74
+Dihedral 71-58-59-75
+Dihedral 72-58-59-73
+Dihedral 72-58-59-74
+Dihedral 72-58-59-75
+Translation-X 1-12,49-75
+Translation-X 13-20
+Translation-X 21-29
+Translation-X 30-48
+Translation-Y 1-12,49-75
+Translation-Y 13-20
+Translation-Y 21-29
+Translation-Y 30-48
+Translation-Z 1-12,49-75
+Translation-Z 13-20
+Translation-Z 21-29
+Translation-Z 30-48
+Rotation-A 1-12,49-75
+Rotation-A 13-20
+Rotation-A 21-29
+Rotation-A 30-48
+Rotation-B 1-12,49-75
+Rotation-B 13-20
+Rotation-B 21-29
+Rotation-B 30-48
+Rotation-C 1-12,49-75
+Rotation-C 13-20
+Rotation-C 21-29
+Rotation-C 30-48
+<class 'geometric.internal.CartesianX'> : 11
+<class 'geometric.internal.CartesianY'> : 11
+<class 'geometric.internal.CartesianZ'> : 11
+<class 'geometric.internal.Distance'> : 72
+<class 'geometric.internal.Angle'> : 105
+<class 'geometric.internal.OutOfPlane'> : 15
+<class 'geometric.internal.Dihedral'> : 148
+<class 'geometric.internal.TranslationX'> : 4
+<class 'geometric.internal.TranslationY'> : 4
+<class 'geometric.internal.TranslationZ'> : 4
+<class 'geometric.internal.RotationA'> : 4
+<class 'geometric.internal.RotationB'> : 4
+<class 'geometric.internal.RotationC'> : 4
+Constraint                         Current      Target       Diff.
+Cartesian-X 1                     22.74482    22.74482     0.00000
+Cartesian-Y 1                    -43.20564   -43.20564     0.00000
+Cartesian-Z 1                    -69.90358   -69.90358     0.00000
+Cartesian-X 2                     22.62339    22.62339     0.00000
+Cartesian-Y 2                    -42.56423   -42.56423     0.00000
+Cartesian-Z 2                    -69.01013   -69.01013     0.00000
+Cartesian-X 6                     23.08999    23.08999     0.00000
+Cartesian-Y 6                    -45.57023   -45.57023     0.00000
+Cartesian-Z 6                    -70.72952   -70.72952     0.00000
+Cartesian-X 8                     22.41313    22.41313     0.00000
+Cartesian-Y 8                    -45.68901   -45.68901     0.00000
+Cartesian-Z 8                    -71.58506   -71.58506     0.00000
+Cartesian-X 14                    20.31804    20.31804     0.00000
+Cartesian-Y 14                   -53.74773   -53.74773     0.00000
+Cartesian-Z 14                   -65.63145   -65.63145     0.00000
+Cartesian-X 17                    21.15317    21.15317     0.00000
+Cartesian-Y 17                   -53.28742   -53.28742     0.00000
+Cartesian-Z 17                   -66.19305   -66.19305     0.00000
+Cartesian-X 21                    23.68356    23.68356     0.00000
+Cartesian-Y 21                   -42.68936   -42.68936     0.00000
+Cartesian-Z 21                   -63.99596   -63.99596     0.00000
+Cartesian-X 24                    23.87085    23.87085     0.00000
+Cartesian-Y 24                   -42.25758   -42.25758     0.00000
+Cartesian-Z 24                   -63.01622   -63.01622     0.00000
+Cartesian-X 30                    26.08587    26.08587     0.00000
+Cartesian-Y 30                   -47.80335   -47.80335     0.00000
+Cartesian-Z 30                   -67.26092   -67.26092     0.00000
+Cartesian-X 32                    26.89713    26.89713     0.00000
+Cartesian-Y 32                   -47.32024   -47.32024     0.00000
+Cartesian-Z 32                   -66.60417   -66.60417     0.00000
+Cartesian-X 33                    26.10968    26.10968     0.00000
+Cartesian-Y 33                   -47.48510   -47.48510     0.00000
+Cartesian-Z 33                   -68.45856   -68.45856     0.00000
+Distance 12-52                     2.15000     1.90000     0.25000
+> ===== Optimization Info: ====
+> Job type: Energy minimization
+> Maximum number of optimization cycles: 18
+> Initial / maximum trust radius (Angstrom): 0.100 / 0.150
+> Convergence Criteria:
+> Will converge when all 5 criteria are reached:
+>  |Delta-E| < 1.00e-06
+>  RMS-Ortho-Grad < 1.70e-03
+>  Max-Ortho-Grad < 2.50e-03
+>  RMS-Disp  < 6.70e-03
+>  Max-Disp  < 1.00e-02
+> 
+> Constraints are requested. The following criterion is added:
+>  Max Constraint Violation (in Angstroms/degrees) < 1.00e-02 
+> === End Optimization Info ===
+WARN: Mole.unit (angstrom) is changed to Bohr
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    0 : Gradient = 5.094e-04/1.363e-03 (rms/max) Energy = -2043.1616991868
+Hessian Eigenvalues: 2.30000e-02 2.30000e-02 2.30000e-02 ... 9.06455e-01 9.24651e-01 9.71177e-01
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    1 : Displace = [0m5.946e-02[0m/[0m1.437e-01[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m6.504e-03[0m/[0m4.150e-02[0m (rms/max) E (change) = -2043.1560753467 ([0m+5.624e-03[0m) Quality = [0m0.529[0m
+Constraint                         Current      Target       Diff.
+Distance 12-52                     1.91407     1.90000     0.01407
+Hessian Eigenvalues: 1.95546e-02 2.30000e-02 2.30000e-02 ... 9.08036e-01 9.24650e-01 9.71178e-01
+<<< Enforcing constraint satisfaction >>>
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    2 : Displace = [0m8.628e-02[0m/[0m4.344e-01[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m5.486e-03[0m/[0m2.476e-02[0m (rms/max) E (change) = -2043.1544804570 ([91m+1.595e-03[0m) Quality = [91m-0.441[0m
+Hessian Eigenvalues: 1.93965e-02 2.30000e-02 2.30000e-02 ... 9.24632e-01 9.71170e-01 1.05329e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    3 : Displace = [0m3.984e-02[0m/[0m2.138e-01[0m (rms/max) Trust = 4.314e-02 ([91m-[0m) Grad_T = [0m3.183e-03[0m/[0m1.701e-02[0m (rms/max) E (change) = -2043.1579518480 ([0m-3.471e-03[0m) Quality = [0m0.740[0m
+Hessian Eigenvalues: 2.00486e-02 2.29916e-02 2.30000e-02 ... 9.24628e-01 9.71171e-01 1.54643e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    4 : Displace = [0m4.713e-02[0m/[0m2.182e-01[0m (rms/max) Trust = 4.314e-02 (=) Grad_T = [0m2.591e-03[0m/[0m1.207e-02[0m (rms/max) E (change) = -2043.1591244620 ([0m-1.173e-03[0m) Quality = [0m0.416[0m
+Hessian Eigenvalues: 2.03893e-02 2.29736e-02 2.30000e-02 ... 9.24628e-01 9.71164e-01 1.53924e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    5 : Displace = [0m3.678e-02[0m/[0m1.554e-01[0m (rms/max) Trust = 4.314e-02 (=) Grad_T = [0m1.728e-03[0m/[0m8.529e-03[0m (rms/max) E (change) = -2043.1598407693 ([0m-7.163e-04[0m) Quality = [0m0.457[0m
+Hessian Eigenvalues: 1.61300e-02 2.27027e-02 2.30000e-02 ... 9.24688e-01 9.71159e-01 1.54655e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    6 : Displace = [0m2.257e-02[0m/[0m6.376e-02[0m (rms/max) Trust = 4.314e-02 (=) Grad_T = [0m1.725e-03[0m/[0m7.660e-03[0m (rms/max) E (change) = -2043.1601563825 ([0m-3.156e-04[0m) Quality = [0m0.382[0m
+Hessian Eigenvalues: 1.62114e-02 2.12272e-02 2.29343e-02 ... 9.24641e-01 9.71165e-01 1.58694e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    7 : Displace = [0m2.710e-02[0m/[0m9.685e-02[0m (rms/max) Trust = 4.314e-02 (=) Grad_T = [92m1.497e-03[0m/[0m6.658e-03[0m (rms/max) E (change) = -2043.1604055172 ([0m-2.491e-04[0m) Quality = [0m0.364[0m
+Hessian Eigenvalues: 1.66370e-02 2.05917e-02 2.28167e-02 ... 9.24640e-01 9.71161e-01 1.55283e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    8 : Displace = [0m2.039e-02[0m/[0m6.598e-02[0m (rms/max) Trust = 4.314e-02 (=) Grad_T = [92m7.743e-04[0m/[0m3.078e-03[0m (rms/max) E (change) = -2043.1608208480 ([0m-4.153e-04[0m) Quality = [0m0.802[0m
+Hessian Eigenvalues: 1.42579e-02 2.06467e-02 2.26137e-02 ... 9.24659e-01 9.71163e-01 1.57340e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step    9 : Displace = [0m1.837e-02[0m/[0m3.627e-02[0m (rms/max) Trust = 6.101e-02 ([92m+[0m) Grad_T = [92m9.024e-04[0m/[0m5.292e-03[0m (rms/max) E (change) = -2043.1609681153 ([0m-1.473e-04[0m) Quality = [0m0.544[0m
+Hessian Eigenvalues: 9.42065e-03 2.10376e-02 2.28750e-02 ... 9.24769e-01 9.71161e-01 1.56635e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   10 : Displace = [0m2.262e-02[0m/[0m5.110e-02[0m (rms/max) Trust = 6.101e-02 (=) Grad_T = [92m6.690e-04[0m/[0m3.298e-03[0m (rms/max) E (change) = -2043.1612301042 ([0m-2.620e-04[0m) Quality = [0m1.337[0m
+Hessian Eigenvalues: 4.38781e-03 1.69368e-02 2.29125e-02 ... 9.24745e-01 9.71178e-01 1.64507e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   11 : Displace = [0m7.076e-02[0m/[0m1.558e-01[0m (rms/max) Trust = 8.628e-02 ([92m+[0m) Grad_T = [92m8.322e-04[0m/[0m4.144e-03[0m (rms/max) E (change) = -2043.1617516076 ([0m-5.215e-04[0m) Quality = [0m1.327[0m
+Hessian Eigenvalues: 1.76352e-03 1.76954e-02 2.29640e-02 ... 9.24778e-01 9.71284e-01 1.65521e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   12 : Displace = [0m1.137e-01[0m/[0m2.455e-01[0m (rms/max) Trust = 1.220e-01 ([92m+[0m) Grad_T = [92m1.128e-03[0m/[0m5.266e-03[0m (rms/max) E (change) = -2043.1622590368 ([0m-5.074e-04[0m) Quality = [0m1.222[0m
+Hessian Eigenvalues: 9.92474e-04 1.83072e-02 2.27778e-02 ... 9.24768e-01 9.71563e-01 1.66117e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   13 : Displace = [0m1.202e-01[0m/[0m2.795e-01[0m (rms/max) Trust = 1.500e-01 ([92m+[0m) Grad_T = [92m1.239e-03[0m/[0m3.669e-03[0m (rms/max) E (change) = -2043.1625336813 ([0m-2.746e-04[0m) Quality = [0m0.772[0m
+Hessian Eigenvalues: 1.00616e-03 1.53771e-02 2.06875e-02 ... 9.25206e-01 9.71356e-01 1.57835e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   14 : Displace = [0m6.855e-02[0m/[0m1.563e-01[0m (rms/max) Trust = 1.500e-01 (=) Grad_T = [92m1.066e-03[0m/[0m3.829e-03[0m (rms/max) E (change) = -2043.1628368615 ([0m-3.032e-04[0m) Quality = [0m0.683[0m
+Hessian Eigenvalues: 1.05344e-03 1.03788e-02 1.98603e-02 ... 9.25964e-01 9.71356e-01 1.57920e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   15 : Displace = [0m3.766e-02[0m/[0m1.028e-01[0m (rms/max) Trust = 1.500e-01 (=) Grad_T = [92m9.094e-04[0m/[0m2.864e-03[0m (rms/max) E (change) = -2043.1632651866 ([0m-4.283e-04[0m) Quality = [0m0.921[0m
+Hessian Eigenvalues: 1.05638e-03 6.97868e-03 1.95407e-02 ... 9.25575e-01 9.71477e-01 1.61531e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   16 : Displace = [0m8.047e-02[0m/[0m2.108e-01[0m (rms/max) Trust = 1.500e-01 (=) Grad_T = [92m7.838e-04[0m/[0m2.713e-03[0m (rms/max) E (change) = -2043.1637150240 ([0m-4.498e-04[0m) Quality = [0m1.324[0m
+Hessian Eigenvalues: 6.74246e-04 4.48690e-03 1.95319e-02 ... 9.29541e-01 9.71652e-01 1.83004e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   17 : Displace = [0m1.507e-01[0m/[0m4.035e-01[0m (rms/max) Trust = 1.500e-01 (=) Grad_T = [92m1.120e-03[0m/[0m3.467e-03[0m (rms/max) E (change) = -2043.1638115811 ([0m-9.656e-05[0m) Quality = [0m0.229[0m
+Hessian Eigenvalues: 7.04905e-04 3.44391e-03 1.94437e-02 ... 9.33487e-01 9.71275e-01 1.94163e+00
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Step   18 : Displace = [0m7.471e-02[0m/[0m2.049e-01[0m (rms/max) Trust = 7.500e-02 ([91m-[0m) Grad_T = [92m1.162e-03[0m/[0m3.403e-03[0m (rms/max) E (change) = -2043.1640478031 ([0m-2.362e-04[0m) Quality = [0m0.696[0m
+Hessian Eigenvalues: 7.04905e-04 3.44391e-03 1.94437e-02 ... 9.33487e-01 9.71275e-01 1.94163e+00
+Maximum iterations reached (18); increase --maxiter for more
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: run2/MW.scan05.pyscf.log
+output file: run2/MW.scan05.final.log
+SCAN run2/MW 1.900 -2043.16404779    4.59 conv=False

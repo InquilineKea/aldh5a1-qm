@@ -1,0 +1,14 @@
++ g=qm/ssa_R/dft/aHT.scan03
++ t=qm/ssa_R/dft/aHT
++ P=env/bin/python
++ '[' -f qm/ssa_R/dft/aHT.scan03.hessian.npy ']'
++ '[' -f qm/ssa_R/dft/aHT.TS.opt.xyz ']'
++ '[' -f qm/ssa_R/dft/aHT.TS.hessian.npy ']'
++ env/bin/python qm/run_freq.py qm/ssa_R/dft/aHT.TS
++ env/bin/python qm/displace.py qm/ssa_R/dft/aHT.TS.opt.xyz qm/ssa_R/dft/aHT
++ for d in fwd rev
++ '[' -f qm/ssa_R/dft/aHT.fwd.opt.xyz ']'
++ env/bin/python qm/run_opt.py qm/ssa_R/dft/aHT.fwd0.xyz qm/ssa_R/dft/aHT.fwd
++ for d in fwd rev
++ '[' -f qm/ssa_R/dft/aHT.rev.opt.xyz ']'
++ env/bin/python qm/run_opt.py qm/ssa_R/dft/aHT.rev0.xyz qm/ssa_R/dft/aHT.rev

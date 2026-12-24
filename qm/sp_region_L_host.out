@@ -1,0 +1,90 @@
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Traceback (most recent call last):
+  File "/home/ubuntu/repos/aldh5a1-qm/qm/run_sp_host.py", line 17, in <module>
+    energy=float(mf.kernel())
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/scf/hf.py", line 392, in scf
+    _kernel(mf, mf.conv_tol, mf.conv_tol_grad,
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/scf/hf.py", line 238, in _kernel
+    vhf = mf.get_veff(mol, dm)
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/solvent/_attach_solvent.py", line 78, in get_veff
+    veff = super().get_veff(mol, dm_or_wfn, *args, **kwargs)
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/df/df_jk.py", line 395, in get_veff
+    vj, vk = self.get_jk(mol, dm, hermi)
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/df/df_jk.py", line 242, in get_jk
+    vj, vk = self.with_df.get_jk(dm, hermi, with_j, with_k, omega=omega,
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/df/df.py", line 184, in get_jk
+    return df_jk.get_jk(dfobj, dm, hermi, with_j, with_k,
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/df/df_jk.py", line 508, in get_jk
+    dfobj.build(omega=omega, lr_factor=lr_factor, sr_factor=sr_factor)
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/df/df.py", line 113, in build
+    self._cderi, self._cderi_idx = _cholesky_eri(
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/df/df.py", line 664, in _cholesky_eri
+    cderi_cpu = empty_mapped((naux, cderi_npairs))
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/lib/cupy_helper.py", line 899, in empty_mapped
+    cupy.cuda.PinnedMemory(nbytes, cupy.cuda.runtime.hostAllocMapped), 0)
+  File "cupy/cuda/pinned_memory.pyx", line 30, in cupy.cuda.pinned_memory.PinnedMemory.__init__
+  File "cupy_backends/cuda/api/runtime.pyx", line 575, in cupy_backends.cuda.api.runtime.hostAlloc
+  File "cupy_backends/cuda/api/runtime.pyx", line 146, in cupy_backends.cuda.api.runtime.check_status
+cupy_backends.cuda.api.runtime.CUDARuntimeError: cudaErrorMemoryAllocation: out of memory
+output file: qm/sp_region_L_host.json.aTHA_L.xyz.log
+qm/region/aTHA_L.xyz {'energy': None, 'converged': False, 'error': "CUDARuntimeError('cudaErrorMemoryAllocation: out of memory')", 'wall_s': 59.065064668655396}
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Traceback (most recent call last):
+  File "/home/ubuntu/repos/aldh5a1-qm/qm/run_sp_host.py", line 17, in <module>
+    energy=float(mf.kernel())
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/scf/hf.py", line 392, in scf
+    _kernel(mf, mf.conv_tol, mf.conv_tol_grad,
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/scf/hf.py", line 238, in _kernel
+    vhf = mf.get_veff(mol, dm)
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/solvent/_attach_solvent.py", line 78, in get_veff
+    veff = super().get_veff(mol, dm_or_wfn, *args, **kwargs)
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/df/df_jk.py", line 395, in get_veff
+    vj, vk = self.get_jk(mol, dm, hermi)
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/df/df_jk.py", line 242, in get_jk
+    vj, vk = self.with_df.get_jk(dm, hermi, with_j, with_k, omega=omega,
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/df/df.py", line 184, in get_jk
+    return df_jk.get_jk(dfobj, dm, hermi, with_j, with_k,
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/df/df_jk.py", line 508, in get_jk
+    dfobj.build(omega=omega, lr_factor=lr_factor, sr_factor=sr_factor)
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/df/df.py", line 113, in build
+    self._cderi, self._cderi_idx = _cholesky_eri(
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/df/df.py", line 664, in _cholesky_eri
+    cderi_cpu = empty_mapped((naux, cderi_npairs))
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/lib/cupy_helper.py", line 899, in empty_mapped
+    cupy.cuda.PinnedMemory(nbytes, cupy.cuda.runtime.hostAllocMapped), 0)
+  File "cupy/cuda/pinned_memory.pyx", line 30, in cupy.cuda.pinned_memory.PinnedMemory.__init__
+  File "cupy_backends/cuda/api/runtime.pyx", line 575, in cupy_backends.cuda.api.runtime.hostAlloc
+  File "cupy_backends/cuda/api/runtime.pyx", line 146, in cupy_backends.cuda.api.runtime.check_status
+cupy_backends.cuda.api.runtime.CUDARuntimeError: cudaErrorMemoryAllocation: out of memory
+output file: qm/sp_region_L_host.json.aHT.TS_L.xyz.log
+qm/region/aHT.TS_L.xyz {'energy': None, 'converged': False, 'error': "CUDARuntimeError('cudaErrorMemoryAllocation: out of memory')", 'wall_s': 58.0917866230011}
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+Traceback (most recent call last):
+  File "/home/ubuntu/repos/aldh5a1-qm/qm/run_sp_host.py", line 17, in <module>
+    energy=float(mf.kernel())
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/scf/hf.py", line 392, in scf
+    _kernel(mf, mf.conv_tol, mf.conv_tol_grad,
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/scf/hf.py", line 238, in _kernel
+    vhf = mf.get_veff(mol, dm)
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/solvent/_attach_solvent.py", line 78, in get_veff
+    veff = super().get_veff(mol, dm_or_wfn, *args, **kwargs)
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/df/df_jk.py", line 395, in get_veff
+    vj, vk = self.get_jk(mol, dm, hermi)
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/df/df_jk.py", line 242, in get_jk
+    vj, vk = self.with_df.get_jk(dm, hermi, with_j, with_k, omega=omega,
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/df/df.py", line 184, in get_jk
+    return df_jk.get_jk(dfobj, dm, hermi, with_j, with_k,
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/df/df_jk.py", line 508, in get_jk
+    dfobj.build(omega=omega, lr_factor=lr_factor, sr_factor=sr_factor)
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/df/df.py", line 113, in build
+    self._cderi, self._cderi_idx = _cholesky_eri(
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/df/df.py", line 664, in _cholesky_eri
+    cderi_cpu = empty_mapped((naux, cderi_npairs))
+  File "/home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/gpu4pyscf/lib/cupy_helper.py", line 899, in empty_mapped
+    cupy.cuda.PinnedMemory(nbytes, cupy.cuda.runtime.hostAllocMapped), 0)
+  File "cupy/cuda/pinned_memory.pyx", line 30, in cupy.cuda.pinned_memory.PinnedMemory.__init__
+  File "cupy_backends/cuda/api/runtime.pyx", line 575, in cupy_backends.cuda.api.runtime.hostAlloc
+  File "cupy_backends/cuda/api/runtime.pyx", line 146, in cupy_backends.cuda.api.runtime.check_status
+cupy_backends.cuda.api.runtime.CUDARuntimeError: cudaErrorMemoryAllocation: out of memory
+output file: qm/sp_region_L_host.json.aHT.fwd_L.xyz.log
+qm/region/aHT.fwd_L.xyz {'energy': None, 'converged': False, 'error': "CUDARuntimeError('cudaErrorMemoryAllocation: out of memory')", 'wall_s': 57.88495349884033}

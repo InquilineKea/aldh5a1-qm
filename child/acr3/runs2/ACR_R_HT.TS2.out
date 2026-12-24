@@ -1,0 +1,28 @@
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: runs2/ACR_R_HT.TS2.pyscf.log
+TSSTEP   0 E -1732.24692661 gmax 1.97e-03 grms 4.22e-04 followed-mode eig -0.09945 (index 0) n_neg 2 |dx| 0.1000
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+overwrite output file: runs2/ACR_R_HT.TS2.pyscf.log
+TSSTEP   1 E -1732.24696810 gmax 1.30e-03 grms 2.87e-04 followed-mode eig -0.09945 (index 0) n_neg 1 |dx| 0.1000
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+overwrite output file: runs2/ACR_R_HT.TS2.pyscf.log
+TSSTEP   2 E -1732.24699058 gmax 1.43e-03 grms 2.90e-04 followed-mode eig -0.09945 (index 0) n_neg 1 |dx| 0.1000
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+overwrite output file: runs2/ACR_R_HT.TS2.pyscf.log
+TSSTEP   3 E -1732.24701289 gmax 1.08e-03 grms 2.24e-04 followed-mode eig -0.09945 (index 0) n_neg 1 |dx| 0.1000
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+overwrite output file: runs2/ACR_R_HT.TS2.pyscf.log
+TSSTEP   4 E -1732.24703237 gmax 1.02e-03 grms 2.07e-04 followed-mode eig -0.09945 (index 0) n_neg 1 |dx| 0.1000
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+overwrite output file: runs2/ACR_R_HT.TS2.pyscf.log
+TSSTEP   5 E -1732.24704783 gmax 7.41e-04 grms 1.54e-04 followed-mode eig -0.09945 (index 0) n_neg 1 |dx| 0.1000
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+overwrite output file: runs2/ACR_R_HT.TS2.pyscf.log
+TSSTEP   6 E -1732.24706022 gmax 5.91e-04 grms 1.29e-04 followed-mode eig -0.09945 (index 0) n_neg 1 |dx| 0.1000
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+overwrite output file: runs2/ACR_R_HT.TS2.pyscf.log
+TSSTEP   7 E -1732.24706953 gmax 4.53e-04 grms 9.36e-05 followed-mode eig -0.09945 (index 0) n_neg 1 |dx| 0.1000
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+overwrite output file: runs2/ACR_R_HT.TS2.pyscf.log
+TSSTEP   8 E -1732.24707649 gmax 3.60e-04 grms 7.53e-05 followed-mode eig -0.09945 (index 0) n_neg 1 |dx| 0.1000
+runs2/ACR_R_HT.TS2 E -1732.2470764918146 conv True

@@ -1,0 +1,63 @@
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: runs/ACR_14.fwd.opt.sp_wb97x-d3bj.log
+SP runs/ACR_14.fwd.opt.xyz wb97x-d3bj/def2-tzvp -1734.28344263 conv True 323s
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: runs/ACR_14.fwd.opt.sp_m062x.log
+SP runs/ACR_14.fwd.opt.xyz m062x/def2-tzvp -1733.21046663 conv True 425s
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: runs/ACR_14.fwd.opt.sp_pbe0-d3bj.log
+SP runs/ACR_14.fwd.opt.xyz pbe0-d3bj/def2-tzvp -1732.17676411 conv True 270s
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: runs/ACR_14.TS.opt.sp_wb97x-d3bj.log
+SP runs/ACR_14.TS.opt.xyz wb97x-d3bj/def2-tzvp -1734.27019632 conv True 346s
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: runs/ACR_14.TS.opt.sp_m062x.log
+SP runs/ACR_14.TS.opt.xyz m062x/def2-tzvp -1733.19905727 conv True 433s
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: runs/ACR_14.TS.opt.sp_pbe0-d3bj.log
+SP runs/ACR_14.TS.opt.xyz pbe0-d3bj/def2-tzvp -1732.17007372 conv True 291s
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: runs/ACR_14.rev.opt.sp_wb97x-d3bj.log
+SP runs/ACR_14.rev.opt.xyz wb97x-d3bj/def2-tzvp -1734.28570633 conv True 346s
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: runs/ACR_14.rev.opt.sp_m062x.log
+SP runs/ACR_14.rev.opt.xyz m062x/def2-tzvp -1733.21132955 conv True 467s
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: runs/ACR_14.rev.opt.sp_pbe0-d3bj.log
+SP runs/ACR_14.rev.opt.xyz pbe0-d3bj/def2-tzvp -1732.18267371 conv True 292s
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: runs/ACR_14H.opt.sp_wb97x-d3bj.log
+SP runs/ACR_14H.opt.xyz wb97x-d3bj/def2-tzvp -1734.30069492 conv True 320s
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: runs/ACR_14H.opt.sp_m062x.log
+SP runs/ACR_14H.opt.xyz m062x/def2-tzvp -1733.21873644 conv True 421s
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: runs/ACR_14H.opt.sp_pbe0-d3bj.log
+SP runs/ACR_14H.opt.xyz pbe0-d3bj/def2-tzvp -1732.18887752 conv True 268s
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: runs/ACR_12_free.opt.sp_wb97x-d3bj.log
+SP runs/ACR_12_free.opt.xyz wb97x-d3bj/def2-tzvp -1734.28609436 conv True 324s
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: runs/ACR_12_free.opt.sp_m062x.log
+SP runs/ACR_12_free.opt.xyz m062x/def2-tzvp -1733.21373474 conv True 433s
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: runs/ACR_12_free.opt.sp_pbe0-d3bj.log
+SP runs/ACR_12_free.opt.xyz pbe0-d3bj/def2-tzvp -1732.17873225 conv True 273s
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: runs/ACR_12.scan10.opt.sp_wb97x-d3bj.log
+SP runs/ACR_12.scan10.opt.xyz wb97x-d3bj/def2-tzvp -1734.28287027 conv True 320s
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: runs/ACR_12.scan10.opt.sp_m062x.log
+SP runs/ACR_12.scan10.opt.xyz m062x/def2-tzvp -1733.20906448 conv True 422s
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: runs/ACR_12.scan10.opt.sp_pbe0-d3bj.log
+SP runs/ACR_12.scan10.opt.xyz pbe0-d3bj/def2-tzvp -1732.17572064 conv True 286s
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: runs/ACR_14.scan00.opt.sp_wb97x-d3bj.log
+SP runs/ACR_14.scan00.opt.xyz wb97x-d3bj/def2-tzvp -1734.28649853 conv True 325s
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: runs/ACR_14.scan00.opt.sp_m062x.log
+SP runs/ACR_14.scan00.opt.xyz m062x/def2-tzvp -1733.21393390 conv True 432s
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: runs/ACR_14.scan00.opt.sp_pbe0-d3bj.log
+SP runs/ACR_14.scan00.opt.xyz pbe0-d3bj/def2-tzvp -1732.17910193 conv True 273s

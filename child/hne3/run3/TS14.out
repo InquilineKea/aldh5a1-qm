@@ -1,0 +1,31 @@
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+WARN: DFTD3 does not support analytical Hessian, using finite difference
+WARN: Mole.unit (angstrom) is changed to Bohr
+overwrite output file: run3/TS14.h0.log
+guess Hessian lowest [-318.06676251 -213.58813569  -99.55306773]
+output file: run3/TS14.TS.pyscf.log
+Traceback (most recent call last):
+  File "/home/ubuntu/repos/aldh5a1/ts2.py", line 12, in <module>
+    at2,m,mf=optimize(at,meta,a.tag+'.TS',ts=True,hess=H,maxsteps=a.maxsteps)
+  File "/home/ubuntu/repos/aldh5a1/qm/common.py", line 41, in optimize
+    t=time.time(); conv,mol=geometric_solver.kernel(mf,maxsteps=maxsteps,**p)
+  File "/home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/pyscf/geomopt/geometric_solver.py", line 158, in kernel
+    kwargs['hessian'] = _make_hessian(g_scanner, kwargs['hessian'], tmpdir)
+  File "/home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/pyscf/geomopt/geometric_solver.py", line 214, in _make_hessian
+    h = method.Hessian().kernel()
+  File "/home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/gpu4pyscf/solvent/hessian/pcm.py", line 1328, in kernel
+    dm = self.base.make_rdm1()
+  File "/home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/gpu4pyscf/scf/hf.py", line 1451, in make_rdm1
+    return make_rdm1(mo_coeff, mo_occ)
+  File "/home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/gpu4pyscf/scf/hf.py", line 61, in make_rdm1
+    mo_coeff = cupy.asarray(mo_coeff)
+  File "/home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/cupy/_creation/from_data.py", line 94, in asarray
+    return _core.array(a, dtype, copy, order, blocking=blocking)
+  File "cupy/_core/core.pyx", line 2821, in cupy._core.core.array
+  File "cupy/_core/core.pyx", line 2841, in cupy._core.core.array
+  File "cupy/_core/core.pyx", line 3067, in cupy._core.core._array_default
+  File "cupy/_core/core.pyx", line 176, in cupy._core.core.ndarray.__new__
+  File "cupy/_core/core.pyx", line 246, in cupy._core.core._ndarray_base._init
+  File "cupy/_core/_dtype.pyx", line 114, in cupy._core._dtype.get_dtype_with_itemsize
+  File "cupy/_core/_dtype.pyx", line 76, in cupy._core._dtype.check_supported_dtype
+ValueError: Unsupported dtype object

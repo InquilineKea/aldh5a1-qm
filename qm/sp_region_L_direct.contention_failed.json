@@ -1,0 +1,8 @@
+{
+  "qm/region/aTHA_L.xyz": {
+    "energy": null,
+    "converged": false,
+    "error": "CUDARuntimeError('cudaErrorMemoryAllocation: out of memory')",
+    "wall_s": 162.30086421966553
+  }
+}

@@ -1,0 +1,44 @@
+{
+ "hydride_small_vs_thiohemiacetal": [
+  "qm/ssa_R/dft/aTHA",
+  [
+   "qm/ssa_R/dft/aRC",
+   "qm/ssa_R/dft/aTHA",
+   "qm/ssa_R/dft/aHT.rev",
+   "qm/ssa_R/dft/aHT.TS",
+   "qm/ssa_R/dft/aHT.fwd"
+  ]
+ ],
+ "hydride_small_vs_reactant_complex": [
+  "qm/ssa_R/dft/aRC",
+  [
+   "qm/ssa_R/dft/aRC",
+   "qm/ssa_R/dft/aTHA",
+   "qm/ssa_R/dft/aHT.TS",
+   "qm/ssa_R/dft/aHT.fwd"
+  ]
+ ],
+ "cys_NAD_adduct_crystal_pose": [
+  "qm/ssa_S/dft/RC",
+  [
+   "qm/ssa_S/dft/RC",
+   "qm/ssa_S/dft/NADadd"
+  ]
+ ],
+ "hydrolysis_noNADH": [
+  "qm/hyd/dft/CHY.fwd",
+  [
+   "qm/hyd/dft/C.RC",
+   "qm/hyd/dft/CHY.fwd",
+   "qm/hyd/dft/CHY.TS",
+   "qm/hyd/dft/CHY.rev"
+  ]
+ ],
+ "protonation_reactant_complex": [
+  "qm/ssa_R/dft/aRC",
+  [
+   "qm/ssa_R/dft/aRC",
+   "qm/ssa_R/dft/aRC_SH"
+  ]
+ ]
+}

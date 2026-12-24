@@ -1,0 +1,31 @@
+# name;reactants;products  (tags relative to redox/)
+1 strain: disulfide 2W8O frame vs 2W8N frame;N_SS;O_SS
+1 strain: dithiol 2W8N frame vs 2W8O frame;O_SH;N_SH
+1 CA released: disulfide (2W8N start) vs frozen;N_SS;RN_SS
+1 CA released: disulfide (2W8O start) vs 2W8N frozen;N_SS;RO_SS
+1 CA released: dithiol (2W8O start) vs frozen;O_SH;RO_SH
+2a dithiol + H2O2 -> disulfide + 2 H2O (2W8N frame);N_SH small/H2O2;N_SS small/H2O small/H2O
+2a same, each state in its own crystal frame (O_SH -> N_SS);O_SH small/H2O2;N_SS small/H2O small/H2O
+2a same, CA-released references (RO_SH -> RN_SS);RO_SH small/H2O2;RN_SS small/H2O small/H2O
+2b1 Cys340-S- + H2O2 -> Cys340-SOH + OH-;N_S340m small/H2O2;N_SOH340 small/OHm
+2b1 Cys340-SH + H2O2 -> Cys340-SOH + H2O;N_SH small/H2O2;N_SOH340 small/H2O
+2b1' Cys342-S- + H2O2 -> Cys342-SOH + OH-;N_S342m small/H2O2;N_SOH342 small/OHm
+2b1' Cys342-SH + H2O2 -> Cys342-SOH + H2O;N_SH small/H2O2;N_SOH342 small/H2O
+2b2 Cys340-SOH/Cys342-SH -> disulfide + H2O;N_SOH340;N_SS small/H2O
+2b2 Cys340-SOH/Cys342-S- -> disulfide + OH-;N_SOH340_S342m;N_SS small/OHm
+2b2' Cys342-SOH/Cys340-SH -> disulfide + H2O;N_SOH342;N_SS small/H2O
+2b2' Cys342-SOH/Cys340-S- -> disulfide + OH-;N_SOH342_S340m;N_SS small/OHm
+2b2 with 2 explicit waters: SOH340/S342- .2H2O -> disulfide.OH-.2H2O (released scan end points);SOH340w2_R;SOH340w2_P
+2c disulfide + 2 CH3SH -> dithiol + CH3SSCH3 (2W8N frame);N_SS small/CH3SH small/CH3SH;N_SH small/CH3SSCH3
+2c same, each state in its own frame (N_SS -> O_SH);N_SS small/CH3SH small/CH3SH;O_SH small/CH3SSCH3
+2c step 1: disulfide + CH3S- -> Cys340-SSCH3 / Cys342-S-;N_SS small/CH3Sm;N_SSMe340_S342m
+2c step 1': disulfide + CH3S- -> Cys342-SSCH3 / Cys340-S-;N_SS small/CH3Sm;N_SSMe342_S340m
+2c step 2: Cys340-SSCH3/Cys342-S- + CH3SH -> dithiol(S342-) ... -> N_S342m + CH3SSCH3;N_SSMe340_S342m small/CH3SH;N_S342m small/CH3SSCH3
+2c step 2': Cys342-SSCH3/Cys340-S- + CH3SH -> N_S340m + CH3SSCH3;N_SSMe342_S340m small/CH3SH;N_S340m small/CH3SSCH3
+2c complex: disulfide.CH3S- encounter complex -> mixed disulfide (released scan end points, attack at SG340);Me340_R;Me340_P
+4 Cys340-SH + CH3S- -> Cys340-S- + CH3SH (2W8N frame);N_SH small/CH3Sm;N_S340m small/CH3SH
+4 Cys342-SH + CH3S- -> Cys342-S- + CH3SH (2W8N frame);N_SH small/CH3Sm;N_S342m small/CH3SH
+4 Cys340-SH + CH3S- -> Cys340-S- + CH3SH (2W8O frame);O_SH small/CH3Sm;O_S340m small/CH3SH
+4 Cys342-SH + CH3S- -> Cys342-S- + CH3SH (2W8O frame);O_SH small/CH3Sm;O_S342m small/CH3SH
+3 TS barrier: Cys342-S- + Cys340-SOH (2 waters), TS vs reverse end-point minimum;TS_SOH340w2b.rev;TS_SOH340w2b.TS
+3 same step, reaction energy between the two end-point minima of the TS (rev -> fwd);TS_SOH340w2b.rev;TS_SOH340w2b.fwd

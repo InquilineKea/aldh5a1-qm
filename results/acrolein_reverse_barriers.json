@@ -1,0 +1,12 @@
+{
+  "reference": "connected acrolein Michael enolate",
+  "units": "kcal/mol, electronic energy",
+  "reverse_barriers": {
+    "b3lyp-d3bj/def2-svp": 5.032162427708616,
+    "wb97x-d3bj/def2-tzvp": 9.732676181895647,
+    "m062x/def2-tzvp": 7.700972497926232,
+    "pbe0-d3bj/def2-tzvp": 7.906615846677212,
+    "b3lyp-d3bj/def2-tzvp": 4.732759203472755
+  },
+  "not_established": "escape from C2-protonated adduct or enzyme inhibition irreversibility"
+}

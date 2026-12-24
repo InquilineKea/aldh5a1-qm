@@ -1,0 +1,40 @@
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: qm/sp_ssa.json.log
+SP qm/ssa_S/dft/RC.opt.xyz b3lyp-d3bj/def2-svp -1921.4332159043129 True 107
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+overwrite output file: qm/sp_ssa.json.log
+SP qm/ssa_S/dft/RC.opt.xyz b3lyp-d3bj/def2-tzvp -1923.337262537982 True 388
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+WARN: 3 small eigenvectors of overlap matrix removed because of linear dependency between AOs.
+The support for low-rank overlap matrix is not fully tested. Please report any bug you encountered to the developers.
+overwrite output file: qm/sp_ssa.json.log
+SP qm/ssa_S/dft/RC.opt.xyz b3lyp-d3bj/def2-tzvpd -1923.350296949729 True 680
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+overwrite output file: qm/sp_ssa.json.log
+SP qm/ssa_S/dft/RC.opt.xyz pbe0-d3bj/def2-tzvp -1921.379177645082 True 344
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+overwrite output file: qm/sp_ssa.json.log
+SP qm/ssa_S/dft/RC.opt.xyz wb97x-d3bj/def2-tzvp -1923.7247601085435 True 414
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+overwrite output file: qm/sp_ssa.json.log
+SP qm/ssa_S/dft/RC.opt.xyz m062x-d3zero/def2-tzvp -1922.544834004663 True 476
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+overwrite output file: qm/sp_ssa.json.log
+SP qm/ssa_S/dft/NADadd.opt.xyz b3lyp-d3bj/def2-svp -1921.4525991834605 True 94
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+overwrite output file: qm/sp_ssa.json.log
+SP qm/ssa_S/dft/NADadd.opt.xyz b3lyp-d3bj/def2-tzvp -1923.3509920390995 True 322
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+WARN: 4 small eigenvectors of overlap matrix removed because of linear dependency between AOs.
+The support for low-rank overlap matrix is not fully tested. Please report any bug you encountered to the developers.
+overwrite output file: qm/sp_ssa.json.log
+SP qm/ssa_S/dft/NADadd.opt.xyz b3lyp-d3bj/def2-tzvpd -1923.3632494653154 True 565
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+overwrite output file: qm/sp_ssa.json.log
+SP qm/ssa_S/dft/NADadd.opt.xyz pbe0-d3bj/def2-tzvp -1921.3995208015012 True 321
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+overwrite output file: qm/sp_ssa.json.log
+SP qm/ssa_S/dft/NADadd.opt.xyz wb97x-d3bj/def2-tzvp -1923.7485853098046 True 387
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+overwrite output file: qm/sp_ssa.json.log
+SP qm/ssa_S/dft/NADadd.opt.xyz m062x-d3zero/def2-tzvp -1922.5661450748416 True 474

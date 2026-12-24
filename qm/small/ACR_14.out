@@ -1,0 +1,2263 @@
+geometric-optimize called with the following command line:
+qm/run_scan_ts.py qm/small/ACR_14.xyz qm/small/ACR_14 8 3 2.9,2.7,2.5,2.4,2.3,2.2,2.1,2.0,1.9,1.85
+
+                                        [91m())))))))))))))))/[0m                     
+                                    [91m())))))))))))))))))))))))),[0m                
+                                [91m*)))))))))))))))))))))))))))))))))[0m             
+                        [94m#,[0m    [91m()))))))))/[0m                [91m.)))))))))),[0m          
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m.))))))))*[0m        
+                      [94m*%%%%%%,[0m  [91m))[0m              [93m..[0m              [91m,))))))).[0m      
+                        [94m*%%%%%%,[0m         [93m***************/.[0m        [91m.)))))))[0m     
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m/*********************.[0m       [91m)))))))[0m    
+              [94m.%%%%%%#[0m      [94m*%%%%%%,[0m  [93m*******/,[0m     [93m**********,[0m      [91m.))))))[0m   
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**[0m              [93m********[0m      [91m.))))))[0m  
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m,******[0m      [91m/)))))[0m  
+        [94m%%%%%%[0m      [94m.%%%%%%#[0m      [94m*%%%%%%,[0m    [92m,/////.[0m       [93m******[0m      [91m))))))[0m 
+      [94m#%[0m      [94m%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////,[0m      [93m*****/[0m     [91m,)))))[0m 
+    [94m#%%[0m  [94m%%%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+  [94m#%%%%.[0m      [94m%%%%%#[0m      [94m/%%%%%%*[0m      [94m#%%%%%%[0m   [92m/////)[0m     [93m******[0m      [91m))))),[0m
+    [94m#%%%%##%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+      [94m##[0m     [94m%%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////.[0m      [93m*****/[0m     [91m,)))))[0m 
+        [94m#%%%%#[0m      [94m/%%%%%%/[0m      [94m(%%%%%%[0m      [92m/)/)//[0m       [93m******[0m      [91m))))))[0m 
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m*******[0m      [91m))))))[0m  
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**.[0m             [93m/*******[0m      [91m.))))))[0m  
+              [94m*%%%%%%/[0m      [94m(%%%%%%[0m   [93m********/*..,*/*********[0m       [91m*))))))[0m   
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m*********************/[0m        [91m)))))))[0m    
+                        [94m*%%%%%%,[0m         [93m,**************/[0m         [91m,))))))/[0m     
+                      [94m(%%%%%%[0m   [91m()[0m                              [91m))))))))[0m       
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m,)))))))),[0m        
+                        [94m#,[0m    [91m())))))))))[0m                [91m,)))))))))).[0m          
+                                 [91m()))))))))))))))))))))))))))))))/[0m             
+                                    [91m())))))))))))))))))))))))).[0m                
+                                         [91m())))))))))))))),[0m                     
+
+-=# [1;94m geomeTRIC started. Version: 1.1.1 [0m #=-
+Current date and time: 2026-12-13 05:54:51
+#========================================================#
+#| [92m    Arguments passed to driver run_optimizer():     [0m |#
+#========================================================#
+constraints               qm/small/ACR_14.scan00.constraints.txt 
+convergence_set           GAU_LOOSE 
+customengine              <pyscf.geomopt.geometric_solver.PySCFEngine object at 0x7b22cf482e30> 
+enforce                   0.1 
+input                     /tmp/tmpd88qq7vm/2045af01-a584-4cd7-b9b1-4e71e882ac0a 
+logIni                    /home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/pyscf/geomopt/log.ini 
+maxiter                   60 
+prefix                    qm/small/ACR_14.scan00 
+----------------------------------------------------------
+Custom engine selected.
+$set
+distance 9 4 2.9000
+Bonds will be generated from interatomic distances less than 1.20 times sum of covalent radii
+48 internal coordinates being used (instead of 48 Cartesians)
+Internal coordinate system (atoms numbered from 1):
+Distance 4-9
+Distance 1-2
+Distance 2-3
+Distance 2-5
+Distance 3-4
+Distance 3-6
+Distance 4-7
+Distance 4-8
+Distance 9-10
+Distance 10-11
+Distance 10-12
+Distance 10-13
+Distance 14-15
+Distance 14-16
+Angle 1-2-5
+Angle 3-2-5
+Angle 2-3-6
+Angle 4-3-6
+Angle 3-4-8
+Angle 7-4-8
+Angle 9-10-11
+Angle 9-10-12
+Angle 9-10-13
+Angle 11-10-12
+Angle 11-10-13
+Angle 12-10-13
+Angle 15-14-16
+Out-of-Plane 2-1-3-5
+Out-of-Plane 3-2-4-6
+Out-of-Plane 4-3-7-8
+Dihedral 1-2-3-4
+Dihedral 1-2-3-6
+Dihedral 5-2-3-4
+Dihedral 5-2-3-6
+Dihedral 2-3-4-7
+Dihedral 2-3-4-8
+Dihedral 6-3-4-7
+Dihedral 6-3-4-8
+Translation-X 1-8
+Translation-X 9-13
+Translation-X 14-16
+Translation-Y 1-8
+Translation-Y 9-13
+Translation-Y 14-16
+Translation-Z 1-8
+Translation-Z 9-13
+Translation-Z 14-16
+Rotation-A 1-8
+Rotation-A 9-13
+Rotation-A 14-16
+Rotation-B 1-8
+Rotation-B 9-13
+Rotation-B 14-16
+Rotation-C 1-8
+Rotation-C 9-13
+Rotation-C 14-16
+<class 'geometric.internal.Distance'> : 14
+<class 'geometric.internal.Angle'> : 13
+<class 'geometric.internal.OutOfPlane'> : 3
+<class 'geometric.internal.Dihedral'> : 8
+<class 'geometric.internal.TranslationX'> : 3
+<class 'geometric.internal.TranslationY'> : 3
+<class 'geometric.internal.TranslationZ'> : 3
+<class 'geometric.internal.RotationA'> : 3
+<class 'geometric.internal.RotationB'> : 3
+<class 'geometric.internal.RotationC'> : 3
+Constraint                         Current      Target       Diff.
+Distance 4-9                       2.89672     2.90000    -0.00328
+> ===== Optimization Info: ====
+> Job type: Energy minimization
+> Maximum number of optimization cycles: 60
+> Initial / maximum trust radius (Angstrom): 0.100 / 0.300
+> Convergence Criteria:
+> Will converge when all 5 criteria are reached:
+>  |Delta-E| < 1.00e-06
+>  RMS-Ortho-Grad < 1.70e-03
+>  Max-Ortho-Grad < 2.50e-03
+>  RMS-Disp  < 6.70e-03
+>  Max-Disp  < 1.00e-02
+> 
+> Constraints are requested. The following criterion is added:
+>  Max Constraint Violation (in Angstroms/degrees) < 1.00e-02 
+> === End Optimization Info ===
+WARN: Mole.unit (angstrom) is changed to Bohr
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    0 : Gradient = 1.017e-02/1.775e-02 (rms/max) Energy = -706.2259132913
+Hessian Eigenvalues: 2.30000e-02 2.30679e-02 2.58316e-02 ... 5.44013e-01 5.54221e-01 8.73547e-01
+<<< Enforcing constraint satisfaction >>>
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    1 : Displace = [0m8.383e-02[0m/[0m1.533e-01[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m3.938e-03[0m/[0m7.952e-03[0m (rms/max) E (change) = -706.2295815335 ([0m-3.668e-03[0m) Quality = [0m0.762[0m
+Hessian Eigenvalues: 2.28653e-02 2.30695e-02 2.59324e-02 ... 5.41776e-01 5.53537e-01 8.79712e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    2 : Displace = [0m5.614e-02[0m/[0m1.157e-01[0m (rms/max) Trust = 1.414e-01 ([92m+[0m) Grad_T = [0m3.863e-03[0m/[0m8.135e-03[0m (rms/max) E (change) = -706.2295478047 ([91m+3.373e-05[0m) Quality = [91m-0.031[0m
+Hessian Eigenvalues: 2.27583e-02 2.30849e-02 2.56477e-02 ... 5.51318e-01 5.65387e-01 8.75008e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    3 : Displace = [0m2.611e-02[0m/[0m5.303e-02[0m (rms/max) Trust = 2.807e-02 ([91m-[0m) Grad_T = [92m1.577e-03[0m/[0m3.453e-03[0m (rms/max) E (change) = -706.2303220070 ([0m-7.742e-04[0m) Quality = [0m0.957[0m
+Hessian Eigenvalues: 2.27628e-02 2.30827e-02 2.56550e-02 ... 5.52930e-01 5.84105e-01 8.75392e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    4 : Displace = [0m2.753e-02[0m/[0m5.884e-02[0m (rms/max) Trust = 3.969e-02 ([92m+[0m) Grad_T = [0m4.270e-03[0m/[0m1.025e-02[0m (rms/max) E (change) = -706.2299786325 ([91m+3.434e-04[0m) Quality = [91m-1.121[0m
+[93mRejecting step - quality is lower than -1.0[0m
+Hessian Eigenvalues: 2.27628e-02 2.30827e-02 2.56550e-02 ... 5.52930e-01 5.84105e-01 8.75392e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    5 : Displace = [0m1.364e-02[0m/[0m3.008e-02[0m (rms/max) Trust = 1.377e-02 ([1;91mx[0m) Grad_T = [0m1.816e-03[0m/[0m4.344e-03[0m (rms/max) E (change) = -706.2303426232 ([0m-2.062e-05[0m) Quality = [0m0.094[0m
+Hessian Eigenvalues: 2.27667e-02 2.30656e-02 2.55521e-02 ... 5.53007e-01 7.25290e-01 8.98043e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    6 : Displace = [0m7.317e-03[0m/[0m1.330e-02[0m (rms/max) Trust = 6.821e-03 ([91m-[0m) Grad_T = [92m4.553e-04[0m/[92m7.861e-04[0m (rms/max) E (change) = -706.2304819783 ([0m-1.394e-04[0m) Quality = [0m1.014[0m
+Hessian Eigenvalues: 2.26783e-02 2.30058e-02 2.51950e-02 ... 5.52976e-01 7.93537e-01 9.33435e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    7 : Displace = [0m9.872e-03[0m/[0m1.808e-02[0m (rms/max) Trust = 9.646e-03 ([92m+[0m) Grad_T = [92m4.128e-04[0m/[92m7.770e-04[0m (rms/max) E (change) = -706.2305499857 ([0m-6.801e-05[0m) Quality = [0m1.265[0m
+Hessian Eigenvalues: 7.96286e-03 2.28948e-02 2.33876e-02 ... 5.52805e-01 8.48989e-01 1.00644e+00
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    8 : Displace = [0m1.374e-02[0m/[0m2.463e-02[0m (rms/max) Trust = 1.364e-02 ([92m+[0m) Grad_T = [92m3.494e-04[0m/[92m5.961e-04[0m (rms/max) E (change) = -706.2306305207 ([0m-8.053e-05[0m) Quality = [0m1.006[0m
+Hessian Eigenvalues: 5.63471e-03 2.30663e-02 2.34602e-02 ... 5.52686e-01 8.29658e-01 9.57328e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    9 : Displace = [0m1.941e-02[0m/[0m3.757e-02[0m (rms/max) Trust = 1.929e-02 ([92m+[0m) Grad_T = [92m2.378e-04[0m/[92m3.713e-04[0m (rms/max) E (change) = -706.2307177474 ([0m-8.723e-05[0m) Quality = [0m0.960[0m
+Hessian Eigenvalues: 4.92094e-03 2.30642e-02 2.34431e-02 ... 5.52711e-01 8.22139e-01 9.54334e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   10 : Displace = [0m2.733e-02[0m/[0m4.804e-02[0m (rms/max) Trust = 2.728e-02 ([92m+[0m) Grad_T = [92m1.758e-04[0m/[92m3.175e-04[0m (rms/max) E (change) = -706.2308033099 ([0m-8.556e-05[0m) Quality = [0m0.974[0m
+Hessian Eigenvalues: 4.27740e-03 2.30635e-02 2.34366e-02 ... 5.52727e-01 8.23037e-01 9.55068e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   11 : Displace = [0m3.859e-02[0m/[0m6.719e-02[0m (rms/max) Trust = 3.858e-02 ([92m+[0m) Grad_T = [92m2.412e-04[0m/[92m5.510e-04[0m (rms/max) E (change) = -706.2308613424 ([0m-5.803e-05[0m) Quality = [0m1.044[0m
+Hessian Eigenvalues: 3.50558e-03 2.30633e-02 2.34366e-02 ... 5.52722e-01 8.24456e-01 9.55566e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   12 : Displace = [0m1.862e-02[0m/[0m3.585e-02[0m (rms/max) Trust = 5.457e-02 ([92m+[0m) Grad_T = [92m2.283e-04[0m/[92m3.839e-04[0m (rms/max) E (change) = -706.2308818556 ([0m-2.051e-05[0m) Quality = [0m1.450[0m
+Hessian Eigenvalues: 2.04973e-03 2.30321e-02 2.31709e-02 ... 5.52732e-01 8.26846e-01 9.59941e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   13 : Displace = [0m3.782e-02[0m/[0m7.473e-02[0m (rms/max) Trust = 7.717e-02 ([92m+[0m) Grad_T = [92m2.697e-04[0m/[92m4.825e-04[0m (rms/max) E (change) = -706.2309165966 ([0m-3.474e-05[0m) Quality = [0m1.317[0m
+Hessian Eigenvalues: 1.44562e-03 1.90606e-02 2.30963e-02 ... 5.52742e-01 8.30279e-01 9.61982e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   14 : Displace = [0m5.125e-02[0m/[0m9.854e-02[0m (rms/max) Trust = 1.091e-01 ([92m+[0m) Grad_T = [92m3.432e-04[0m/[92m7.978e-04[0m (rms/max) E (change) = -706.2309639416 ([0m-4.735e-05[0m) Quality = [0m1.374[0m
+Hessian Eigenvalues: 1.15321e-03 1.19172e-02 2.31174e-02 ... 5.52766e-01 8.32650e-01 9.62923e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   15 : Displace = [0m5.335e-02[0m/[0m9.325e-02[0m (rms/max) Trust = 1.543e-01 ([92m+[0m) Grad_T = [92m3.049e-04[0m/[92m6.420e-04[0m (rms/max) E (change) = -706.2310079275 ([0m-4.399e-05[0m) Quality = [0m1.404[0m
+Hessian Eigenvalues: 1.13697e-03 8.61263e-03 2.31831e-02 ... 5.52746e-01 8.28319e-01 9.60637e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   16 : Displace = [0m2.185e-02[0m/[0m3.759e-02[0m (rms/max) Trust = 2.183e-01 ([92m+[0m) Grad_T = [92m1.906e-04[0m/[92m3.766e-04[0m (rms/max) E (change) = -706.2310192418 ([0m-1.131e-05[0m) Quality = [0m1.339[0m
+Hessian Eigenvalues: 1.15697e-03 8.10828e-03 2.31363e-02 ... 5.52705e-01 8.23328e-01 9.59898e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   17 : Displace = [92m6.233e-03[0m/[0m1.160e-02[0m (rms/max) Trust = 3.000e-01 ([92m+[0m) Grad_T = [92m8.599e-05[0m/[92m2.250e-04[0m (rms/max) E (change) = -706.2310240641 ([0m-4.822e-06[0m) Quality = [0m1.999[0m
+Hessian Eigenvalues: 1.14814e-03 7.19753e-03 1.63521e-02 ... 5.52700e-01 8.37040e-01 9.68993e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   18 : Displace = [0m9.973e-03[0m/[0m2.546e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m2.027e-04[0m/[92m4.534e-04[0m (rms/max) E (change) = -706.2310335690 ([0m-9.505e-06[0m) Quality = [0m1.857[0m
+Hessian Eigenvalues: 1.01423e-03 4.55970e-03 1.17899e-02 ... 5.53053e-01 8.51249e-01 9.73287e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   19 : Displace = [0m2.010e-02[0m/[0m5.227e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m4.504e-04[0m/[92m9.578e-04[0m (rms/max) E (change) = -706.2310490381 ([0m-1.547e-05[0m) Quality = [0m3.434[0m
+Hessian Eigenvalues: 4.59981e-04 2.58861e-03 1.07493e-02 ... 5.53185e-01 8.66626e-01 9.77490e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   20 : Displace = [0m8.911e-02[0m/[0m2.384e-01[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m1.215e-03[0m/[0m2.550e-03[0m (rms/max) E (change) = -706.2311483712 ([0m-9.933e-05[0m) Quality = [0m5.670[0m
+Eigenvalues below 1.0000e-05 (-8.3394e-04) - returning guess
+Hessian Eigenvalues: 2.30000e-02 2.30679e-02 2.58316e-02 ... 5.12214e-01 5.39352e-01 8.67449e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   21 : Displace = [0m1.033e-02[0m/[0m2.169e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m1.133e-03[0m/[0m2.741e-03[0m (rms/max) E (change) = -706.2312055625 ([0m-5.719e-05[0m) Quality = [0m0.819[0m
+Hessian Eigenvalues: 1.49824e-02 2.30126e-02 2.33899e-02 ... 5.37837e-01 7.18830e-01 8.66217e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   22 : Displace = [0m2.844e-02[0m/[0m5.934e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [0m1.777e-03[0m/[0m4.754e-03[0m (rms/max) E (change) = -706.2312708822 ([0m-6.532e-05[0m) Quality = [0m0.406[0m
+Hessian Eigenvalues: 1.41689e-02 2.31326e-02 2.32369e-02 ... 5.38876e-01 7.80571e-01 9.07284e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   23 : Displace = [0m9.879e-03[0m/[0m1.664e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m9.047e-04[0m/[92m1.697e-03[0m (rms/max) E (change) = -706.2313668427 ([0m-9.596e-05[0m) Quality = [0m1.081[0m
+Hessian Eigenvalues: 1.37583e-02 2.20371e-02 2.31582e-02 ... 5.45093e-01 8.04656e-01 8.79609e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   24 : Displace = [0m1.196e-02[0m/[0m2.404e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m1.146e-03[0m/[0m2.663e-03[0m (rms/max) E (change) = -706.2314022368 ([0m-3.539e-05[0m) Quality = [0m0.569[0m
+Hessian Eigenvalues: 9.15698e-03 2.25119e-02 2.33112e-02 ... 5.62747e-01 8.16455e-01 9.13975e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   25 : Displace = [0m1.620e-02[0m/[0m4.543e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m7.978e-04[0m/[92m1.586e-03[0m (rms/max) E (change) = -706.2315244946 ([0m-1.223e-04[0m) Quality = [0m1.640[0m
+Hessian Eigenvalues: 1.92203e-03 2.27711e-02 2.31249e-02 ... 7.51865e-01 8.02900e-01 8.96848e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   26 : Displace = [0m1.187e-01[0m/[0m3.588e-01[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [0m2.256e-03[0m/[0m5.453e-03[0m (rms/max) E (change) = -706.2320224935 ([0m-4.980e-04[0m) Quality = [0m1.100[0m
+Hessian Eigenvalues: 1.44414e-03 2.29366e-02 2.30566e-02 ... 7.80922e-01 8.68287e-01 1.01130e+00
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   27 : Displace = [0m5.180e-02[0m/[0m1.715e-01[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [0m2.412e-03[0m/[0m6.514e-03[0m (rms/max) E (change) = -706.2324677028 ([0m-4.452e-04[0m) Quality = [0m1.700[0m
+Hessian Eigenvalues: 1.07379e-03 1.47625e-02 2.29739e-02 ... 6.24908e-01 7.92538e-01 8.75072e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   28 : Displace = [0m1.656e-01[0m/[0m5.560e-01[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [0m1.985e-03[0m/[0m3.801e-03[0m (rms/max) E (change) = -706.2332509886 ([0m-7.833e-04[0m) Quality = [0m0.809[0m
+Hessian Eigenvalues: 1.19553e-03 1.53804e-02 2.30431e-02 ... 6.21526e-01 7.95274e-01 8.74817e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   29 : Displace = [0m2.862e-02[0m/[0m6.234e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m1.073e-03[0m/[92m2.105e-03[0m (rms/max) E (change) = -706.2334390440 ([0m-1.881e-04[0m) Quality = [0m0.874[0m
+Hessian Eigenvalues: 1.26686e-03 1.52808e-02 2.30686e-02 ... 6.20177e-01 7.79313e-01 8.75141e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   30 : Displace = [0m2.175e-02[0m/[0m6.275e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m4.944e-04[0m/[92m8.961e-04[0m (rms/max) E (change) = -706.2335304900 ([0m-9.145e-05[0m) Quality = [0m1.094[0m
+Hessian Eigenvalues: 1.56950e-03 1.21524e-02 2.30737e-02 ... 6.21033e-01 7.82800e-01 8.75173e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   31 : Displace = [0m3.845e-02[0m/[0m9.057e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m1.087e-03[0m/[92m2.234e-03[0m (rms/max) E (change) = -706.2336326145 ([0m-1.021e-04[0m) Quality = [0m1.039[0m
+Hessian Eigenvalues: 1.86720e-03 7.47078e-03 2.30777e-02 ... 6.21117e-01 7.89201e-01 8.75515e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   32 : Displace = [0m3.763e-02[0m/[0m1.087e-01[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m1.036e-03[0m/[92m2.162e-03[0m (rms/max) E (change) = -706.2337327051 ([0m-1.001e-04[0m) Quality = [0m1.409[0m
+Hessian Eigenvalues: 1.75590e-03 5.20469e-03 2.31049e-02 ... 6.20953e-01 7.78460e-01 8.77560e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   33 : Displace = [0m4.387e-02[0m/[0m9.914e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m6.172e-04[0m/[92m1.287e-03[0m (rms/max) E (change) = -706.2338346120 ([0m-1.019e-04[0m) Quality = [0m1.330[0m
+Hessian Eigenvalues: 1.81836e-03 3.83698e-03 2.23294e-02 ... 6.20898e-01 7.78981e-01 8.80808e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   34 : Displace = [0m3.722e-02[0m/[0m7.044e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m5.527e-04[0m/[92m8.864e-04[0m (rms/max) E (change) = -706.2339292847 ([0m-9.467e-05[0m) Quality = [0m1.459[0m
+Hessian Eigenvalues: 1.83360e-03 2.97050e-03 1.66377e-02 ... 6.20906e-01 7.94614e-01 8.77226e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   35 : Displace = [0m3.974e-02[0m/[0m7.245e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m7.472e-04[0m/[92m1.440e-03[0m (rms/max) E (change) = -706.2340200790 ([0m-9.079e-05[0m) Quality = [0m1.278[0m
+Hessian Eigenvalues: 1.83081e-03 2.98178e-03 1.29071e-02 ... 6.21079e-01 7.88528e-01 8.78943e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   36 : Displace = [0m1.637e-02[0m/[0m2.914e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m5.103e-04[0m/[92m1.164e-03[0m (rms/max) E (change) = -706.2340580689 ([0m-3.799e-05[0m) Quality = [0m1.354[0m
+Hessian Eigenvalues: 1.84853e-03 3.04881e-03 1.11964e-02 ... 6.21132e-01 7.79376e-01 8.79837e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   37 : Displace = [0m7.394e-03[0m/[0m1.395e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m1.810e-04[0m/[92m4.227e-04[0m (rms/max) E (change) = -706.2340725353 ([0m-1.447e-05[0m) Quality = [0m1.353[0m
+Hessian Eigenvalues: 1.82711e-03 3.12043e-03 1.04153e-02 ... 6.21354e-01 7.91865e-01 8.77182e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   38 : Displace = [92m4.727e-03[0m/[0m1.300e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m1.665e-04[0m/[92m2.924e-04[0m (rms/max) E (change) = -706.2340780031 ([0m-5.468e-06[0m) Quality = [0m1.725[0m
+Hessian Eigenvalues: 1.78152e-03 3.11808e-03 8.20966e-03 ... 6.21977e-01 7.95248e-01 8.78042e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   39 : Displace = [92m6.654e-03[0m/[0m1.612e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m2.554e-04[0m/[92m5.966e-04[0m (rms/max) E (change) = -706.2340819252 ([0m-3.922e-06[0m) Quality = [0m2.474[0m
+Hessian Eigenvalues: 1.62873e-03 3.07558e-03 6.18890e-03 ... 6.20713e-01 7.86766e-01 8.80602e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   40 : Displace = [0m7.179e-03[0m/[0m1.662e-02[0m (rms/max) Trust = 3.000e-01 (=) Grad_T = [92m2.103e-04[0m/[92m5.947e-04[0m (rms/max) E (change) = -706.2340835675 ([91m-1.642e-06[0m) Quality = [91m-6.485[0m
+[93mNot rejecting step - energy decreases during minimization[0m
+Hessian Eigenvalues: 1.59923e-03 2.87631e-03 5.36892e-03 ... 6.18276e-01 7.83869e-01 8.79331e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   41 : Displace = [92m3.599e-03[0m/[92m6.127e-03[0m (rms/max) Trust = 3.590e-03 ([91m-[0m) Grad_T = [92m9.382e-05[0m/[92m2.653e-04[0m (rms/max) E (change) = -706.2340843674 ([92m-7.999e-07[0m) Quality = [91m-13.479[0m
+Hessian Eigenvalues: 1.59923e-03 2.87631e-03 5.36892e-03 ... 6.18276e-01 7.83869e-01 8.79331e-01
+Converged! =D
+
+    #==========================================================================#
+    #| If this code has benefited your research, please support us by citing: |#
+    #|                                                                        |#
+    #| Wang, L.-P.; Song, C.C. (2016) "Geometry optimization made simple with |#
+    #| translation and rotation coordinates", J. Chem, Phys. 144, 214108.     |#
+    #| http://dx.doi.org/10.1063/1.4952956                                    |#
+    #==========================================================================#
+    Time elapsed since start of run_optimizer: 1581.952 seconds
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+output file: qm/small/ACR_14.scan00.pyscf.log
+output file: qm/small/ACR_14.scan00.final.log
+SCAN qm/small/ACR_14 2.900 -706.23408437    0.00
+geometric-optimize called with the following command line:
+qm/run_scan_ts.py qm/small/ACR_14.xyz qm/small/ACR_14 8 3 2.9,2.7,2.5,2.4,2.3,2.2,2.1,2.0,1.9,1.85
+
+                                        [91m())))))))))))))))/[0m                     
+                                    [91m())))))))))))))))))))))))),[0m                
+                                [91m*)))))))))))))))))))))))))))))))))[0m             
+                        [94m#,[0m    [91m()))))))))/[0m                [91m.)))))))))),[0m          
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m.))))))))*[0m        
+                      [94m*%%%%%%,[0m  [91m))[0m              [93m..[0m              [91m,))))))).[0m      
+                        [94m*%%%%%%,[0m         [93m***************/.[0m        [91m.)))))))[0m     
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m/*********************.[0m       [91m)))))))[0m    
+              [94m.%%%%%%#[0m      [94m*%%%%%%,[0m  [93m*******/,[0m     [93m**********,[0m      [91m.))))))[0m   
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**[0m              [93m********[0m      [91m.))))))[0m  
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m,******[0m      [91m/)))))[0m  
+        [94m%%%%%%[0m      [94m.%%%%%%#[0m      [94m*%%%%%%,[0m    [92m,/////.[0m       [93m******[0m      [91m))))))[0m 
+      [94m#%[0m      [94m%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////,[0m      [93m*****/[0m     [91m,)))))[0m 
+    [94m#%%[0m  [94m%%%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+  [94m#%%%%.[0m      [94m%%%%%#[0m      [94m/%%%%%%*[0m      [94m#%%%%%%[0m   [92m/////)[0m     [93m******[0m      [91m))))),[0m
+    [94m#%%%%##%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+      [94m##[0m     [94m%%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////.[0m      [93m*****/[0m     [91m,)))))[0m 
+        [94m#%%%%#[0m      [94m/%%%%%%/[0m      [94m(%%%%%%[0m      [92m/)/)//[0m       [93m******[0m      [91m))))))[0m 
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m*******[0m      [91m))))))[0m  
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**.[0m             [93m/*******[0m      [91m.))))))[0m  
+              [94m*%%%%%%/[0m      [94m(%%%%%%[0m   [93m********/*..,*/*********[0m       [91m*))))))[0m   
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m*********************/[0m        [91m)))))))[0m    
+                        [94m*%%%%%%,[0m         [93m,**************/[0m         [91m,))))))/[0m     
+                      [94m(%%%%%%[0m   [91m()[0m                              [91m))))))))[0m       
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m,)))))))),[0m        
+                        [94m#,[0m    [91m())))))))))[0m                [91m,)))))))))).[0m          
+                                 [91m()))))))))))))))))))))))))))))))/[0m             
+                                    [91m())))))))))))))))))))))))).[0m                
+                                         [91m())))))))))))))),[0m                     
+
+-=# [1;94m geomeTRIC started. Version: 1.1.1 [0m #=-
+Current date and time: 2026-12-13 06:21:46
+#========================================================#
+#| [92m    Arguments passed to driver run_optimizer():     [0m |#
+#========================================================#
+constraints               qm/small/ACR_14.scan01.constraints.txt 
+convergence_set           GAU_LOOSE 
+customengine              <pyscf.geomopt.geometric_solver.PySCFEngine object at 0x7b22e769e680> 
+enforce                   0.1 
+input                     /tmp/tmpegzz4fbg/f4e4683a-7dd7-4259-b8fb-765b1ba2cdab 
+logIni                    /home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/pyscf/geomopt/log.ini 
+maxiter                   60 
+prefix                    qm/small/ACR_14.scan01 
+----------------------------------------------------------
+Custom engine selected.
+$set
+distance 9 4 2.7000
+Bonds will be generated from interatomic distances less than 1.20 times sum of covalent radii
+48 internal coordinates being used (instead of 48 Cartesians)
+Internal coordinate system (atoms numbered from 1):
+Distance 4-9
+Distance 1-2
+Distance 2-3
+Distance 2-5
+Distance 3-4
+Distance 3-6
+Distance 4-7
+Distance 4-8
+Distance 9-10
+Distance 10-11
+Distance 10-12
+Distance 10-13
+Distance 14-15
+Distance 14-16
+Angle 1-2-5
+Angle 3-2-5
+Angle 2-3-6
+Angle 4-3-6
+Angle 3-4-8
+Angle 7-4-8
+Angle 9-10-11
+Angle 9-10-12
+Angle 9-10-13
+Angle 11-10-12
+Angle 11-10-13
+Angle 12-10-13
+Angle 15-14-16
+Out-of-Plane 2-1-3-5
+Out-of-Plane 3-2-4-6
+Out-of-Plane 4-3-7-8
+Dihedral 1-2-3-4
+Dihedral 1-2-3-6
+Dihedral 5-2-3-4
+Dihedral 5-2-3-6
+Dihedral 2-3-4-7
+Dihedral 2-3-4-8
+Dihedral 6-3-4-7
+Dihedral 6-3-4-8
+Translation-X 1-8
+Translation-X 9-13
+Translation-X 14-16
+Translation-Y 1-8
+Translation-Y 9-13
+Translation-Y 14-16
+Translation-Z 1-8
+Translation-Z 9-13
+Translation-Z 14-16
+Rotation-A 1-8
+Rotation-A 9-13
+Rotation-A 14-16
+Rotation-B 1-8
+Rotation-B 9-13
+Rotation-B 14-16
+Rotation-C 1-8
+Rotation-C 9-13
+Rotation-C 14-16
+<class 'geometric.internal.Distance'> : 14
+<class 'geometric.internal.Angle'> : 13
+<class 'geometric.internal.OutOfPlane'> : 3
+<class 'geometric.internal.Dihedral'> : 8
+<class 'geometric.internal.TranslationX'> : 3
+<class 'geometric.internal.TranslationY'> : 3
+<class 'geometric.internal.TranslationZ'> : 3
+<class 'geometric.internal.RotationA'> : 3
+<class 'geometric.internal.RotationB'> : 3
+<class 'geometric.internal.RotationC'> : 3
+Constraint                         Current      Target       Diff.
+Distance 4-9                       2.90000     2.70000     0.20000
+> ===== Optimization Info: ====
+> Job type: Energy minimization
+> Maximum number of optimization cycles: 60
+> Initial / maximum trust radius (Angstrom): 0.100 / 0.300
+> Convergence Criteria:
+> Will converge when all 5 criteria are reached:
+>  |Delta-E| < 1.00e-06
+>  RMS-Ortho-Grad < 1.70e-03
+>  Max-Ortho-Grad < 2.50e-03
+>  RMS-Disp  < 6.70e-03
+>  Max-Disp  < 1.00e-02
+> 
+> Constraints are requested. The following criterion is added:
+>  Max Constraint Violation (in Angstroms/degrees) < 1.00e-02 
+> === End Optimization Info ===
+WARN: Mole.unit (angstrom) is changed to Bohr
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    0 : Gradient = 1.184e-04/2.850e-04 (rms/max) Energy = -706.2340843686
+Hessian Eigenvalues: 2.30000e-02 2.30615e-02 2.57736e-02 ... 5.10729e-01 5.38682e-01 8.66600e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    1 : Displace = [0m4.015e-02[0m/[0m1.184e-01[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m3.534e-03[0m/[0m8.605e-03[0m (rms/max) E (change) = -706.2360596530 ([91m-1.975e-03[0m) Quality = [91m-0.595[0m
+Constraint                         Current      Target       Diff.
+Distance 4-9                       2.73097     2.70000     0.03097
+Hessian Eigenvalues: 3.20414e-03 2.30101e-02 2.31591e-02 ... 5.38670e-01 5.77850e-01 8.93705e-01
+<<< Enforcing constraint satisfaction >>>
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    2 : Displace = [0m1.444e-02[0m/[0m3.131e-02[0m (rms/max) Trust = 2.008e-02 ([91m-[0m) Grad_T = [0m3.122e-03[0m/[0m8.383e-03[0m (rms/max) E (change) = -706.2365249829 ([0m-4.653e-04[0m) Quality = [0m0.944[0m
+Hessian Eigenvalues: 2.81386e-03 1.86760e-02 2.30777e-02 ... 5.38344e-01 7.82020e-01 8.57239e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    3 : Displace = [0m2.106e-02[0m/[0m4.328e-02[0m (rms/max) Trust = 2.839e-02 ([92m+[0m) Grad_T = [0m2.568e-03[0m/[0m6.874e-03[0m (rms/max) E (change) = -706.2365343598 ([0m-9.377e-06[0m) Quality = [0m0.027[0m
+Hessian Eigenvalues: 2.61509e-03 2.24569e-02 2.32441e-02 ... 5.38337e-01 7.89893e-01 8.62036e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    4 : Displace = [0m1.113e-02[0m/[0m1.938e-02[0m (rms/max) Trust = 1.053e-02 ([91m-[0m) Grad_T = [92m8.983e-04[0m/[92m2.209e-03[0m (rms/max) E (change) = -706.2367092566 ([0m-1.749e-04[0m) Quality = [0m0.855[0m
+Hessian Eigenvalues: 2.69011e-03 2.23463e-02 2.29993e-02 ... 5.38344e-01 8.03548e-01 8.62376e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    5 : Displace = [0m1.196e-02[0m/[0m2.303e-02[0m (rms/max) Trust = 1.489e-02 ([92m+[0m) Grad_T = [92m1.625e-03[0m/[0m3.856e-03[0m (rms/max) E (change) = -706.2366417747 ([91m+6.748e-05[0m) Quality = [91m-0.899[0m
+Hessian Eigenvalues: 2.68138e-03 2.25257e-02 2.30964e-02 ... 6.26841e-01 7.96119e-01 8.65724e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    6 : Displace = [92m6.320e-03[0m/[0m1.261e-02[0m (rms/max) Trust = 5.979e-03 ([91m-[0m) Grad_T = [92m6.115e-04[0m/[92m1.503e-03[0m (rms/max) E (change) = -706.2367260779 ([0m-8.430e-05[0m) Quality = [0m0.976[0m
+Hessian Eigenvalues: 2.68280e-03 2.25241e-02 2.30940e-02 ... 6.39116e-01 7.95191e-01 8.64683e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    7 : Displace = [92m4.200e-03[0m/[92m8.890e-03[0m (rms/max) Trust = 8.456e-03 ([92m+[0m) Grad_T = [92m2.059e-04[0m/[92m5.160e-04[0m (rms/max) E (change) = -706.2367427735 ([0m-1.670e-05[0m) Quality = [0m0.906[0m
+Hessian Eigenvalues: 2.62635e-03 2.18671e-02 2.33428e-02 ... 6.35141e-01 7.95182e-01 8.64723e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    8 : Displace = [92m2.921e-03[0m/[92m4.593e-03[0m (rms/max) Trust = 1.196e-02 ([92m+[0m) Grad_T = [92m2.025e-04[0m/[92m5.050e-04[0m (rms/max) E (change) = -706.2367435547 ([92m-7.812e-07[0m) Quality = [0m0.199[0m
+Hessian Eigenvalues: 2.62635e-03 2.18671e-02 2.33428e-02 ... 6.35141e-01 7.95182e-01 8.64723e-01
+Converged! =D
+
+    #==========================================================================#
+    #| If this code has benefited your research, please support us by citing: |#
+    #|                                                                        |#
+    #| Wang, L.-P.; Song, C.C. (2016) "Geometry optimization made simple with |#
+    #| translation and rotation coordinates", J. Chem, Phys. 144, 214108.     |#
+    #| http://dx.doi.org/10.1063/1.4952956                                    |#
+    #==========================================================================#
+    Time elapsed since start of run_optimizer: 309.956 seconds
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+output file: qm/small/ACR_14.scan01.pyscf.log
+output file: qm/small/ACR_14.scan01.final.log
+SCAN qm/small/ACR_14 2.700 -706.23674355   -1.67
+geometric-optimize called with the following command line:
+qm/run_scan_ts.py qm/small/ACR_14.xyz qm/small/ACR_14 8 3 2.9,2.7,2.5,2.4,2.3,2.2,2.1,2.0,1.9,1.85
+
+                                        [91m())))))))))))))))/[0m                     
+                                    [91m())))))))))))))))))))))))),[0m                
+                                [91m*)))))))))))))))))))))))))))))))))[0m             
+                        [94m#,[0m    [91m()))))))))/[0m                [91m.)))))))))),[0m          
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m.))))))))*[0m        
+                      [94m*%%%%%%,[0m  [91m))[0m              [93m..[0m              [91m,))))))).[0m      
+                        [94m*%%%%%%,[0m         [93m***************/.[0m        [91m.)))))))[0m     
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m/*********************.[0m       [91m)))))))[0m    
+              [94m.%%%%%%#[0m      [94m*%%%%%%,[0m  [93m*******/,[0m     [93m**********,[0m      [91m.))))))[0m   
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**[0m              [93m********[0m      [91m.))))))[0m  
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m,******[0m      [91m/)))))[0m  
+        [94m%%%%%%[0m      [94m.%%%%%%#[0m      [94m*%%%%%%,[0m    [92m,/////.[0m       [93m******[0m      [91m))))))[0m 
+      [94m#%[0m      [94m%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////,[0m      [93m*****/[0m     [91m,)))))[0m 
+    [94m#%%[0m  [94m%%%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+  [94m#%%%%.[0m      [94m%%%%%#[0m      [94m/%%%%%%*[0m      [94m#%%%%%%[0m   [92m/////)[0m     [93m******[0m      [91m))))),[0m
+    [94m#%%%%##%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+      [94m##[0m     [94m%%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////.[0m      [93m*****/[0m     [91m,)))))[0m 
+        [94m#%%%%#[0m      [94m/%%%%%%/[0m      [94m(%%%%%%[0m      [92m/)/)//[0m       [93m******[0m      [91m))))))[0m 
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m*******[0m      [91m))))))[0m  
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**.[0m             [93m/*******[0m      [91m.))))))[0m  
+              [94m*%%%%%%/[0m      [94m(%%%%%%[0m   [93m********/*..,*/*********[0m       [91m*))))))[0m   
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m*********************/[0m        [91m)))))))[0m    
+                        [94m*%%%%%%,[0m         [93m,**************/[0m         [91m,))))))/[0m     
+                      [94m(%%%%%%[0m   [91m()[0m                              [91m))))))))[0m       
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m,)))))))),[0m        
+                        [94m#,[0m    [91m())))))))))[0m                [91m,)))))))))).[0m          
+                                 [91m()))))))))))))))))))))))))))))))/[0m             
+                                    [91m())))))))))))))))))))))))).[0m                
+                                         [91m())))))))))))))),[0m                     
+
+-=# [1;94m geomeTRIC started. Version: 1.1.1 [0m #=-
+Current date and time: 2026-12-13 06:27:33
+#========================================================#
+#| [92m    Arguments passed to driver run_optimizer():     [0m |#
+#========================================================#
+constraints               qm/small/ACR_14.scan02.constraints.txt 
+convergence_set           GAU_LOOSE 
+customengine              <pyscf.geomopt.geometric_solver.PySCFEngine object at 0x7b22e769ed40> 
+enforce                   0.1 
+input                     /tmp/tmpd88aa2ge/4bdaee9a-7712-4992-a46f-039c4dbd40e6 
+logIni                    /home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/pyscf/geomopt/log.ini 
+maxiter                   60 
+prefix                    qm/small/ACR_14.scan02 
+----------------------------------------------------------
+Custom engine selected.
+$set
+distance 9 4 2.5000
+Bonds will be generated from interatomic distances less than 1.20 times sum of covalent radii
+48 internal coordinates being used (instead of 48 Cartesians)
+Internal coordinate system (atoms numbered from 1):
+Distance 4-9
+Distance 1-2
+Distance 2-3
+Distance 2-5
+Distance 3-4
+Distance 3-6
+Distance 4-7
+Distance 4-8
+Distance 9-10
+Distance 10-11
+Distance 10-12
+Distance 10-13
+Distance 14-15
+Distance 14-16
+Angle 1-2-5
+Angle 3-2-5
+Angle 2-3-6
+Angle 4-3-6
+Angle 3-4-8
+Angle 7-4-8
+Angle 9-10-11
+Angle 9-10-12
+Angle 9-10-13
+Angle 11-10-12
+Angle 11-10-13
+Angle 12-10-13
+Angle 15-14-16
+Out-of-Plane 2-1-3-5
+Out-of-Plane 3-2-4-6
+Out-of-Plane 4-3-7-8
+Dihedral 1-2-3-4
+Dihedral 1-2-3-6
+Dihedral 5-2-3-4
+Dihedral 5-2-3-6
+Dihedral 2-3-4-7
+Dihedral 2-3-4-8
+Dihedral 6-3-4-7
+Dihedral 6-3-4-8
+Translation-X 1-8
+Translation-X 9-13
+Translation-X 14-16
+Translation-Y 1-8
+Translation-Y 9-13
+Translation-Y 14-16
+Translation-Z 1-8
+Translation-Z 9-13
+Translation-Z 14-16
+Rotation-A 1-8
+Rotation-A 9-13
+Rotation-A 14-16
+Rotation-B 1-8
+Rotation-B 9-13
+Rotation-B 14-16
+Rotation-C 1-8
+Rotation-C 9-13
+Rotation-C 14-16
+<class 'geometric.internal.Distance'> : 14
+<class 'geometric.internal.Angle'> : 13
+<class 'geometric.internal.OutOfPlane'> : 3
+<class 'geometric.internal.Dihedral'> : 8
+<class 'geometric.internal.TranslationX'> : 3
+<class 'geometric.internal.TranslationY'> : 3
+<class 'geometric.internal.TranslationZ'> : 3
+<class 'geometric.internal.RotationA'> : 3
+<class 'geometric.internal.RotationB'> : 3
+<class 'geometric.internal.RotationC'> : 3
+Constraint                         Current      Target       Diff.
+Distance 4-9                       2.70000     2.50000     0.20000
+> ===== Optimization Info: ====
+> Job type: Energy minimization
+> Maximum number of optimization cycles: 60
+> Initial / maximum trust radius (Angstrom): 0.100 / 0.300
+> Convergence Criteria:
+> Will converge when all 5 criteria are reached:
+>  |Delta-E| < 1.00e-06
+>  RMS-Ortho-Grad < 1.70e-03
+>  Max-Ortho-Grad < 2.50e-03
+>  RMS-Disp  < 6.70e-03
+>  Max-Disp  < 1.00e-02
+> 
+> Constraints are requested. The following criterion is added:
+>  Max Constraint Violation (in Angstroms/degrees) < 1.00e-02 
+> === End Optimization Info ===
+WARN: Mole.unit (angstrom) is changed to Bohr
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    0 : Gradient = 2.064e-04/4.966e-04 (rms/max) Energy = -706.2367435546
+Hessian Eigenvalues: 2.30000e-02 2.30596e-02 2.57852e-02 ... 4.98511e-01 5.39000e-01 8.46864e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    1 : Displace = [0m4.056e-02[0m/[0m1.202e-01[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m4.709e-03[0m/[0m1.114e-02[0m (rms/max) E (change) = -706.2384679049 ([91m-1.724e-03[0m) Quality = [91m-0.510[0m
+Constraint                         Current      Target       Diff.
+Distance 4-9                       2.53086     2.50000     0.03086
+Hessian Eigenvalues: 4.22774e-03 2.30002e-02 2.30954e-02 ... 5.38999e-01 5.71914e-01 8.77584e-01
+<<< Enforcing constraint satisfaction >>>
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    2 : Displace = [0m1.416e-02[0m/[0m3.475e-02[0m (rms/max) Trust = 2.028e-02 ([91m-[0m) Grad_T = [0m4.461e-03[0m/[0m1.232e-02[0m (rms/max) E (change) = -706.2390442145 ([0m-5.763e-04[0m) Quality = [0m1.003[0m
+Hessian Eigenvalues: 3.51867e-03 1.90327e-02 2.30708e-02 ... 5.38745e-01 8.01826e-01 8.53993e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    3 : Displace = [0m2.891e-02[0m/[0m4.981e-02[0m (rms/max) Trust = 2.868e-02 ([92m+[0m) Grad_T = [0m3.156e-03[0m/[0m9.896e-03[0m (rms/max) E (change) = -706.2389940825 ([91m+5.013e-05[0m) Quality = [91m-0.071[0m
+Hessian Eigenvalues: 3.30818e-03 2.27505e-02 2.31223e-02 ... 5.38717e-01 7.94712e-01 8.62257e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    4 : Displace = [0m1.573e-02[0m/[0m3.860e-02[0m (rms/max) Trust = 1.434e-02 ([91m-[0m) Grad_T = [0m1.851e-03[0m/[0m4.955e-03[0m (rms/max) E (change) = -706.2392818151 ([0m-2.877e-04[0m) Quality = [0m0.721[0m
+Hessian Eigenvalues: 3.40647e-03 2.26697e-02 2.31023e-02 ... 5.38728e-01 7.82854e-01 8.53878e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    5 : Displace = [0m1.448e-02[0m/[0m3.696e-02[0m (rms/max) Trust = 1.434e-02 (=) Grad_T = [92m1.695e-03[0m/[0m4.938e-03[0m (rms/max) E (change) = -706.2393758471 ([0m-9.403e-05[0m) Quality = [0m0.423[0m
+Hessian Eigenvalues: 3.22601e-03 2.29985e-02 2.33444e-02 ... 5.38829e-01 7.91503e-01 8.55341e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    6 : Displace = [0m8.156e-03[0m/[0m1.874e-02[0m (rms/max) Trust = 1.434e-02 (=) Grad_T = [92m3.121e-04[0m/[92m8.150e-04[0m (rms/max) E (change) = -706.2394380881 ([0m-6.224e-05[0m) Quality = [0m0.897[0m
+Hessian Eigenvalues: 3.21798e-03 2.30860e-02 2.36342e-02 ... 5.38697e-01 7.96045e-01 8.65217e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    7 : Displace = [92m5.058e-03[0m/[92m8.921e-03[0m (rms/max) Trust = 2.028e-02 ([92m+[0m) Grad_T = [92m4.439e-04[0m/[92m1.127e-03[0m (rms/max) E (change) = -706.2394411426 ([0m-3.055e-06[0m) Quality = [0m0.296[0m
+Hessian Eigenvalues: 3.17186e-03 2.13416e-02 2.32657e-02 ... 5.38932e-01 7.94024e-01 8.55285e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    8 : Displace = [92m2.686e-03[0m/[92m5.432e-03[0m (rms/max) Trust = 2.028e-02 (=) Grad_T = [92m2.402e-04[0m/[92m6.329e-04[0m (rms/max) E (change) = -706.2394462754 ([0m-5.133e-06[0m) Quality = [0m0.811[0m
+Hessian Eigenvalues: 3.18372e-03 2.01224e-02 2.30466e-02 ... 6.08607e-01 7.97249e-01 8.69113e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    9 : Displace = [92m3.581e-03[0m/[92m6.285e-03[0m (rms/max) Trust = 2.868e-02 ([92m+[0m) Grad_T = [92m3.342e-04[0m/[92m8.743e-04[0m (rms/max) E (change) = -706.2394465636 ([92m-2.882e-07[0m) Quality = [0m0.053[0m
+Hessian Eigenvalues: 3.18372e-03 2.01224e-02 2.30466e-02 ... 6.08607e-01 7.97249e-01 8.69113e-01
+Converged! =D
+
+    #==========================================================================#
+    #| If this code has benefited your research, please support us by citing: |#
+    #|                                                                        |#
+    #| Wang, L.-P.; Song, C.C. (2016) "Geometry optimization made simple with |#
+    #| translation and rotation coordinates", J. Chem, Phys. 144, 214108.     |#
+    #| http://dx.doi.org/10.1063/1.4952956                                    |#
+    #==========================================================================#
+    Time elapsed since start of run_optimizer: 333.102 seconds
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+output file: qm/small/ACR_14.scan02.pyscf.log
+output file: qm/small/ACR_14.scan02.final.log
+SCAN qm/small/ACR_14 2.500 -706.23944656   -3.36
+geometric-optimize called with the following command line:
+qm/run_scan_ts.py qm/small/ACR_14.xyz qm/small/ACR_14 8 3 2.9,2.7,2.5,2.4,2.3,2.2,2.1,2.0,1.9,1.85
+
+                                        [91m())))))))))))))))/[0m                     
+                                    [91m())))))))))))))))))))))))),[0m                
+                                [91m*)))))))))))))))))))))))))))))))))[0m             
+                        [94m#,[0m    [91m()))))))))/[0m                [91m.)))))))))),[0m          
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m.))))))))*[0m        
+                      [94m*%%%%%%,[0m  [91m))[0m              [93m..[0m              [91m,))))))).[0m      
+                        [94m*%%%%%%,[0m         [93m***************/.[0m        [91m.)))))))[0m     
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m/*********************.[0m       [91m)))))))[0m    
+              [94m.%%%%%%#[0m      [94m*%%%%%%,[0m  [93m*******/,[0m     [93m**********,[0m      [91m.))))))[0m   
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**[0m              [93m********[0m      [91m.))))))[0m  
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m,******[0m      [91m/)))))[0m  
+        [94m%%%%%%[0m      [94m.%%%%%%#[0m      [94m*%%%%%%,[0m    [92m,/////.[0m       [93m******[0m      [91m))))))[0m 
+      [94m#%[0m      [94m%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////,[0m      [93m*****/[0m     [91m,)))))[0m 
+    [94m#%%[0m  [94m%%%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+  [94m#%%%%.[0m      [94m%%%%%#[0m      [94m/%%%%%%*[0m      [94m#%%%%%%[0m   [92m/////)[0m     [93m******[0m      [91m))))),[0m
+    [94m#%%%%##%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+      [94m##[0m     [94m%%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////.[0m      [93m*****/[0m     [91m,)))))[0m 
+        [94m#%%%%#[0m      [94m/%%%%%%/[0m      [94m(%%%%%%[0m      [92m/)/)//[0m       [93m******[0m      [91m))))))[0m 
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m*******[0m      [91m))))))[0m  
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**.[0m             [93m/*******[0m      [91m.))))))[0m  
+              [94m*%%%%%%/[0m      [94m(%%%%%%[0m   [93m********/*..,*/*********[0m       [91m*))))))[0m   
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m*********************/[0m        [91m)))))))[0m    
+                        [94m*%%%%%%,[0m         [93m,**************/[0m         [91m,))))))/[0m     
+                      [94m(%%%%%%[0m   [91m()[0m                              [91m))))))))[0m       
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m,)))))))),[0m        
+                        [94m#,[0m    [91m())))))))))[0m                [91m,)))))))))).[0m          
+                                 [91m()))))))))))))))))))))))))))))))/[0m             
+                                    [91m())))))))))))))))))))))))).[0m                
+                                         [91m())))))))))))))),[0m                     
+
+-=# [1;94m geomeTRIC started. Version: 1.1.1 [0m #=-
+Current date and time: 2026-12-13 06:33:37
+#========================================================#
+#| [92m    Arguments passed to driver run_optimizer():     [0m |#
+#========================================================#
+constraints               qm/small/ACR_14.scan03.constraints.txt 
+convergence_set           GAU_LOOSE 
+customengine              <pyscf.geomopt.geometric_solver.PySCFEngine object at 0x7b22cebb3070> 
+enforce                   0.1 
+input                     /tmp/tmpc9aywu6a/879d9030-c599-4f4c-b416-0fb0f1266682 
+logIni                    /home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/pyscf/geomopt/log.ini 
+maxiter                   60 
+prefix                    qm/small/ACR_14.scan03 
+----------------------------------------------------------
+Custom engine selected.
+$set
+distance 9 4 2.4000
+Bonds will be generated from interatomic distances less than 1.20 times sum of covalent radii
+48 internal coordinates being used (instead of 48 Cartesians)
+Internal coordinate system (atoms numbered from 1):
+Distance 4-9
+Distance 1-2
+Distance 2-3
+Distance 2-5
+Distance 3-4
+Distance 3-6
+Distance 4-7
+Distance 4-8
+Distance 9-10
+Distance 10-11
+Distance 10-12
+Distance 10-13
+Distance 14-15
+Distance 14-16
+Angle 1-2-5
+Angle 3-2-5
+Angle 2-3-6
+Angle 4-3-6
+Angle 3-4-8
+Angle 7-4-8
+Angle 9-10-11
+Angle 9-10-12
+Angle 9-10-13
+Angle 11-10-12
+Angle 11-10-13
+Angle 12-10-13
+Angle 15-14-16
+Out-of-Plane 2-1-3-5
+Out-of-Plane 3-2-4-6
+Out-of-Plane 4-3-7-8
+Dihedral 1-2-3-4
+Dihedral 1-2-3-6
+Dihedral 5-2-3-4
+Dihedral 5-2-3-6
+Dihedral 2-3-4-7
+Dihedral 2-3-4-8
+Dihedral 6-3-4-7
+Dihedral 6-3-4-8
+Translation-X 1-8
+Translation-X 9-13
+Translation-X 14-16
+Translation-Y 1-8
+Translation-Y 9-13
+Translation-Y 14-16
+Translation-Z 1-8
+Translation-Z 9-13
+Translation-Z 14-16
+Rotation-A 1-8
+Rotation-A 9-13
+Rotation-A 14-16
+Rotation-B 1-8
+Rotation-B 9-13
+Rotation-B 14-16
+Rotation-C 1-8
+Rotation-C 9-13
+Rotation-C 14-16
+<class 'geometric.internal.Distance'> : 14
+<class 'geometric.internal.Angle'> : 13
+<class 'geometric.internal.OutOfPlane'> : 3
+<class 'geometric.internal.Dihedral'> : 8
+<class 'geometric.internal.TranslationX'> : 3
+<class 'geometric.internal.TranslationY'> : 3
+<class 'geometric.internal.TranslationZ'> : 3
+<class 'geometric.internal.RotationA'> : 3
+<class 'geometric.internal.RotationB'> : 3
+<class 'geometric.internal.RotationC'> : 3
+Constraint                         Current      Target       Diff.
+Distance 4-9                       2.50000     2.40000     0.10000
+> ===== Optimization Info: ====
+> Job type: Energy minimization
+> Maximum number of optimization cycles: 60
+> Initial / maximum trust radius (Angstrom): 0.100 / 0.300
+> Convergence Criteria:
+> Will converge when all 5 criteria are reached:
+>  |Delta-E| < 1.00e-06
+>  RMS-Ortho-Grad < 1.70e-03
+>  Max-Ortho-Grad < 2.50e-03
+>  RMS-Disp  < 6.70e-03
+>  Max-Disp  < 1.00e-02
+> 
+> Constraints are requested. The following criterion is added:
+>  Max Constraint Violation (in Angstroms/degrees) < 1.00e-02 
+> === End Optimization Info ===
+WARN: Mole.unit (angstrom) is changed to Bohr
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    0 : Gradient = 3.395e-04/8.694e-04 (rms/max) Energy = -706.2394465638
+Hessian Eigenvalues: 2.30000e-02 2.30563e-02 2.57836e-02 ... 4.92521e-01 5.39158e-01 8.23771e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    1 : Displace = [0m2.045e-02[0m/[0m6.111e-02[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m3.033e-03[0m/[0m7.141e-03[0m (rms/max) E (change) = -706.2404216891 ([91m-9.751e-04[0m) Quality = [91m-4.186[0m
+Constraint                         Current      Target       Diff.
+Distance 4-9                       2.41530     2.40000     0.01530
+[93mNot rejecting step - energy decreases during minimization[0m
+Hessian Eigenvalues: 4.78004e-03 2.30461e-02 2.30700e-02 ... 5.39073e-01 5.49312e-01 8.54309e-01
+<<< Enforcing constraint satisfaction >>>
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    2 : Displace = [0m1.087e-02[0m/[0m2.558e-02[0m (rms/max) Trust = 1.023e-02 ([91m-[0m) Grad_T = [0m2.787e-03[0m/[0m7.794e-03[0m (rms/max) E (change) = -706.2407153211 ([0m-2.936e-04[0m) Quality = [0m0.973[0m
+Hessian Eigenvalues: 4.48495e-03 2.15153e-02 2.31480e-02 ... 5.38790e-01 8.04896e-01 8.35035e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    3 : Displace = [0m1.459e-02[0m/[0m2.914e-02[0m (rms/max) Trust = 1.446e-02 ([92m+[0m) Grad_T = [0m1.933e-03[0m/[0m5.577e-03[0m (rms/max) E (change) = -706.2407446134 ([0m-2.929e-05[0m) Quality = [0m0.123[0m
+Hessian Eigenvalues: 3.96767e-03 2.20964e-02 2.30982e-02 ... 5.38792e-01 7.91838e-01 8.51326e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    4 : Displace = [0m7.032e-03[0m/[0m1.798e-02[0m (rms/max) Trust = 7.230e-03 ([91m-[0m) Grad_T = [92m1.236e-03[0m/[0m2.969e-03[0m (rms/max) E (change) = -706.2408091506 ([0m-6.454e-05[0m) Quality = [0m0.476[0m
+Hessian Eigenvalues: 4.06381e-03 2.21492e-02 2.31094e-02 ... 5.56915e-01 7.93944e-01 8.64886e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    5 : Displace = [0m7.259e-03[0m/[0m1.302e-02[0m (rms/max) Trust = 7.230e-03 (=) Grad_T = [92m5.560e-04[0m/[92m1.373e-03[0m (rms/max) E (change) = -706.2408591067 ([0m-4.996e-05[0m) Quality = [0m0.562[0m
+Hessian Eigenvalues: 4.04689e-03 2.23822e-02 2.31030e-02 ... 6.02259e-01 7.87742e-01 8.40258e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    6 : Displace = [92m5.511e-03[0m/[92m9.381e-03[0m (rms/max) Trust = 7.230e-03 (=) Grad_T = [92m2.994e-04[0m/[92m9.046e-04[0m (rms/max) E (change) = -706.2408734778 ([0m-1.437e-05[0m) Quality = [0m0.765[0m
+Hessian Eigenvalues: 4.05004e-03 2.11730e-02 2.31773e-02 ... 5.44992e-01 7.82947e-01 8.46213e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    7 : Displace = [92m4.480e-03[0m/[92m9.193e-03[0m (rms/max) Trust = 1.023e-02 ([92m+[0m) Grad_T = [92m3.014e-04[0m/[92m8.115e-04[0m (rms/max) E (change) = -706.2408783187 ([0m-4.841e-06[0m) Quality = [0m0.565[0m
+Hessian Eigenvalues: 3.93100e-03 1.67160e-02 2.31599e-02 ... 6.76670e-01 7.94996e-01 8.42889e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    8 : Displace = [92m4.899e-03[0m/[92m9.636e-03[0m (rms/max) Trust = 1.023e-02 (=) Grad_T = [92m4.688e-04[0m/[92m1.313e-03[0m (rms/max) E (change) = -706.2408833152 ([0m-4.996e-06[0m) Quality = [0m0.611[0m
+Hessian Eigenvalues: 3.76990e-03 1.37970e-02 2.32386e-02 ... 6.21471e-01 7.77341e-01 8.42836e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    9 : Displace = [92m3.682e-03[0m/[92m6.649e-03[0m (rms/max) Trust = 1.023e-02 (=) Grad_T = [92m1.332e-04[0m/[92m3.530e-04[0m (rms/max) E (change) = -706.2408916298 ([0m-8.315e-06[0m) Quality = [0m1.254[0m
+Hessian Eigenvalues: 3.69174e-03 8.58895e-03 2.34368e-02 ... 6.36754e-01 7.91557e-01 8.68310e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   10 : Displace = [0m8.031e-03[0m/[0m1.762e-02[0m (rms/max) Trust = 1.446e-02 ([92m+[0m) Grad_T = [92m1.858e-04[0m/[92m3.815e-04[0m (rms/max) E (change) = -706.2409004038 ([0m-8.774e-06[0m) Quality = [0m1.286[0m
+Hessian Eigenvalues: 2.24560e-03 5.13852e-03 2.27845e-02 ... 6.41142e-01 7.90601e-01 8.71545e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   11 : Displace = [0m1.730e-02[0m/[0m3.605e-02[0m (rms/max) Trust = 2.045e-02 ([92m+[0m) Grad_T = [92m2.394e-04[0m/[92m5.853e-04[0m (rms/max) E (change) = -706.2409129659 ([0m-1.256e-05[0m) Quality = [0m1.008[0m
+Hessian Eigenvalues: 1.80940e-03 4.89475e-03 2.29029e-02 ... 6.23380e-01 7.89959e-01 8.61427e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   12 : Displace = [0m8.693e-03[0m/[0m1.654e-02[0m (rms/max) Trust = 2.892e-02 ([92m+[0m) Grad_T = [92m1.861e-04[0m/[92m5.054e-04[0m (rms/max) E (change) = -706.2409191642 ([0m-6.198e-06[0m) Quality = [0m1.055[0m
+Hessian Eigenvalues: 1.79683e-03 4.44518e-03 1.80058e-02 ... 6.18229e-01 7.89498e-01 8.56131e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   13 : Displace = [92m6.585e-03[0m/[0m1.186e-02[0m (rms/max) Trust = 4.090e-02 ([92m+[0m) Grad_T = [92m7.552e-05[0m/[92m1.762e-04[0m (rms/max) E (change) = -706.2409230489 ([0m-3.885e-06[0m) Quality = [0m1.025[0m
+Hessian Eigenvalues: 1.87122e-03 4.76147e-03 1.30821e-02 ... 6.23258e-01 7.90216e-01 8.64937e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   14 : Displace = [92m2.155e-03[0m/[92m3.475e-03[0m (rms/max) Trust = 5.784e-02 ([92m+[0m) Grad_T = [92m5.818e-05[0m/[92m8.891e-05[0m (rms/max) E (change) = -706.2409234792 ([92m-4.303e-07[0m) Quality = [0m3.737[0m
+Hessian Eigenvalues: 1.87122e-03 4.76147e-03 1.30821e-02 ... 6.23258e-01 7.90216e-01 8.64937e-01
+Converged! =D
+
+    #==========================================================================#
+    #| If this code has benefited your research, please support us by citing: |#
+    #|                                                                        |#
+    #| Wang, L.-P.; Song, C.C. (2016) "Geometry optimization made simple with |#
+    #| translation and rotation coordinates", J. Chem, Phys. 144, 214108.     |#
+    #| http://dx.doi.org/10.1063/1.4952956                                    |#
+    #==========================================================================#
+    Time elapsed since start of run_optimizer: 472.954 seconds
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+output file: qm/small/ACR_14.scan03.pyscf.log
+output file: qm/small/ACR_14.scan03.final.log
+SCAN qm/small/ACR_14 2.400 -706.24092348   -4.29
+geometric-optimize called with the following command line:
+qm/run_scan_ts.py qm/small/ACR_14.xyz qm/small/ACR_14 8 3 2.9,2.7,2.5,2.4,2.3,2.2,2.1,2.0,1.9,1.85
+
+                                        [91m())))))))))))))))/[0m                     
+                                    [91m())))))))))))))))))))))))),[0m                
+                                [91m*)))))))))))))))))))))))))))))))))[0m             
+                        [94m#,[0m    [91m()))))))))/[0m                [91m.)))))))))),[0m          
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m.))))))))*[0m        
+                      [94m*%%%%%%,[0m  [91m))[0m              [93m..[0m              [91m,))))))).[0m      
+                        [94m*%%%%%%,[0m         [93m***************/.[0m        [91m.)))))))[0m     
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m/*********************.[0m       [91m)))))))[0m    
+              [94m.%%%%%%#[0m      [94m*%%%%%%,[0m  [93m*******/,[0m     [93m**********,[0m      [91m.))))))[0m   
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**[0m              [93m********[0m      [91m.))))))[0m  
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m,******[0m      [91m/)))))[0m  
+        [94m%%%%%%[0m      [94m.%%%%%%#[0m      [94m*%%%%%%,[0m    [92m,/////.[0m       [93m******[0m      [91m))))))[0m 
+      [94m#%[0m      [94m%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////,[0m      [93m*****/[0m     [91m,)))))[0m 
+    [94m#%%[0m  [94m%%%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+  [94m#%%%%.[0m      [94m%%%%%#[0m      [94m/%%%%%%*[0m      [94m#%%%%%%[0m   [92m/////)[0m     [93m******[0m      [91m))))),[0m
+    [94m#%%%%##%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+      [94m##[0m     [94m%%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////.[0m      [93m*****/[0m     [91m,)))))[0m 
+        [94m#%%%%#[0m      [94m/%%%%%%/[0m      [94m(%%%%%%[0m      [92m/)/)//[0m       [93m******[0m      [91m))))))[0m 
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m*******[0m      [91m))))))[0m  
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**.[0m             [93m/*******[0m      [91m.))))))[0m  
+              [94m*%%%%%%/[0m      [94m(%%%%%%[0m   [93m********/*..,*/*********[0m       [91m*))))))[0m   
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m*********************/[0m        [91m)))))))[0m    
+                        [94m*%%%%%%,[0m         [93m,**************/[0m         [91m,))))))/[0m     
+                      [94m(%%%%%%[0m   [91m()[0m                              [91m))))))))[0m       
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m,)))))))),[0m        
+                        [94m#,[0m    [91m())))))))))[0m                [91m,)))))))))).[0m          
+                                 [91m()))))))))))))))))))))))))))))))/[0m             
+                                    [91m())))))))))))))))))))))))).[0m                
+                                         [91m())))))))))))))),[0m                     
+
+-=# [1;94m geomeTRIC started. Version: 1.1.1 [0m #=-
+Current date and time: 2026-12-13 06:42:02
+#========================================================#
+#| [92m    Arguments passed to driver run_optimizer():     [0m |#
+#========================================================#
+constraints               qm/small/ACR_14.scan04.constraints.txt 
+convergence_set           GAU_LOOSE 
+customengine              <pyscf.geomopt.geometric_solver.PySCFEngine object at 0x7b22e769e5f0> 
+enforce                   0.1 
+input                     /tmp/tmp70szuw5h/fab191dc-7720-42c1-a144-ce7d9868e326 
+logIni                    /home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/pyscf/geomopt/log.ini 
+maxiter                   60 
+prefix                    qm/small/ACR_14.scan04 
+----------------------------------------------------------
+Custom engine selected.
+$set
+distance 9 4 2.3000
+Bonds will be generated from interatomic distances less than 1.20 times sum of covalent radii
+48 internal coordinates being used (instead of 48 Cartesians)
+Internal coordinate system (atoms numbered from 1):
+Distance 4-9
+Distance 1-2
+Distance 2-3
+Distance 2-5
+Distance 3-4
+Distance 3-6
+Distance 4-7
+Distance 4-8
+Distance 9-10
+Distance 10-11
+Distance 10-12
+Distance 10-13
+Distance 14-15
+Distance 14-16
+Angle 1-2-5
+Angle 3-2-5
+Angle 2-3-6
+Angle 4-3-6
+Angle 3-4-7
+Angle 3-4-8
+Angle 7-4-8
+Angle 9-10-11
+Angle 9-10-12
+Angle 9-10-13
+Angle 11-10-12
+Angle 11-10-13
+Angle 12-10-13
+Angle 15-14-16
+Out-of-Plane 2-1-3-5
+Out-of-Plane 3-2-4-6
+Dihedral 1-2-3-4
+Dihedral 1-2-3-6
+Dihedral 5-2-3-4
+Dihedral 5-2-3-6
+Dihedral 2-3-4-7
+Dihedral 2-3-4-8
+Dihedral 6-3-4-7
+Dihedral 6-3-4-8
+Translation-X 1-8
+Translation-X 9-13
+Translation-X 14-16
+Translation-Y 1-8
+Translation-Y 9-13
+Translation-Y 14-16
+Translation-Z 1-8
+Translation-Z 9-13
+Translation-Z 14-16
+Rotation-A 1-8
+Rotation-A 9-13
+Rotation-A 14-16
+Rotation-B 1-8
+Rotation-B 9-13
+Rotation-B 14-16
+Rotation-C 1-8
+Rotation-C 9-13
+Rotation-C 14-16
+<class 'geometric.internal.Distance'> : 14
+<class 'geometric.internal.Angle'> : 14
+<class 'geometric.internal.OutOfPlane'> : 2
+<class 'geometric.internal.Dihedral'> : 8
+<class 'geometric.internal.TranslationX'> : 3
+<class 'geometric.internal.TranslationY'> : 3
+<class 'geometric.internal.TranslationZ'> : 3
+<class 'geometric.internal.RotationA'> : 3
+<class 'geometric.internal.RotationB'> : 3
+<class 'geometric.internal.RotationC'> : 3
+Constraint                         Current      Target       Diff.
+Distance 4-9                       2.40000     2.30000     0.10000
+> ===== Optimization Info: ====
+> Job type: Energy minimization
+> Maximum number of optimization cycles: 60
+> Initial / maximum trust radius (Angstrom): 0.100 / 0.300
+> Convergence Criteria:
+> Will converge when all 5 criteria are reached:
+>  |Delta-E| < 1.00e-06
+>  RMS-Ortho-Grad < 1.70e-03
+>  Max-Ortho-Grad < 2.50e-03
+>  RMS-Disp  < 6.70e-03
+>  Max-Disp  < 1.00e-02
+> 
+> Constraints are requested. The following criterion is added:
+>  Max Constraint Violation (in Angstroms/degrees) < 1.00e-02 
+> === End Optimization Info ===
+WARN: Mole.unit (angstrom) is changed to Bohr
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    0 : Gradient = 5.900e-05/9.236e-05 (rms/max) Energy = -706.2409234779
+Hessian Eigenvalues: 2.30000e-02 2.30638e-02 2.57996e-02 ... 4.88575e-01 5.39365e-01 8.09862e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    1 : Displace = [0m2.019e-02[0m/[0m5.894e-02[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m3.235e-03[0m/[0m8.014e-03[0m (rms/max) E (change) = -706.2420635619 ([91m-1.140e-03[0m) Quality = [91m-8.671[0m
+Constraint                         Current      Target       Diff.
+Distance 4-9                       2.31538     2.30000     0.01538
+[93mNot rejecting step - energy decreases during minimization[0m
+Hessian Eigenvalues: 2.51282e-03 2.30093e-02 2.30938e-02 ... 5.39358e-01 6.26473e-01 8.79651e-01
+<<< Enforcing constraint satisfaction >>>
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    2 : Displace = [0m7.167e-03[0m/[0m1.264e-02[0m (rms/max) Trust = 1.010e-02 ([91m-[0m) Grad_T = [0m3.051e-03[0m/[0m8.341e-03[0m (rms/max) E (change) = -706.2424144700 ([0m-3.509e-04[0m) Quality = [0m1.154[0m
+Hessian Eigenvalues: 1.32027e-03 2.02960e-02 2.30922e-02 ... 5.39106e-01 7.88434e-01 8.20054e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    3 : Displace = [0m1.451e-02[0m/[0m3.060e-02[0m (rms/max) Trust = 1.428e-02 ([92m+[0m) Grad_T = [92m1.671e-03[0m/[0m4.294e-03[0m (rms/max) E (change) = -706.2424596990 ([0m-4.523e-05[0m) Quality = [0m0.141[0m
+Hessian Eigenvalues: 1.20868e-03 2.24045e-02 2.30957e-02 ... 5.39112e-01 7.86050e-01 9.15653e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    4 : Displace = [0m7.471e-03[0m/[0m1.920e-02[0m (rms/max) Trust = 7.140e-03 ([91m-[0m) Grad_T = [92m6.464e-04[0m/[92m1.616e-03[0m (rms/max) E (change) = -706.2425610761 ([0m-1.014e-04[0m) Quality = [0m0.851[0m
+Hessian Eigenvalues: 1.22938e-03 2.29952e-02 2.33682e-02 ... 5.39088e-01 7.86868e-01 9.62467e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    5 : Displace = [0m8.675e-03[0m/[0m1.806e-02[0m (rms/max) Trust = 1.010e-02 ([92m+[0m) Grad_T = [92m1.110e-03[0m/[0m2.880e-03[0m (rms/max) E (change) = -706.2425255630 ([91m+3.551e-05[0m) Quality = [91m-1.014[0m
+[93mRejecting step - quality is lower than -1.0[0m
+Hessian Eigenvalues: 1.22938e-03 2.29952e-02 2.33682e-02 ... 5.39088e-01 7.86868e-01 9.62467e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    6 : Displace = [92m4.230e-03[0m/[92m9.517e-03[0m (rms/max) Trust = 4.337e-03 ([1;91mx[0m) Grad_T = [92m4.511e-04[0m/[92m1.136e-03[0m (rms/max) E (change) = -706.2425677018 ([0m-6.626e-06[0m) Quality = [0m0.274[0m
+Hessian Eigenvalues: 1.22816e-03 2.29513e-02 2.34296e-02 ... 6.37837e-01 7.90242e-01 9.07657e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    7 : Displace = [92m4.167e-03[0m/[92m8.062e-03[0m (rms/max) Trust = 4.337e-03 (=) Grad_T = [92m2.678e-04[0m/[92m6.869e-04[0m (rms/max) E (change) = -706.2425776215 ([0m-9.920e-06[0m) Quality = [0m0.837[0m
+Hessian Eigenvalues: 1.23402e-03 2.04995e-02 2.46447e-02 ... 6.43150e-01 7.82321e-01 9.09625e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    8 : Displace = [92m3.370e-03[0m/[92m6.584e-03[0m (rms/max) Trust = 6.134e-03 ([92m+[0m) Grad_T = [92m1.642e-04[0m/[92m4.419e-04[0m (rms/max) E (change) = -706.2425828051 ([0m-5.184e-06[0m) Quality = [0m0.901[0m
+Hessian Eigenvalues: 1.17473e-03 1.46544e-02 2.33582e-02 ... 6.64295e-01 7.88471e-01 9.01965e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    9 : Displace = [92m3.683e-03[0m/[92m7.142e-03[0m (rms/max) Trust = 8.675e-03 ([92m+[0m) Grad_T = [92m1.929e-04[0m/[92m5.204e-04[0m (rms/max) E (change) = -706.2425869275 ([0m-4.122e-06[0m) Quality = [0m1.032[0m
+Hessian Eigenvalues: 1.04474e-03 8.93997e-03 2.40675e-02 ... 5.91103e-01 7.85934e-01 9.00367e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   10 : Displace = [92m6.228e-03[0m/[0m1.449e-02[0m (rms/max) Trust = 1.227e-02 ([92m+[0m) Grad_T = [92m1.808e-04[0m/[92m4.540e-04[0m (rms/max) E (change) = -706.2425932527 ([0m-6.325e-06[0m) Quality = [0m1.052[0m
+Hessian Eigenvalues: 8.79704e-04 6.56312e-03 2.37733e-02 ... 7.11688e-01 7.84834e-01 9.05629e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   11 : Displace = [92m5.788e-03[0m/[0m1.165e-02[0m (rms/max) Trust = 1.735e-02 ([92m+[0m) Grad_T = [92m1.488e-04[0m/[92m3.220e-04[0m (rms/max) E (change) = -706.2425982152 ([0m-4.963e-06[0m) Quality = [0m1.110[0m
+Hessian Eigenvalues: 8.15773e-04 3.90684e-03 2.17647e-02 ... 6.58537e-01 7.85265e-01 9.10599e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   12 : Displace = [0m8.632e-03[0m/[0m1.658e-02[0m (rms/max) Trust = 2.454e-02 ([92m+[0m) Grad_T = [92m1.250e-04[0m/[92m2.842e-04[0m (rms/max) E (change) = -706.2426052980 ([0m-7.083e-06[0m) Quality = [0m1.111[0m
+Hessian Eigenvalues: 6.93594e-04 3.41039e-03 1.80457e-02 ... 6.76152e-01 7.89998e-01 9.15259e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   13 : Displace = [0m6.914e-03[0m/[0m1.258e-02[0m (rms/max) Trust = 3.470e-02 ([92m+[0m) Grad_T = [92m1.090e-04[0m/[92m2.454e-04[0m (rms/max) E (change) = -706.2426099573 ([0m-4.659e-06[0m) Quality = [0m1.058[0m
+Hessian Eigenvalues: 6.20007e-04 3.51365e-03 1.46813e-02 ... 6.78673e-01 7.87739e-01 9.18892e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   14 : Displace = [92m3.324e-03[0m/[92m6.077e-03[0m (rms/max) Trust = 4.907e-02 ([92m+[0m) Grad_T = [92m9.117e-05[0m/[92m2.378e-04[0m (rms/max) E (change) = -706.2426117619 ([0m-1.805e-06[0m) Quality = [0m1.124[0m
+Hessian Eigenvalues: 5.69938e-04 3.78850e-03 1.15491e-02 ... 6.71476e-01 7.82865e-01 9.16342e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   15 : Displace = [92m2.096e-03[0m/[92m4.309e-03[0m (rms/max) Trust = 6.940e-02 ([92m+[0m) Grad_T = [92m5.299e-05[0m/[92m1.280e-04[0m (rms/max) E (change) = -706.2426129384 ([0m-1.177e-06[0m) Quality = [0m1.396[0m
+Hessian Eigenvalues: 5.50739e-04 4.09859e-03 9.12780e-03 ... 6.69326e-01 7.85340e-01 9.13922e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   16 : Displace = [92m1.665e-03[0m/[92m3.314e-03[0m (rms/max) Trust = 9.815e-02 ([92m+[0m) Grad_T = [92m6.268e-05[0m/[92m1.381e-04[0m (rms/max) E (change) = -706.2426139260 ([92m-9.876e-07[0m) Quality = [0m1.884[0m
+Hessian Eigenvalues: 5.50739e-04 4.09859e-03 9.12780e-03 ... 6.69326e-01 7.85340e-01 9.13922e-01
+Converged! =D
+
+    #==========================================================================#
+    #| If this code has benefited your research, please support us by citing: |#
+    #|                                                                        |#
+    #| Wang, L.-P.; Song, C.C. (2016) "Geometry optimization made simple with |#
+    #| translation and rotation coordinates", J. Chem, Phys. 144, 214108.     |#
+    #| http://dx.doi.org/10.1063/1.4952956                                    |#
+    #==========================================================================#
+    Time elapsed since start of run_optimizer: 565.216 seconds
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+output file: qm/small/ACR_14.scan04.pyscf.log
+output file: qm/small/ACR_14.scan04.final.log
+SCAN qm/small/ACR_14 2.300 -706.24261392   -5.35
+geometric-optimize called with the following command line:
+qm/run_scan_ts.py qm/small/ACR_14.xyz qm/small/ACR_14 8 3 2.9,2.7,2.5,2.4,2.3,2.2,2.1,2.0,1.9,1.85
+
+                                        [91m())))))))))))))))/[0m                     
+                                    [91m())))))))))))))))))))))))),[0m                
+                                [91m*)))))))))))))))))))))))))))))))))[0m             
+                        [94m#,[0m    [91m()))))))))/[0m                [91m.)))))))))),[0m          
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m.))))))))*[0m        
+                      [94m*%%%%%%,[0m  [91m))[0m              [93m..[0m              [91m,))))))).[0m      
+                        [94m*%%%%%%,[0m         [93m***************/.[0m        [91m.)))))))[0m     
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m/*********************.[0m       [91m)))))))[0m    
+              [94m.%%%%%%#[0m      [94m*%%%%%%,[0m  [93m*******/,[0m     [93m**********,[0m      [91m.))))))[0m   
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**[0m              [93m********[0m      [91m.))))))[0m  
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m,******[0m      [91m/)))))[0m  
+        [94m%%%%%%[0m      [94m.%%%%%%#[0m      [94m*%%%%%%,[0m    [92m,/////.[0m       [93m******[0m      [91m))))))[0m 
+      [94m#%[0m      [94m%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////,[0m      [93m*****/[0m     [91m,)))))[0m 
+    [94m#%%[0m  [94m%%%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+  [94m#%%%%.[0m      [94m%%%%%#[0m      [94m/%%%%%%*[0m      [94m#%%%%%%[0m   [92m/////)[0m     [93m******[0m      [91m))))),[0m
+    [94m#%%%%##%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+      [94m##[0m     [94m%%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////.[0m      [93m*****/[0m     [91m,)))))[0m 
+        [94m#%%%%#[0m      [94m/%%%%%%/[0m      [94m(%%%%%%[0m      [92m/)/)//[0m       [93m******[0m      [91m))))))[0m 
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m*******[0m      [91m))))))[0m  
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**.[0m             [93m/*******[0m      [91m.))))))[0m  
+              [94m*%%%%%%/[0m      [94m(%%%%%%[0m   [93m********/*..,*/*********[0m       [91m*))))))[0m   
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m*********************/[0m        [91m)))))))[0m    
+                        [94m*%%%%%%,[0m         [93m,**************/[0m         [91m,))))))/[0m     
+                      [94m(%%%%%%[0m   [91m()[0m                              [91m))))))))[0m       
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m,)))))))),[0m        
+                        [94m#,[0m    [91m())))))))))[0m                [91m,)))))))))).[0m          
+                                 [91m()))))))))))))))))))))))))))))))/[0m             
+                                    [91m())))))))))))))))))))))))).[0m                
+                                         [91m())))))))))))))),[0m                     
+
+-=# [1;94m geomeTRIC started. Version: 1.1.1 [0m #=-
+Current date and time: 2026-12-13 06:51:58
+#========================================================#
+#| [92m    Arguments passed to driver run_optimizer():     [0m |#
+#========================================================#
+constraints               qm/small/ACR_14.scan05.constraints.txt 
+convergence_set           GAU_LOOSE 
+customengine              <pyscf.geomopt.geometric_solver.PySCFEngine object at 0x7b22cebb34f0> 
+enforce                   0.1 
+input                     /tmp/tmpnt2ly0e4/8f62310e-2ca5-4177-b32e-9de18429aba3 
+logIni                    /home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/pyscf/geomopt/log.ini 
+maxiter                   60 
+prefix                    qm/small/ACR_14.scan05 
+----------------------------------------------------------
+Custom engine selected.
+$set
+distance 9 4 2.2000
+Bonds will be generated from interatomic distances less than 1.20 times sum of covalent radii
+48 internal coordinates being used (instead of 48 Cartesians)
+Internal coordinate system (atoms numbered from 1):
+Distance 4-9
+Distance 1-2
+Distance 2-3
+Distance 2-5
+Distance 3-4
+Distance 3-6
+Distance 4-7
+Distance 4-8
+Distance 9-10
+Distance 10-11
+Distance 10-12
+Distance 10-13
+Distance 14-15
+Distance 14-16
+Angle 1-2-5
+Angle 3-2-5
+Angle 2-3-6
+Angle 4-3-6
+Angle 3-4-7
+Angle 3-4-8
+Angle 7-4-8
+Angle 9-10-11
+Angle 9-10-12
+Angle 9-10-13
+Angle 11-10-12
+Angle 11-10-13
+Angle 12-10-13
+Angle 15-14-16
+Out-of-Plane 2-1-3-5
+Out-of-Plane 3-2-4-6
+Dihedral 1-2-3-4
+Dihedral 1-2-3-6
+Dihedral 5-2-3-4
+Dihedral 5-2-3-6
+Dihedral 2-3-4-7
+Dihedral 2-3-4-8
+Dihedral 6-3-4-7
+Dihedral 6-3-4-8
+Translation-X 1-8
+Translation-X 9-13
+Translation-X 14-16
+Translation-Y 1-8
+Translation-Y 9-13
+Translation-Y 14-16
+Translation-Z 1-8
+Translation-Z 9-13
+Translation-Z 14-16
+Rotation-A 1-8
+Rotation-A 9-13
+Rotation-A 14-16
+Rotation-B 1-8
+Rotation-B 9-13
+Rotation-B 14-16
+Rotation-C 1-8
+Rotation-C 9-13
+Rotation-C 14-16
+<class 'geometric.internal.Distance'> : 14
+<class 'geometric.internal.Angle'> : 14
+<class 'geometric.internal.OutOfPlane'> : 2
+<class 'geometric.internal.Dihedral'> : 8
+<class 'geometric.internal.TranslationX'> : 3
+<class 'geometric.internal.TranslationY'> : 3
+<class 'geometric.internal.TranslationZ'> : 3
+<class 'geometric.internal.RotationA'> : 3
+<class 'geometric.internal.RotationB'> : 3
+<class 'geometric.internal.RotationC'> : 3
+Constraint                         Current      Target       Diff.
+Distance 4-9                       2.30000     2.20000     0.10000
+> ===== Optimization Info: ====
+> Job type: Energy minimization
+> Maximum number of optimization cycles: 60
+> Initial / maximum trust radius (Angstrom): 0.100 / 0.300
+> Convergence Criteria:
+> Will converge when all 5 criteria are reached:
+>  |Delta-E| < 1.00e-06
+>  RMS-Ortho-Grad < 1.70e-03
+>  Max-Ortho-Grad < 2.50e-03
+>  RMS-Disp  < 6.70e-03
+>  Max-Disp  < 1.00e-02
+> 
+> Constraints are requested. The following criterion is added:
+>  Max Constraint Violation (in Angstroms/degrees) < 1.00e-02 
+> === End Optimization Info ===
+WARN: Mole.unit (angstrom) is changed to Bohr
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    0 : Gradient = 7.346e-05/1.433e-04 (rms/max) Energy = -706.2426139240
+Hessian Eigenvalues: 2.30000e-02 2.30653e-02 2.57988e-02 ... 4.83862e-01 5.39521e-01 7.94581e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    1 : Displace = [0m2.026e-02[0m/[0m5.938e-02[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m3.505e-03[0m/[0m8.898e-03[0m (rms/max) E (change) = -706.2441145375 ([0m-1.501e-03[0m) Quality = [0m7.325[0m
+Constraint                         Current      Target       Diff.
+Distance 4-9                       2.21535     2.20000     0.01535
+Hessian Eigenvalues: 2.38246e-03 2.30166e-02 2.30825e-02 ... 5.39516e-01 6.36108e-01 8.87048e-01
+<<< Enforcing constraint satisfaction >>>
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    2 : Displace = [0m7.712e-03[0m/[0m1.269e-02[0m (rms/max) Trust = 1.414e-01 ([92m+[0m) Grad_T = [0m3.375e-03[0m/[0m9.114e-03[0m (rms/max) E (change) = -706.2445421525 ([0m-4.276e-04[0m) Quality = [0m1.136[0m
+Hessian Eigenvalues: 1.49665e-03 1.96145e-02 2.31039e-02 ... 5.39240e-01 7.85696e-01 8.05395e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    3 : Displace = [0m3.215e-02[0m/[0m7.495e-02[0m (rms/max) Trust = 2.000e-01 ([92m+[0m) Grad_T = [0m4.410e-03[0m/[0m1.286e-02[0m (rms/max) E (change) = -706.2438835816 ([91m+6.586e-04[0m) Quality = [91m-1.297[0m
+[93mRejecting step - quality is lower than -1.0[0m
+Hessian Eigenvalues: 1.49665e-03 1.96145e-02 2.31039e-02 ... 5.39240e-01 7.85696e-01 8.05395e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    4 : Displace = [0m1.615e-02[0m/[0m3.406e-02[0m (rms/max) Trust = 1.608e-02 ([1;91mx[0m) Grad_T = [0m1.780e-03[0m/[0m4.801e-03[0m (rms/max) E (change) = -706.2446140722 ([0m-7.192e-05[0m) Quality = [0m0.181[0m
+Hessian Eigenvalues: 1.33564e-03 2.20877e-02 2.30793e-02 ... 5.39247e-01 7.75262e-01 8.83161e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    5 : Displace = [0m8.526e-03[0m/[0m2.127e-02[0m (rms/max) Trust = 8.038e-03 ([91m-[0m) Grad_T = [92m8.333e-04[0m/[92m2.053e-03[0m (rms/max) E (change) = -706.2447313329 ([0m-1.173e-04[0m) Quality = [0m0.787[0m
+Hessian Eigenvalues: 1.36503e-03 2.29501e-02 2.37918e-02 ... 5.39228e-01 7.75226e-01 9.68762e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    6 : Displace = [0m9.443e-03[0m/[0m1.920e-02[0m (rms/max) Trust = 1.137e-02 ([92m+[0m) Grad_T = [92m1.258e-03[0m/[0m3.223e-03[0m (rms/max) E (change) = -706.2446994210 ([91m+3.191e-05[0m) Quality = [91m-0.597[0m
+Hessian Eigenvalues: 1.36775e-03 2.22347e-02 2.43602e-02 ... 5.96578e-01 7.81035e-01 9.24776e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    7 : Displace = [92m4.954e-03[0m/[0m1.005e-02[0m (rms/max) Trust = 4.721e-03 ([91m-[0m) Grad_T = [92m5.165e-04[0m/[92m1.464e-03[0m (rms/max) E (change) = -706.2447532333 ([0m-5.381e-05[0m) Quality = [0m0.940[0m
+Hessian Eigenvalues: 1.36581e-03 2.22389e-02 2.41829e-02 ... 6.69481e-01 7.78241e-01 9.20882e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    8 : Displace = [0m6.798e-03[0m/[0m1.927e-02[0m (rms/max) Trust = 6.677e-03 ([92m+[0m) Grad_T = [92m4.830e-04[0m/[92m9.505e-04[0m (rms/max) E (change) = -706.2447622523 ([0m-9.019e-06[0m) Quality = [0m0.328[0m
+Hessian Eigenvalues: 1.32916e-03 2.01810e-02 2.32042e-02 ... 6.39943e-01 7.76713e-01 9.20193e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    9 : Displace = [92m5.757e-03[0m/[0m1.155e-02[0m (rms/max) Trust = 6.677e-03 (=) Grad_T = [92m2.768e-04[0m/[92m6.094e-04[0m (rms/max) E (change) = -706.2447828151 ([0m-2.056e-05[0m) Quality = [0m1.038[0m
+Hessian Eigenvalues: 1.31798e-03 1.72606e-02 2.36494e-02 ... 6.74245e-01 7.81174e-01 9.20360e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   10 : Displace = [92m6.227e-03[0m/[0m1.593e-02[0m (rms/max) Trust = 9.443e-03 ([92m+[0m) Grad_T = [92m3.666e-04[0m/[92m8.775e-04[0m (rms/max) E (change) = -706.2447906903 ([0m-7.875e-06[0m) Quality = [0m0.599[0m
+Hessian Eigenvalues: 1.31634e-03 1.15894e-02 2.45365e-02 ... 6.39412e-01 7.77307e-01 9.25822e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   11 : Displace = [92m5.085e-03[0m/[92m9.776e-03[0m (rms/max) Trust = 9.443e-03 (=) Grad_T = [92m1.777e-04[0m/[92m4.030e-04[0m (rms/max) E (change) = -706.2448056682 ([0m-1.498e-05[0m) Quality = [0m1.418[0m
+Hessian Eigenvalues: 1.10115e-03 7.16466e-03 2.32209e-02 ... 6.42862e-01 7.77341e-01 9.32641e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   12 : Displace = [0m1.281e-02[0m/[0m2.448e-02[0m (rms/max) Trust = 1.335e-02 ([92m+[0m) Grad_T = [92m1.731e-04[0m/[92m3.694e-04[0m (rms/max) E (change) = -706.2448280502 ([0m-2.238e-05[0m) Quality = [0m1.254[0m
+Hessian Eigenvalues: 7.66453e-04 5.33384e-03 2.23146e-02 ... 6.48673e-01 7.77473e-01 9.38033e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   13 : Displace = [0m1.307e-02[0m/[0m2.548e-02[0m (rms/max) Trust = 1.889e-02 ([92m+[0m) Grad_T = [92m1.853e-04[0m/[92m4.299e-04[0m (rms/max) E (change) = -706.2448469310 ([0m-1.888e-05[0m) Quality = [0m1.213[0m
+Hessian Eigenvalues: 6.37682e-04 4.30696e-03 2.12743e-02 ... 6.46429e-01 7.77444e-01 9.37918e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   14 : Displace = [0m1.119e-02[0m/[0m2.002e-02[0m (rms/max) Trust = 2.671e-02 ([92m+[0m) Grad_T = [92m1.120e-04[0m/[92m2.360e-04[0m (rms/max) E (change) = -706.2448620833 ([0m-1.515e-05[0m) Quality = [0m1.175[0m
+Hessian Eigenvalues: 5.78148e-04 4.30102e-03 1.77812e-02 ... 6.41629e-01 7.78456e-01 9.31033e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   15 : Displace = [92m5.429e-03[0m/[0m1.090e-02[0m (rms/max) Trust = 3.777e-02 ([92m+[0m) Grad_T = [92m8.292e-05[0m/[92m1.549e-04[0m (rms/max) E (change) = -706.2448676403 ([0m-5.557e-06[0m) Quality = [0m1.109[0m
+Hessian Eigenvalues: 5.75157e-04 4.55921e-03 1.25858e-02 ... 6.40147e-01 7.77803e-01 9.35407e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   16 : Displace = [92m2.974e-03[0m/[92m4.448e-03[0m (rms/max) Trust = 5.342e-02 ([92m+[0m) Grad_T = [92m7.973e-05[0m/[92m1.702e-04[0m (rms/max) E (change) = -706.2448680490 ([92m-4.087e-07[0m) Quality = [0m2.198[0m
+Hessian Eigenvalues: 5.75157e-04 4.55921e-03 1.25858e-02 ... 6.40147e-01 7.77803e-01 9.35407e-01
+Converged! =D
+
+    #==========================================================================#
+    #| If this code has benefited your research, please support us by citing: |#
+    #|                                                                        |#
+    #| Wang, L.-P.; Song, C.C. (2016) "Geometry optimization made simple with |#
+    #| translation and rotation coordinates", J. Chem, Phys. 144, 214108.     |#
+    #| http://dx.doi.org/10.1063/1.4952956                                    |#
+    #==========================================================================#
+    Time elapsed since start of run_optimizer: 516.970 seconds
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+output file: qm/small/ACR_14.scan05.pyscf.log
+output file: qm/small/ACR_14.scan05.final.log
+SCAN qm/small/ACR_14 2.200 -706.24486805   -6.77
+geometric-optimize called with the following command line:
+qm/run_scan_ts.py qm/small/ACR_14.xyz qm/small/ACR_14 8 3 2.9,2.7,2.5,2.4,2.3,2.2,2.1,2.0,1.9,1.85
+
+                                        [91m())))))))))))))))/[0m                     
+                                    [91m())))))))))))))))))))))))),[0m                
+                                [91m*)))))))))))))))))))))))))))))))))[0m             
+                        [94m#,[0m    [91m()))))))))/[0m                [91m.)))))))))),[0m          
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m.))))))))*[0m        
+                      [94m*%%%%%%,[0m  [91m))[0m              [93m..[0m              [91m,))))))).[0m      
+                        [94m*%%%%%%,[0m         [93m***************/.[0m        [91m.)))))))[0m     
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m/*********************.[0m       [91m)))))))[0m    
+              [94m.%%%%%%#[0m      [94m*%%%%%%,[0m  [93m*******/,[0m     [93m**********,[0m      [91m.))))))[0m   
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**[0m              [93m********[0m      [91m.))))))[0m  
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m,******[0m      [91m/)))))[0m  
+        [94m%%%%%%[0m      [94m.%%%%%%#[0m      [94m*%%%%%%,[0m    [92m,/////.[0m       [93m******[0m      [91m))))))[0m 
+      [94m#%[0m      [94m%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////,[0m      [93m*****/[0m     [91m,)))))[0m 
+    [94m#%%[0m  [94m%%%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+  [94m#%%%%.[0m      [94m%%%%%#[0m      [94m/%%%%%%*[0m      [94m#%%%%%%[0m   [92m/////)[0m     [93m******[0m      [91m))))),[0m
+    [94m#%%%%##%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+      [94m##[0m     [94m%%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////.[0m      [93m*****/[0m     [91m,)))))[0m 
+        [94m#%%%%#[0m      [94m/%%%%%%/[0m      [94m(%%%%%%[0m      [92m/)/)//[0m       [93m******[0m      [91m))))))[0m 
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m*******[0m      [91m))))))[0m  
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**.[0m             [93m/*******[0m      [91m.))))))[0m  
+              [94m*%%%%%%/[0m      [94m(%%%%%%[0m   [93m********/*..,*/*********[0m       [91m*))))))[0m   
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m*********************/[0m        [91m)))))))[0m    
+                        [94m*%%%%%%,[0m         [93m,**************/[0m         [91m,))))))/[0m     
+                      [94m(%%%%%%[0m   [91m()[0m                              [91m))))))))[0m       
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m,)))))))),[0m        
+                        [94m#,[0m    [91m())))))))))[0m                [91m,)))))))))).[0m          
+                                 [91m()))))))))))))))))))))))))))))))/[0m             
+                                    [91m())))))))))))))))))))))))).[0m                
+                                         [91m())))))))))))))),[0m                     
+
+-=# [1;94m geomeTRIC started. Version: 1.1.1 [0m #=-
+Current date and time: 2026-12-13 07:01:06
+#========================================================#
+#| [92m    Arguments passed to driver run_optimizer():     [0m |#
+#========================================================#
+constraints               qm/small/ACR_14.scan06.constraints.txt 
+convergence_set           GAU_LOOSE 
+customengine              <pyscf.geomopt.geometric_solver.PySCFEngine object at 0x7b22cebb2fe0> 
+enforce                   0.1 
+input                     /tmp/tmpgs5hf9nz/d94c44be-0b5f-430b-b601-41fe25ef42d6 
+logIni                    /home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/pyscf/geomopt/log.ini 
+maxiter                   60 
+prefix                    qm/small/ACR_14.scan06 
+----------------------------------------------------------
+Custom engine selected.
+$set
+distance 9 4 2.1000
+Bonds will be generated from interatomic distances less than 1.20 times sum of covalent radii
+48 internal coordinates being used (instead of 48 Cartesians)
+Internal coordinate system (atoms numbered from 1):
+Distance 4-9
+Distance 1-2
+Distance 2-3
+Distance 2-5
+Distance 3-4
+Distance 3-6
+Distance 4-7
+Distance 4-8
+Distance 9-10
+Distance 10-11
+Distance 10-12
+Distance 10-13
+Distance 14-15
+Distance 14-16
+Angle 1-2-5
+Angle 3-2-5
+Angle 2-3-6
+Angle 4-3-6
+Angle 3-4-7
+Angle 3-4-8
+Angle 7-4-8
+Angle 9-10-11
+Angle 9-10-12
+Angle 9-10-13
+Angle 11-10-12
+Angle 11-10-13
+Angle 12-10-13
+Angle 15-14-16
+Out-of-Plane 2-1-3-5
+Out-of-Plane 3-2-4-6
+Dihedral 1-2-3-4
+Dihedral 1-2-3-6
+Dihedral 5-2-3-4
+Dihedral 5-2-3-6
+Dihedral 2-3-4-7
+Dihedral 2-3-4-8
+Dihedral 6-3-4-7
+Dihedral 6-3-4-8
+Translation-X 1-8
+Translation-X 9-13
+Translation-X 14-16
+Translation-Y 1-8
+Translation-Y 9-13
+Translation-Y 14-16
+Translation-Z 1-8
+Translation-Z 9-13
+Translation-Z 14-16
+Rotation-A 1-8
+Rotation-A 9-13
+Rotation-A 14-16
+Rotation-B 1-8
+Rotation-B 9-13
+Rotation-B 14-16
+Rotation-C 1-8
+Rotation-C 9-13
+Rotation-C 14-16
+<class 'geometric.internal.Distance'> : 14
+<class 'geometric.internal.Angle'> : 14
+<class 'geometric.internal.OutOfPlane'> : 2
+<class 'geometric.internal.Dihedral'> : 8
+<class 'geometric.internal.TranslationX'> : 3
+<class 'geometric.internal.TranslationY'> : 3
+<class 'geometric.internal.TranslationZ'> : 3
+<class 'geometric.internal.RotationA'> : 3
+<class 'geometric.internal.RotationB'> : 3
+<class 'geometric.internal.RotationC'> : 3
+Constraint                         Current      Target       Diff.
+Distance 4-9                       2.20000     2.10000     0.10000
+> ===== Optimization Info: ====
+> Job type: Energy minimization
+> Maximum number of optimization cycles: 60
+> Initial / maximum trust radius (Angstrom): 0.100 / 0.300
+> Convergence Criteria:
+> Will converge when all 5 criteria are reached:
+>  |Delta-E| < 1.00e-06
+>  RMS-Ortho-Grad < 1.70e-03
+>  Max-Ortho-Grad < 2.50e-03
+>  RMS-Disp  < 6.70e-03
+>  Max-Disp  < 1.00e-02
+> 
+> Constraints are requested. The following criterion is added:
+>  Max Constraint Violation (in Angstroms/degrees) < 1.00e-02 
+> === End Optimization Info ===
+WARN: Mole.unit (angstrom) is changed to Bohr
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    0 : Gradient = 9.212e-05/1.858e-04 (rms/max) Energy = -706.2448680478
+Hessian Eigenvalues: 2.30000e-02 2.30659e-02 2.58004e-02 ... 4.79055e-01 5.39640e-01 7.79132e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    1 : Displace = [0m2.062e-02[0m/[0m5.922e-02[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m3.709e-03[0m/[0m9.689e-03[0m (rms/max) E (change) = -706.2466883896 ([0m-1.820e-03[0m) Quality = [0m2.764[0m
+Constraint                         Current      Target       Diff.
+Distance 4-9                       2.11531     2.10000     0.01531
+Hessian Eigenvalues: 7.04251e-03 2.30263e-02 2.31012e-02 ... 5.35776e-01 5.39807e-01 8.06282e-01
+<<< Enforcing constraint satisfaction >>>
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    2 : Displace = [0m1.227e-02[0m/[0m2.015e-02[0m (rms/max) Trust = 1.414e-01 ([92m+[0m) Grad_T = [0m3.235e-03[0m/[0m9.141e-03[0m (rms/max) E (change) = -706.2471955793 ([0m-5.072e-04[0m) Quality = [0m1.010[0m
+Hessian Eigenvalues: 6.26136e-03 2.13746e-02 2.31026e-02 ... 5.39331e-01 7.14769e-01 7.73276e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    3 : Displace = [0m2.728e-02[0m/[0m6.390e-02[0m (rms/max) Trust = 2.000e-01 ([92m+[0m) Grad_T = [0m3.692e-03[0m/[0m1.029e-02[0m (rms/max) E (change) = -706.2467353925 ([91m+4.602e-04[0m) Quality = [91m-1.071[0m
+[93mRejecting step - quality is lower than -1.0[0m
+Hessian Eigenvalues: 6.26136e-03 2.13746e-02 2.31026e-02 ... 5.39331e-01 7.14769e-01 7.73276e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    4 : Displace = [0m1.385e-02[0m/[0m2.899e-02[0m (rms/max) Trust = 1.364e-02 ([1;91mx[0m) Grad_T = [92m1.425e-03[0m/[0m3.131e-03[0m (rms/max) E (change) = -706.2472854256 ([0m-8.985e-05[0m) Quality = [0m0.277[0m
+Hessian Eigenvalues: 5.89227e-03 2.24402e-02 2.30946e-02 ... 5.39352e-01 7.50785e-01 8.66907e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    5 : Displace = [0m1.332e-02[0m/[0m2.993e-02[0m (rms/max) Trust = 1.364e-02 (=) Grad_T = [92m1.074e-03[0m/[92m2.170e-03[0m (rms/max) E (change) = -706.2473416175 ([0m-5.619e-05[0m) Quality = [0m0.414[0m
+Hessian Eigenvalues: 5.85941e-03 2.26183e-02 2.54689e-02 ... 5.39278e-01 7.48865e-01 8.49755e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    6 : Displace = [0m1.156e-02[0m/[0m2.288e-02[0m (rms/max) Trust = 1.364e-02 (=) Grad_T = [92m9.488e-04[0m/[92m2.495e-03[0m (rms/max) E (change) = -706.2473799927 ([0m-3.838e-05[0m) Quality = [0m0.409[0m
+Hessian Eigenvalues: 5.92233e-03 2.16647e-02 2.56077e-02 ... 5.39748e-01 7.52047e-01 8.29205e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    7 : Displace = [0m9.145e-03[0m/[0m1.666e-02[0m (rms/max) Trust = 1.364e-02 (=) Grad_T = [92m1.232e-03[0m/[0m3.207e-03[0m (rms/max) E (change) = -706.2473783868 ([91m+1.606e-06[0m) Quality = [91m-0.025[0m
+Hessian Eigenvalues: 5.89066e-03 2.20875e-02 2.58391e-02 ... 6.28074e-01 7.30226e-01 8.13062e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    8 : Displace = [92m4.531e-03[0m/[92m7.463e-03[0m (rms/max) Trust = 4.572e-03 ([91m-[0m) Grad_T = [92m2.234e-04[0m/[92m4.719e-04[0m (rms/max) E (change) = -706.2474289510 ([0m-5.056e-05[0m) Quality = [0m0.917[0m
+Hessian Eigenvalues: 5.85245e-03 2.20922e-02 2.58132e-02 ... 5.52744e-01 7.46314e-01 8.56429e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    9 : Displace = [92m5.034e-03[0m/[92m9.886e-03[0m (rms/max) Trust = 6.466e-03 ([92m+[0m) Grad_T = [92m2.060e-04[0m/[92m5.015e-04[0m (rms/max) E (change) = -706.2474424408 ([0m-1.349e-05[0m) Quality = [0m1.171[0m
+Hessian Eigenvalues: 5.37324e-03 1.47858e-02 2.36683e-02 ... 6.28789e-01 7.49832e-01 8.88451e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   10 : Displace = [0m7.665e-03[0m/[0m1.318e-02[0m (rms/max) Trust = 9.145e-03 ([92m+[0m) Grad_T = [92m2.623e-04[0m/[92m5.729e-04[0m (rms/max) E (change) = -706.2474566573 ([0m-1.422e-05[0m) Quality = [0m1.222[0m
+Hessian Eigenvalues: 3.38252e-03 8.68563e-03 2.36088e-02 ... 6.12443e-01 7.49473e-01 8.93947e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   11 : Displace = [0m1.293e-02[0m/[0m2.372e-02[0m (rms/max) Trust = 1.293e-02 ([92m+[0m) Grad_T = [92m3.380e-04[0m/[92m8.250e-04[0m (rms/max) E (change) = -706.2474748266 ([0m-1.817e-05[0m) Quality = [0m0.890[0m
+Hessian Eigenvalues: 2.38100e-03 8.18206e-03 2.35843e-02 ... 6.27501e-01 7.49842e-01 8.80566e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   12 : Displace = [0m1.107e-02[0m/[0m1.986e-02[0m (rms/max) Trust = 1.829e-02 ([92m+[0m) Grad_T = [92m1.955e-04[0m/[92m4.250e-04[0m (rms/max) E (change) = -706.2474930351 ([0m-1.821e-05[0m) Quality = [0m0.957[0m
+Hessian Eigenvalues: 2.09732e-03 9.35835e-03 2.29394e-02 ... 6.44141e-01 7.56328e-01 9.01866e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   13 : Displace = [92m2.665e-03[0m/[92m5.696e-03[0m (rms/max) Trust = 2.586e-02 ([92m+[0m) Grad_T = [92m1.191e-04[0m/[92m2.264e-04[0m (rms/max) E (change) = -706.2474976818 ([0m-4.647e-06[0m) Quality = [0m1.490[0m
+Hessian Eigenvalues: 2.06789e-03 7.07620e-03 1.35372e-02 ... 6.36670e-01 7.53838e-01 8.97403e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   14 : Displace = [0m6.841e-03[0m/[0m1.528e-02[0m (rms/max) Trust = 3.658e-02 ([92m+[0m) Grad_T = [92m1.280e-04[0m/[92m2.569e-04[0m (rms/max) E (change) = -706.2475040941 ([0m-6.412e-06[0m) Quality = [0m1.019[0m
+Hessian Eigenvalues: 1.91844e-03 5.67082e-03 1.41034e-02 ... 6.30949e-01 7.55446e-01 9.07276e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   15 : Displace = [92m4.033e-03[0m/[92m7.352e-03[0m (rms/max) Trust = 5.173e-02 ([92m+[0m) Grad_T = [92m7.788e-05[0m/[92m1.428e-04[0m (rms/max) E (change) = -706.2475083267 ([0m-4.233e-06[0m) Quality = [0m1.097[0m
+Hessian Eigenvalues: 1.76272e-03 5.25011e-03 1.39064e-02 ... 6.53162e-01 7.54181e-01 8.97514e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   16 : Displace = [92m3.230e-03[0m/[92m5.851e-03[0m (rms/max) Trust = 7.316e-02 ([92m+[0m) Grad_T = [92m5.559e-05[0m/[92m1.327e-04[0m (rms/max) E (change) = -706.2475117459 ([0m-3.419e-06[0m) Quality = [0m1.136[0m
+Hessian Eigenvalues: 1.89070e-03 4.73811e-03 1.25724e-02 ... 6.55960e-01 7.52934e-01 8.97428e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   17 : Displace = [92m2.456e-03[0m/[92m5.397e-03[0m (rms/max) Trust = 1.035e-01 ([92m+[0m) Grad_T = [92m5.552e-05[0m/[92m9.002e-05[0m (rms/max) E (change) = -706.2475138816 ([0m-2.136e-06[0m) Quality = [0m1.187[0m
+Hessian Eigenvalues: 1.96481e-03 4.28630e-03 8.76181e-03 ... 6.52794e-01 7.54404e-01 8.99124e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   18 : Displace = [92m1.739e-03[0m/[92m4.138e-03[0m (rms/max) Trust = 1.463e-01 ([92m+[0m) Grad_T = [92m4.397e-05[0m/[92m7.665e-05[0m (rms/max) E (change) = -706.2475145572 ([92m-6.756e-07[0m) Quality = [0m1.465[0m
+Hessian Eigenvalues: 1.96481e-03 4.28630e-03 8.76181e-03 ... 6.52794e-01 7.54404e-01 8.99124e-01
+Converged! =D
+
+    #==========================================================================#
+    #| If this code has benefited your research, please support us by citing: |#
+    #|                                                                        |#
+    #| Wang, L.-P.; Song, C.C. (2016) "Geometry optimization made simple with |#
+    #| translation and rotation coordinates", J. Chem, Phys. 144, 214108.     |#
+    #| http://dx.doi.org/10.1063/1.4952956                                    |#
+    #==========================================================================#
+    Time elapsed since start of run_optimizer: 562.460 seconds
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+output file: qm/small/ACR_14.scan06.pyscf.log
+output file: qm/small/ACR_14.scan06.final.log
+SCAN qm/small/ACR_14 2.100 -706.24751456   -8.43
+geometric-optimize called with the following command line:
+qm/run_scan_ts.py qm/small/ACR_14.xyz qm/small/ACR_14 8 3 2.9,2.7,2.5,2.4,2.3,2.2,2.1,2.0,1.9,1.85
+
+                                        [91m())))))))))))))))/[0m                     
+                                    [91m())))))))))))))))))))))))),[0m                
+                                [91m*)))))))))))))))))))))))))))))))))[0m             
+                        [94m#,[0m    [91m()))))))))/[0m                [91m.)))))))))),[0m          
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m.))))))))*[0m        
+                      [94m*%%%%%%,[0m  [91m))[0m              [93m..[0m              [91m,))))))).[0m      
+                        [94m*%%%%%%,[0m         [93m***************/.[0m        [91m.)))))))[0m     
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m/*********************.[0m       [91m)))))))[0m    
+              [94m.%%%%%%#[0m      [94m*%%%%%%,[0m  [93m*******/,[0m     [93m**********,[0m      [91m.))))))[0m   
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**[0m              [93m********[0m      [91m.))))))[0m  
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m,******[0m      [91m/)))))[0m  
+        [94m%%%%%%[0m      [94m.%%%%%%#[0m      [94m*%%%%%%,[0m    [92m,/////.[0m       [93m******[0m      [91m))))))[0m 
+      [94m#%[0m      [94m%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////,[0m      [93m*****/[0m     [91m,)))))[0m 
+    [94m#%%[0m  [94m%%%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+  [94m#%%%%.[0m      [94m%%%%%#[0m      [94m/%%%%%%*[0m      [94m#%%%%%%[0m   [92m/////)[0m     [93m******[0m      [91m))))),[0m
+    [94m#%%%%##%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+      [94m##[0m     [94m%%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////.[0m      [93m*****/[0m     [91m,)))))[0m 
+        [94m#%%%%#[0m      [94m/%%%%%%/[0m      [94m(%%%%%%[0m      [92m/)/)//[0m       [93m******[0m      [91m))))))[0m 
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m*******[0m      [91m))))))[0m  
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**.[0m             [93m/*******[0m      [91m.))))))[0m  
+              [94m*%%%%%%/[0m      [94m(%%%%%%[0m   [93m********/*..,*/*********[0m       [91m*))))))[0m   
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m*********************/[0m        [91m)))))))[0m    
+                        [94m*%%%%%%,[0m         [93m,**************/[0m         [91m,))))))/[0m     
+                      [94m(%%%%%%[0m   [91m()[0m                              [91m))))))))[0m       
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m,)))))))),[0m        
+                        [94m#,[0m    [91m())))))))))[0m                [91m,)))))))))).[0m          
+                                 [91m()))))))))))))))))))))))))))))))/[0m             
+                                    [91m())))))))))))))))))))))))).[0m                
+                                         [91m())))))))))))))),[0m                     
+
+-=# [1;94m geomeTRIC started. Version: 1.1.1 [0m #=-
+Current date and time: 2026-12-13 07:10:59
+#========================================================#
+#| [92m    Arguments passed to driver run_optimizer():     [0m |#
+#========================================================#
+constraints               qm/small/ACR_14.scan07.constraints.txt 
+convergence_set           GAU_LOOSE 
+customengine              <pyscf.geomopt.geometric_solver.PySCFEngine object at 0x7b22e769e530> 
+enforce                   0.1 
+input                     /tmp/tmpqv40mv65/85be6fac-ee01-4fcb-95f5-653c0d329b42 
+logIni                    /home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/pyscf/geomopt/log.ini 
+maxiter                   60 
+prefix                    qm/small/ACR_14.scan07 
+----------------------------------------------------------
+Custom engine selected.
+$set
+distance 9 4 2.0000
+Bonds will be generated from interatomic distances less than 1.20 times sum of covalent radii
+48 internal coordinates being used (instead of 48 Cartesians)
+Internal coordinate system (atoms numbered from 1):
+Distance 4-9
+Distance 1-2
+Distance 2-3
+Distance 2-5
+Distance 3-4
+Distance 3-6
+Distance 4-7
+Distance 4-8
+Distance 9-10
+Distance 10-11
+Distance 10-12
+Distance 10-13
+Distance 14-15
+Distance 14-16
+Angle 1-2-5
+Angle 3-2-5
+Angle 2-3-6
+Angle 4-3-6
+Angle 3-4-7
+Angle 3-4-8
+Angle 3-4-9
+Angle 7-4-8
+Angle 7-4-9
+Angle 8-4-9
+Angle 4-9-10
+Angle 9-10-11
+Angle 9-10-12
+Angle 9-10-13
+Angle 11-10-12
+Angle 11-10-13
+Angle 12-10-13
+Angle 15-14-16
+Out-of-Plane 2-1-3-5
+Out-of-Plane 3-2-4-6
+Dihedral 1-2-3-4
+Dihedral 1-2-3-6
+Dihedral 5-2-3-4
+Dihedral 5-2-3-6
+Dihedral 2-3-4-7
+Dihedral 2-3-4-8
+Dihedral 2-3-4-9
+Dihedral 6-3-4-7
+Dihedral 6-3-4-8
+Dihedral 6-3-4-9
+Dihedral 3-4-9-10
+Dihedral 7-4-9-10
+Dihedral 8-4-9-10
+Dihedral 4-9-10-11
+Dihedral 4-9-10-12
+Dihedral 4-9-10-13
+Translation-X 1-13
+Translation-X 14-16
+Translation-Y 1-13
+Translation-Y 14-16
+Translation-Z 1-13
+Translation-Z 14-16
+Rotation-A 1-13
+Rotation-A 14-16
+Rotation-B 1-13
+Rotation-B 14-16
+Rotation-C 1-13
+Rotation-C 14-16
+<class 'geometric.internal.Distance'> : 14
+<class 'geometric.internal.Angle'> : 18
+<class 'geometric.internal.OutOfPlane'> : 2
+<class 'geometric.internal.Dihedral'> : 16
+<class 'geometric.internal.TranslationX'> : 2
+<class 'geometric.internal.TranslationY'> : 2
+<class 'geometric.internal.TranslationZ'> : 2
+<class 'geometric.internal.RotationA'> : 2
+<class 'geometric.internal.RotationB'> : 2
+<class 'geometric.internal.RotationC'> : 2
+Constraint                         Current      Target       Diff.
+Distance 4-9                       2.10000     2.00000     0.10000
+> ===== Optimization Info: ====
+> Job type: Energy minimization
+> Maximum number of optimization cycles: 60
+> Initial / maximum trust radius (Angstrom): 0.100 / 0.300
+> Convergence Criteria:
+> Will converge when all 5 criteria are reached:
+>  |Delta-E| < 1.00e-06
+>  RMS-Ortho-Grad < 1.70e-03
+>  Max-Ortho-Grad < 2.50e-03
+>  RMS-Disp  < 6.70e-03
+>  Max-Disp  < 1.00e-02
+> 
+> Constraints are requested. The following criterion is added:
+>  Max Constraint Violation (in Angstroms/degrees) < 1.00e-02 
+> === End Optimization Info ===
+WARN: Mole.unit (angstrom) is changed to Bohr
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    0 : Gradient = 7.344e-05/1.974e-04 (rms/max) Energy = -706.2475145556
+Hessian Eigenvalues: 2.30000e-02 2.30000e-02 2.30000e-02 ... 4.73441e-01 5.39713e-01 7.63331e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    1 : Displace = [0m4.163e-02[0m/[0m6.641e-02[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m5.253e-03[0m/[0m1.579e-02[0m (rms/max) E (change) = -706.2491312822 ([0m-1.617e-03[0m) Quality = [0m3.219[0m
+Hessian Eigenvalues: 2.03556e-02 2.30000e-02 2.30000e-02 ... 4.85498e-01 5.39723e-01 7.72027e-01
+<<< Enforcing constraint satisfaction >>>
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    2 : Displace = [0m4.836e-02[0m/[0m9.098e-02[0m (rms/max) Trust = 1.414e-01 ([92m+[0m) Grad_T = [0m3.146e-03[0m/[0m7.411e-03[0m (rms/max) E (change) = -706.2495789465 ([0m-4.477e-04[0m) Quality = [0m0.893[0m
+Hessian Eigenvalues: 1.83867e-02 2.30000e-02 2.30052e-02 ... 5.38762e-01 5.88665e-01 7.61557e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    3 : Displace = [0m4.440e-02[0m/[0m8.242e-02[0m (rms/max) Trust = 2.000e-01 ([92m+[0m) Grad_T = [0m3.749e-03[0m/[0m8.585e-03[0m (rms/max) E (change) = -706.2489994280 ([91m+5.795e-04[0m) Quality = [91m-1.145[0m
+[93mRejecting step - quality is lower than -1.0[0m
+Hessian Eigenvalues: 1.83867e-02 2.30000e-02 2.30052e-02 ... 5.38762e-01 5.88665e-01 7.61557e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    4 : Displace = [0m2.219e-02[0m/[0m4.738e-02[0m (rms/max) Trust = 2.220e-02 ([1;91mx[0m) Grad_T = [0m1.832e-03[0m/[0m3.741e-03[0m (rms/max) E (change) = -706.2496836651 ([0m-1.047e-04[0m) Quality = [0m0.308[0m
+Hessian Eigenvalues: 1.82958e-02 2.29697e-02 2.30089e-02 ... 5.39087e-01 7.55500e-01 8.97960e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    5 : Displace = [0m2.224e-02[0m/[0m5.537e-02[0m (rms/max) Trust = 2.220e-02 (=) Grad_T = [0m3.609e-03[0m/[0m8.311e-03[0m (rms/max) E (change) = -706.2495018672 ([91m+1.818e-04[0m) Quality = [91m-0.599[0m
+Hessian Eigenvalues: 1.64435e-02 2.28859e-02 2.32596e-02 ... 5.41277e-01 7.60267e-01 1.00753e+00
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    6 : Displace = [0m1.123e-02[0m/[0m2.793e-02[0m (rms/max) Trust = 1.110e-02 ([91m-[0m) Grad_T = [92m1.178e-03[0m/[92m2.319e-03[0m (rms/max) E (change) = -706.2498125453 ([0m-3.107e-04[0m) Quality = [0m0.725[0m
+Hessian Eigenvalues: 1.64335e-02 2.28772e-02 2.32331e-02 ... 6.52660e-01 7.70755e-01 9.25267e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    7 : Displace = [0m1.127e-02[0m/[0m2.285e-02[0m (rms/max) Trust = 1.110e-02 (=) Grad_T = [92m5.312e-04[0m/[92m1.127e-03[0m (rms/max) E (change) = -706.2498818652 ([0m-6.932e-05[0m) Quality = [0m0.589[0m
+Hessian Eigenvalues: 1.63395e-02 2.28096e-02 2.32691e-02 ... 6.20184e-01 7.65530e-01 9.37843e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    8 : Displace = [0m6.744e-03[0m/[0m1.368e-02[0m (rms/max) Trust = 1.110e-02 (=) Grad_T = [92m3.069e-04[0m/[92m6.575e-04[0m (rms/max) E (change) = -706.2499102824 ([0m-2.842e-05[0m) Quality = [0m1.403[0m
+Hessian Eigenvalues: 7.12116e-03 2.23353e-02 2.31980e-02 ... 6.38024e-01 7.67636e-01 1.09493e+00
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    9 : Displace = [0m1.485e-02[0m/[0m2.971e-02[0m (rms/max) Trust = 1.570e-02 ([92m+[0m) Grad_T = [92m3.763e-04[0m/[92m7.850e-04[0m (rms/max) E (change) = -706.2499444894 ([0m-3.421e-05[0m) Quality = [0m1.315[0m
+Hessian Eigenvalues: 3.61187e-03 2.23632e-02 2.31738e-02 ... 6.42650e-01 7.68649e-01 1.14678e+00
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   10 : Displace = [0m1.523e-02[0m/[0m2.766e-02[0m (rms/max) Trust = 2.220e-02 ([92m+[0m) Grad_T = [92m3.304e-04[0m/[92m8.197e-04[0m (rms/max) E (change) = -706.2499646922 ([0m-2.020e-05[0m) Quality = [0m1.303[0m
+Hessian Eigenvalues: 2.72778e-03 2.16199e-02 2.32915e-02 ... 6.34260e-01 7.67974e-01 1.03266e+00
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   11 : Displace = [0m8.323e-03[0m/[0m1.604e-02[0m (rms/max) Trust = 3.140e-02 ([92m+[0m) Grad_T = [92m1.595e-04[0m/[92m3.523e-04[0m (rms/max) E (change) = -706.2499727608 ([0m-8.069e-06[0m) Quality = [0m1.413[0m
+Hessian Eigenvalues: 2.61143e-03 1.66862e-02 2.33628e-02 ... 6.36140e-01 7.63641e-01 1.03796e+00
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   12 : Displace = [92m4.246e-03[0m/[92m8.116e-03[0m (rms/max) Trust = 4.440e-02 ([92m+[0m) Grad_T = [92m8.182e-05[0m/[92m1.258e-04[0m (rms/max) E (change) = -706.2499762941 ([0m-3.533e-06[0m) Quality = [0m1.609[0m
+Hessian Eigenvalues: 2.49649e-03 8.86017e-03 2.33752e-02 ... 6.44953e-01 7.66403e-01 1.14462e+00
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   13 : Displace = [92m4.366e-03[0m/[92m7.473e-03[0m (rms/max) Trust = 6.279e-02 ([92m+[0m) Grad_T = [92m1.111e-04[0m/[92m2.626e-04[0m (rms/max) E (change) = -706.2499788651 ([0m-2.571e-06[0m) Quality = [0m1.653[0m
+Hessian Eigenvalues: 2.40450e-03 5.39841e-03 2.37018e-02 ... 6.39708e-01 7.72347e-01 1.09518e+00
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   14 : Displace = [92m3.905e-03[0m/[92m7.205e-03[0m (rms/max) Trust = 8.880e-02 ([92m+[0m) Grad_T = [92m1.488e-04[0m/[92m3.683e-04[0m (rms/max) E (change) = -706.2499805885 ([0m-1.723e-06[0m) Quality = [0m1.559[0m
+Hessian Eigenvalues: 2.30027e-03 4.48422e-03 2.32261e-02 ... 6.40553e-01 7.65764e-01 1.05006e+00
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   15 : Displace = [92m2.452e-03[0m/[92m5.122e-03[0m (rms/max) Trust = 1.256e-01 ([92m+[0m) Grad_T = [92m5.447e-05[0m/[92m1.077e-04[0m (rms/max) E (change) = -706.2499816406 ([0m-1.052e-06[0m) Quality = [0m1.554[0m
+Hessian Eigenvalues: 2.30719e-03 4.33556e-03 1.95114e-02 ... 6.40423e-01 7.60113e-01 1.06936e+00
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   16 : Displace = [92m1.336e-03[0m/[92m3.299e-03[0m (rms/max) Trust = 1.776e-01 ([92m+[0m) Grad_T = [92m4.848e-05[0m/[92m9.773e-05[0m (rms/max) E (change) = -706.2499822922 ([92m-6.517e-07[0m) Quality = [0m1.678[0m
+Hessian Eigenvalues: 2.30719e-03 4.33556e-03 1.95114e-02 ... 6.40423e-01 7.60113e-01 1.06936e+00
+Converged! =D
+
+    #==========================================================================#
+    #| If this code has benefited your research, please support us by citing: |#
+    #|                                                                        |#
+    #| Wang, L.-P.; Song, C.C. (2016) "Geometry optimization made simple with |#
+    #| translation and rotation coordinates", J. Chem, Phys. 144, 214108.     |#
+    #| http://dx.doi.org/10.1063/1.4952956                                    |#
+    #==========================================================================#
+    Time elapsed since start of run_optimizer: 505.041 seconds
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+output file: qm/small/ACR_14.scan07.pyscf.log
+output file: qm/small/ACR_14.scan07.final.log
+SCAN qm/small/ACR_14 2.000 -706.24998229   -9.98
+geometric-optimize called with the following command line:
+qm/run_scan_ts.py qm/small/ACR_14.xyz qm/small/ACR_14 8 3 2.9,2.7,2.5,2.4,2.3,2.2,2.1,2.0,1.9,1.85
+
+                                        [91m())))))))))))))))/[0m                     
+                                    [91m())))))))))))))))))))))))),[0m                
+                                [91m*)))))))))))))))))))))))))))))))))[0m             
+                        [94m#,[0m    [91m()))))))))/[0m                [91m.)))))))))),[0m          
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m.))))))))*[0m        
+                      [94m*%%%%%%,[0m  [91m))[0m              [93m..[0m              [91m,))))))).[0m      
+                        [94m*%%%%%%,[0m         [93m***************/.[0m        [91m.)))))))[0m     
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m/*********************.[0m       [91m)))))))[0m    
+              [94m.%%%%%%#[0m      [94m*%%%%%%,[0m  [93m*******/,[0m     [93m**********,[0m      [91m.))))))[0m   
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**[0m              [93m********[0m      [91m.))))))[0m  
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m,******[0m      [91m/)))))[0m  
+        [94m%%%%%%[0m      [94m.%%%%%%#[0m      [94m*%%%%%%,[0m    [92m,/////.[0m       [93m******[0m      [91m))))))[0m 
+      [94m#%[0m      [94m%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////,[0m      [93m*****/[0m     [91m,)))))[0m 
+    [94m#%%[0m  [94m%%%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+  [94m#%%%%.[0m      [94m%%%%%#[0m      [94m/%%%%%%*[0m      [94m#%%%%%%[0m   [92m/////)[0m     [93m******[0m      [91m))))),[0m
+    [94m#%%%%##%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+      [94m##[0m     [94m%%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////.[0m      [93m*****/[0m     [91m,)))))[0m 
+        [94m#%%%%#[0m      [94m/%%%%%%/[0m      [94m(%%%%%%[0m      [92m/)/)//[0m       [93m******[0m      [91m))))))[0m 
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m*******[0m      [91m))))))[0m  
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**.[0m             [93m/*******[0m      [91m.))))))[0m  
+              [94m*%%%%%%/[0m      [94m(%%%%%%[0m   [93m********/*..,*/*********[0m       [91m*))))))[0m   
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m*********************/[0m        [91m)))))))[0m    
+                        [94m*%%%%%%,[0m         [93m,**************/[0m         [91m,))))))/[0m     
+                      [94m(%%%%%%[0m   [91m()[0m                              [91m))))))))[0m       
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m,)))))))),[0m        
+                        [94m#,[0m    [91m())))))))))[0m                [91m,)))))))))).[0m          
+                                 [91m()))))))))))))))))))))))))))))))/[0m             
+                                    [91m())))))))))))))))))))))))).[0m                
+                                         [91m())))))))))))))),[0m                     
+
+-=# [1;94m geomeTRIC started. Version: 1.1.1 [0m #=-
+Current date and time: 2026-12-13 07:19:56
+#========================================================#
+#| [92m    Arguments passed to driver run_optimizer():     [0m |#
+#========================================================#
+constraints               qm/small/ACR_14.scan08.constraints.txt 
+convergence_set           GAU_LOOSE 
+customengine              <pyscf.geomopt.geometric_solver.PySCFEngine object at 0x7b22cebb2fe0> 
+enforce                   0.1 
+input                     /tmp/tmp89yo1ccp/5c591df8-fdf2-4436-9acd-42ec7a10f506 
+logIni                    /home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/pyscf/geomopt/log.ini 
+maxiter                   60 
+prefix                    qm/small/ACR_14.scan08 
+----------------------------------------------------------
+Custom engine selected.
+$set
+distance 9 4 1.9000
+Bonds will be generated from interatomic distances less than 1.20 times sum of covalent radii
+48 internal coordinates being used (instead of 48 Cartesians)
+Internal coordinate system (atoms numbered from 1):
+Distance 4-9
+Distance 1-2
+Distance 2-3
+Distance 2-5
+Distance 3-4
+Distance 3-6
+Distance 4-7
+Distance 4-8
+Distance 9-10
+Distance 10-11
+Distance 10-12
+Distance 10-13
+Distance 14-15
+Distance 14-16
+Angle 1-2-5
+Angle 3-2-5
+Angle 2-3-6
+Angle 4-3-6
+Angle 3-4-7
+Angle 3-4-8
+Angle 3-4-9
+Angle 7-4-8
+Angle 7-4-9
+Angle 8-4-9
+Angle 4-9-10
+Angle 9-10-11
+Angle 9-10-12
+Angle 9-10-13
+Angle 11-10-12
+Angle 11-10-13
+Angle 12-10-13
+Angle 15-14-16
+Out-of-Plane 2-1-3-5
+Out-of-Plane 3-2-4-6
+Dihedral 1-2-3-4
+Dihedral 1-2-3-6
+Dihedral 5-2-3-4
+Dihedral 5-2-3-6
+Dihedral 2-3-4-7
+Dihedral 2-3-4-8
+Dihedral 2-3-4-9
+Dihedral 6-3-4-7
+Dihedral 6-3-4-8
+Dihedral 6-3-4-9
+Dihedral 3-4-9-10
+Dihedral 7-4-9-10
+Dihedral 8-4-9-10
+Dihedral 4-9-10-11
+Dihedral 4-9-10-12
+Dihedral 4-9-10-13
+Translation-X 1-13
+Translation-X 14-16
+Translation-Y 1-13
+Translation-Y 14-16
+Translation-Z 1-13
+Translation-Z 14-16
+Rotation-A 1-13
+Rotation-A 14-16
+Rotation-B 1-13
+Rotation-B 14-16
+Rotation-C 1-13
+Rotation-C 14-16
+<class 'geometric.internal.Distance'> : 14
+<class 'geometric.internal.Angle'> : 18
+<class 'geometric.internal.OutOfPlane'> : 2
+<class 'geometric.internal.Dihedral'> : 16
+<class 'geometric.internal.TranslationX'> : 2
+<class 'geometric.internal.TranslationY'> : 2
+<class 'geometric.internal.TranslationZ'> : 2
+<class 'geometric.internal.RotationA'> : 2
+<class 'geometric.internal.RotationB'> : 2
+<class 'geometric.internal.RotationC'> : 2
+Constraint                         Current      Target       Diff.
+Distance 4-9                       2.00000     1.90000     0.10000
+> ===== Optimization Info: ====
+> Job type: Energy minimization
+> Maximum number of optimization cycles: 60
+> Initial / maximum trust radius (Angstrom): 0.100 / 0.300
+> Convergence Criteria:
+> Will converge when all 5 criteria are reached:
+>  |Delta-E| < 1.00e-06
+>  RMS-Ortho-Grad < 1.70e-03
+>  Max-Ortho-Grad < 2.50e-03
+>  RMS-Disp  < 6.70e-03
+>  Max-Disp  < 1.00e-02
+> 
+> Constraints are requested. The following criterion is added:
+>  Max Constraint Violation (in Angstroms/degrees) < 1.00e-02 
+> === End Optimization Info ===
+WARN: Mole.unit (angstrom) is changed to Bohr
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    0 : Gradient = 4.883e-05/9.959e-05 (rms/max) Energy = -706.2499822914
+Hessian Eigenvalues: 2.30000e-02 2.30000e-02 2.30000e-02 ... 4.82754e-01 5.39764e-01 7.48803e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    1 : Displace = [0m4.245e-02[0m/[0m6.677e-02[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m5.152e-03[0m/[0m1.590e-02[0m (rms/max) E (change) = -706.2503621135 ([91m-3.798e-04[0m) Quality = [91m-0.587[0m
+Hessian Eigenvalues: 2.24854e-02 2.30000e-02 2.30000e-02 ... 4.85277e-01 5.39770e-01 7.52414e-01
+<<< Enforcing constraint satisfaction >>>
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    2 : Displace = [0m2.169e-02[0m/[0m3.938e-02[0m (rms/max) Trust = 2.122e-02 ([91m-[0m) Grad_T = [0m3.616e-03[0m/[0m1.107e-02[0m (rms/max) E (change) = -706.2506686924 ([0m-3.066e-04[0m) Quality = [0m0.876[0m
+Hessian Eigenvalues: 2.28047e-02 2.29990e-02 2.30000e-02 ... 5.39090e-01 6.63467e-01 7.40245e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    3 : Displace = [0m3.289e-02[0m/[0m5.350e-02[0m (rms/max) Trust = 3.001e-02 ([92m+[0m) Grad_T = [0m2.501e-03[0m/[0m6.034e-03[0m (rms/max) E (change) = -706.2506745569 ([0m-5.865e-06[0m) Quality = [0m0.012[0m
+Hessian Eigenvalues: 2.20358e-02 2.29983e-02 2.30170e-02 ... 5.39210e-01 7.37968e-01 9.47338e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    4 : Displace = [0m1.631e-02[0m/[0m4.397e-02[0m (rms/max) Trust = 1.501e-02 ([91m-[0m) Grad_T = [92m1.654e-03[0m/[0m4.114e-03[0m (rms/max) E (change) = -706.2509422194 ([0m-2.677e-04[0m) Quality = [0m0.642[0m
+Hessian Eigenvalues: 2.21576e-02 2.30002e-02 2.30241e-02 ... 5.41962e-01 7.37688e-01 1.13000e+00
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    5 : Displace = [0m1.443e-02[0m/[0m2.268e-02[0m (rms/max) Trust = 1.501e-02 (=) Grad_T = [92m1.359e-03[0m/[0m3.364e-03[0m (rms/max) E (change) = -706.2509538443 ([0m-1.162e-05[0m) Quality = [0m0.071[0m
+Hessian Eigenvalues: 2.18093e-02 2.29707e-02 2.30020e-02 ... 6.84832e-01 7.58953e-01 9.95442e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    6 : Displace = [0m6.746e-03[0m/[0m1.336e-02[0m (rms/max) Trust = 7.216e-03 ([91m-[0m) Grad_T = [92m4.723e-04[0m/[92m9.860e-04[0m (rms/max) E (change) = -706.2510236866 ([0m-6.984e-05[0m) Quality = [0m1.017[0m
+Hessian Eigenvalues: 2.15954e-02 2.29434e-02 2.30021e-02 ... 6.62742e-01 7.50308e-01 1.00419e+00
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    7 : Displace = [0m7.262e-03[0m/[0m1.210e-02[0m (rms/max) Trust = 1.021e-02 ([92m+[0m) Grad_T = [92m1.956e-04[0m/[92m3.570e-04[0m (rms/max) E (change) = -706.2510530932 ([0m-2.941e-05[0m) Quality = [0m1.507[0m
+Hessian Eigenvalues: 8.05798e-03 2.28370e-02 2.30509e-02 ... 7.12465e-01 7.96361e-01 1.00863e+00
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    8 : Displace = [0m1.294e-02[0m/[0m2.127e-02[0m (rms/max) Trust = 1.443e-02 ([92m+[0m) Grad_T = [92m3.209e-04[0m/[92m6.597e-04[0m (rms/max) E (change) = -706.2510823308 ([0m-2.924e-05[0m) Quality = [0m1.329[0m
+Hessian Eigenvalues: 4.65595e-03 2.28235e-02 2.30903e-02 ... 7.20599e-01 8.55454e-01 1.00710e+00
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    9 : Displace = [0m1.005e-02[0m/[0m1.773e-02[0m (rms/max) Trust = 2.041e-02 ([92m+[0m) Grad_T = [92m2.377e-04[0m/[92m5.153e-04[0m (rms/max) E (change) = -706.2510926958 ([0m-1.037e-05[0m) Quality = [0m1.116[0m
+Hessian Eigenvalues: 3.83878e-03 2.25900e-02 2.31001e-02 ... 7.08405e-01 7.72984e-01 1.00695e+00
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   10 : Displace = [92m5.022e-03[0m/[92m9.039e-03[0m (rms/max) Trust = 2.887e-02 ([92m+[0m) Grad_T = [92m1.218e-04[0m/[92m2.788e-04[0m (rms/max) E (change) = -706.2510965759 ([0m-3.880e-06[0m) Quality = [0m0.994[0m
+Hessian Eigenvalues: 3.98472e-03 1.91242e-02 2.31240e-02 ... 7.04174e-01 7.62291e-01 1.00732e+00
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   11 : Displace = [92m1.970e-03[0m/[92m3.389e-03[0m (rms/max) Trust = 4.082e-02 ([92m+[0m) Grad_T = [92m6.730e-05[0m/[92m1.431e-04[0m (rms/max) E (change) = -706.2510984906 ([0m-1.915e-06[0m) Quality = [0m1.464[0m
+Hessian Eigenvalues: 3.99639e-03 8.45091e-03 2.31550e-02 ... 7.12759e-01 7.91004e-01 1.01573e+00
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   12 : Displace = [92m4.448e-03[0m/[92m8.881e-03[0m (rms/max) Trust = 5.773e-02 ([92m+[0m) Grad_T = [92m1.130e-04[0m/[92m2.532e-04[0m (rms/max) E (change) = -706.2511007970 ([0m-2.306e-06[0m) Quality = [0m1.403[0m
+Hessian Eigenvalues: 3.30517e-03 5.58430e-03 2.32579e-02 ... 7.14933e-01 7.94450e-01 1.01524e+00
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   13 : Displace = [92m5.379e-03[0m/[0m1.135e-02[0m (rms/max) Trust = 8.164e-02 ([92m+[0m) Grad_T = [92m1.098e-04[0m/[92m2.643e-04[0m (rms/max) E (change) = -706.2511023491 ([0m-1.552e-06[0m) Quality = [0m1.315[0m
+Hessian Eigenvalues: 2.44997e-03 5.55556e-03 2.31828e-02 ... 6.99964e-01 7.62498e-01 1.01715e+00
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   14 : Displace = [92m4.148e-03[0m/[92m8.724e-03[0m (rms/max) Trust = 1.155e-01 ([92m+[0m) Grad_T = [92m6.384e-05[0m/[92m1.363e-04[0m (rms/max) E (change) = -706.2511033451 ([92m-9.959e-07[0m) Quality = [0m1.274[0m
+Hessian Eigenvalues: 2.44997e-03 5.55556e-03 2.31828e-02 ... 6.99964e-01 7.62498e-01 1.01715e+00
+Converged! =D
+
+    #==========================================================================#
+    #| If this code has benefited your research, please support us by citing: |#
+    #|                                                                        |#
+    #| Wang, L.-P.; Song, C.C. (2016) "Geometry optimization made simple with |#
+    #| translation and rotation coordinates", J. Chem, Phys. 144, 214108.     |#
+    #| http://dx.doi.org/10.1063/1.4952956                                    |#
+    #==========================================================================#
+    Time elapsed since start of run_optimizer: 449.401 seconds
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+output file: qm/small/ACR_14.scan08.pyscf.log
+output file: qm/small/ACR_14.scan08.final.log
+SCAN qm/small/ACR_14 1.900 -706.25110335  -10.68
+geometric-optimize called with the following command line:
+qm/run_scan_ts.py qm/small/ACR_14.xyz qm/small/ACR_14 8 3 2.9,2.7,2.5,2.4,2.3,2.2,2.1,2.0,1.9,1.85
+
+                                        [91m())))))))))))))))/[0m                     
+                                    [91m())))))))))))))))))))))))),[0m                
+                                [91m*)))))))))))))))))))))))))))))))))[0m             
+                        [94m#,[0m    [91m()))))))))/[0m                [91m.)))))))))),[0m          
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m.))))))))*[0m        
+                      [94m*%%%%%%,[0m  [91m))[0m              [93m..[0m              [91m,))))))).[0m      
+                        [94m*%%%%%%,[0m         [93m***************/.[0m        [91m.)))))))[0m     
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m/*********************.[0m       [91m)))))))[0m    
+              [94m.%%%%%%#[0m      [94m*%%%%%%,[0m  [93m*******/,[0m     [93m**********,[0m      [91m.))))))[0m   
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**[0m              [93m********[0m      [91m.))))))[0m  
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m,******[0m      [91m/)))))[0m  
+        [94m%%%%%%[0m      [94m.%%%%%%#[0m      [94m*%%%%%%,[0m    [92m,/////.[0m       [93m******[0m      [91m))))))[0m 
+      [94m#%[0m      [94m%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////,[0m      [93m*****/[0m     [91m,)))))[0m 
+    [94m#%%[0m  [94m%%%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+  [94m#%%%%.[0m      [94m%%%%%#[0m      [94m/%%%%%%*[0m      [94m#%%%%%%[0m   [92m/////)[0m     [93m******[0m      [91m))))),[0m
+    [94m#%%%%##%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+      [94m##[0m     [94m%%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////.[0m      [93m*****/[0m     [91m,)))))[0m 
+        [94m#%%%%#[0m      [94m/%%%%%%/[0m      [94m(%%%%%%[0m      [92m/)/)//[0m       [93m******[0m      [91m))))))[0m 
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m*******[0m      [91m))))))[0m  
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**.[0m             [93m/*******[0m      [91m.))))))[0m  
+              [94m*%%%%%%/[0m      [94m(%%%%%%[0m   [93m********/*..,*/*********[0m       [91m*))))))[0m   
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m*********************/[0m        [91m)))))))[0m    
+                        [94m*%%%%%%,[0m         [93m,**************/[0m         [91m,))))))/[0m     
+                      [94m(%%%%%%[0m   [91m()[0m                              [91m))))))))[0m       
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m,)))))))),[0m        
+                        [94m#,[0m    [91m())))))))))[0m                [91m,)))))))))).[0m          
+                                 [91m()))))))))))))))))))))))))))))))/[0m             
+                                    [91m())))))))))))))))))))))))).[0m                
+                                         [91m())))))))))))))),[0m                     
+
+-=# [1;94m geomeTRIC started. Version: 1.1.1 [0m #=-
+Current date and time: 2026-12-13 07:27:56
+#========================================================#
+#| [92m    Arguments passed to driver run_optimizer():     [0m |#
+#========================================================#
+constraints               qm/small/ACR_14.scan09.constraints.txt 
+convergence_set           GAU_LOOSE 
+customengine              <pyscf.geomopt.geometric_solver.PySCFEngine object at 0x7b22cf4237f0> 
+enforce                   0.1 
+input                     /tmp/tmpswh85x74/8597d347-a8a4-400c-a0bb-c1fc2fd67d99 
+logIni                    /home/ubuntu/repos/aldh5a1-qm/env/lib/python3.10/site-packages/pyscf/geomopt/log.ini 
+maxiter                   60 
+prefix                    qm/small/ACR_14.scan09 
+----------------------------------------------------------
+Custom engine selected.
+$set
+distance 9 4 1.8500
+Bonds will be generated from interatomic distances less than 1.20 times sum of covalent radii
+48 internal coordinates being used (instead of 48 Cartesians)
+Internal coordinate system (atoms numbered from 1):
+Distance 4-9
+Distance 1-2
+Distance 2-3
+Distance 2-5
+Distance 3-4
+Distance 3-6
+Distance 4-7
+Distance 4-8
+Distance 9-10
+Distance 10-11
+Distance 10-12
+Distance 10-13
+Distance 14-15
+Distance 14-16
+Angle 1-2-5
+Angle 3-2-5
+Angle 2-3-6
+Angle 4-3-6
+Angle 3-4-7
+Angle 3-4-8
+Angle 3-4-9
+Angle 7-4-8
+Angle 7-4-9
+Angle 8-4-9
+Angle 4-9-10
+Angle 9-10-11
+Angle 9-10-12
+Angle 9-10-13
+Angle 11-10-12
+Angle 11-10-13
+Angle 12-10-13
+Angle 15-14-16
+Out-of-Plane 2-1-3-5
+Out-of-Plane 3-2-4-6
+Dihedral 1-2-3-4
+Dihedral 1-2-3-6
+Dihedral 5-2-3-4
+Dihedral 5-2-3-6
+Dihedral 2-3-4-7
+Dihedral 2-3-4-8
+Dihedral 2-3-4-9
+Dihedral 6-3-4-7
+Dihedral 6-3-4-8
+Dihedral 6-3-4-9
+Dihedral 3-4-9-10
+Dihedral 7-4-9-10
+Dihedral 8-4-9-10
+Dihedral 4-9-10-11
+Dihedral 4-9-10-12
+Dihedral 4-9-10-13
+Translation-X 1-13
+Translation-X 14-16
+Translation-Y 1-13
+Translation-Y 14-16
+Translation-Z 1-13
+Translation-Z 14-16
+Rotation-A 1-13
+Rotation-A 14-16
+Rotation-B 1-13
+Rotation-B 14-16
+Rotation-C 1-13
+Rotation-C 14-16
+<class 'geometric.internal.Distance'> : 14
+<class 'geometric.internal.Angle'> : 18
+<class 'geometric.internal.OutOfPlane'> : 2
+<class 'geometric.internal.Dihedral'> : 16
+<class 'geometric.internal.TranslationX'> : 2
+<class 'geometric.internal.TranslationY'> : 2
+<class 'geometric.internal.TranslationZ'> : 2
+<class 'geometric.internal.RotationA'> : 2
+<class 'geometric.internal.RotationB'> : 2
+<class 'geometric.internal.RotationC'> : 2
+Constraint                         Current      Target       Diff.
+Distance 4-9                       1.90000     1.85000     0.05000
+> ===== Optimization Info: ====
+> Job type: Energy minimization
+> Maximum number of optimization cycles: 60
+> Initial / maximum trust radius (Angstrom): 0.100 / 0.300
+> Convergence Criteria:
+> Will converge when all 5 criteria are reached:
+>  |Delta-E| < 1.00e-06
+>  RMS-Ortho-Grad < 1.70e-03
+>  Max-Ortho-Grad < 2.50e-03
+>  RMS-Disp  < 6.70e-03
+>  Max-Disp  < 1.00e-02
+> 
+> Constraints are requested. The following criterion is added:
+>  Max Constraint Violation (in Angstroms/degrees) < 1.00e-02 
+> === End Optimization Info ===
+WARN: Mole.unit (angstrom) is changed to Bohr
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    0 : Gradient = 6.692e-05/1.428e-04 (rms/max) Energy = -706.2511033468
+Hessian Eigenvalues: 2.30000e-02 2.30000e-02 2.30000e-02 ... 4.90677e-01 5.39782e-01 7.36977e-01
+<<< Enforcing constraint satisfaction >>>
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    1 : Displace = [0m2.110e-02[0m/[0m3.358e-02[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m2.454e-03[0m/[0m7.688e-03[0m (rms/max) E (change) = -706.2504085654 ([0m+6.948e-04[0m) Quality = [0m0.740[0m
+Hessian Eigenvalues: 2.27991e-02 2.30000e-02 2.30000e-02 ... 4.91886e-01 5.39790e-01 7.38798e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    2 : Displace = [0m3.203e-02[0m/[0m6.117e-02[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [92m1.331e-03[0m/[0m2.525e-03[0m (rms/max) E (change) = -706.2504536771 ([0m-4.511e-05[0m) Quality = [0m0.288[0m
+Hessian Eigenvalues: 2.07370e-02 2.30000e-02 2.30016e-02 ... 5.38893e-01 6.60692e-01 7.38738e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    3 : Displace = [0m2.760e-02[0m/[0m5.937e-02[0m (rms/max) Trust = 1.000e-01 (=) Grad_T = [0m2.691e-03[0m/[0m6.719e-03[0m (rms/max) E (change) = -706.2502022610 ([91m+2.514e-04[0m) Quality = [91m-1.230[0m
+[93mRejecting step - quality is lower than -1.0[0m
+Hessian Eigenvalues: 2.07370e-02 2.30000e-02 2.30016e-02 ... 5.38893e-01 6.60692e-01 7.38738e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    4 : Displace = [0m1.365e-02[0m/[0m3.027e-02[0m (rms/max) Trust = 1.380e-02 ([1;91mx[0m) Grad_T = [92m9.293e-04[0m/[92m1.802e-03[0m (rms/max) E (change) = -706.2505292819 ([0m-7.560e-05[0m) Quality = [0m0.543[0m
+Hessian Eigenvalues: 2.11751e-02 2.29986e-02 2.30021e-02 ... 5.39284e-01 7.35709e-01 1.00382e+00
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    5 : Displace = [0m1.475e-02[0m/[0m3.362e-02[0m (rms/max) Trust = 1.380e-02 (=) Grad_T = [92m1.584e-03[0m/[0m3.519e-03[0m (rms/max) E (change) = -706.2504819424 ([91m+4.734e-05[0m) Quality = [91m-0.562[0m
+Hessian Eigenvalues: 2.10913e-02 2.30002e-02 2.30473e-02 ... 5.70156e-01 7.43822e-01 1.00437e+00
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    6 : Displace = [0m6.739e-03[0m/[0m1.396e-02[0m (rms/max) Trust = 6.899e-03 ([91m-[0m) Grad_T = [92m3.728e-04[0m/[92m8.270e-04[0m (rms/max) E (change) = -706.2505607643 ([0m-7.882e-05[0m) Quality = [0m0.848[0m
+Hessian Eigenvalues: 2.10597e-02 2.29969e-02 2.30090e-02 ... 6.60078e-01 7.57711e-01 9.80305e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    7 : Displace = [0m1.057e-02[0m/[0m2.191e-02[0m (rms/max) Trust = 9.756e-03 ([92m+[0m) Grad_T = [92m4.364e-04[0m/[92m1.052e-03[0m (rms/max) E (change) = -706.2505605018 ([92m+2.625e-07[0m) Quality = [91m-0.011[0m
+Hessian Eigenvalues: 2.04447e-02 2.27831e-02 2.30035e-02 ... 6.61920e-01 7.58127e-01 9.79575e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    8 : Displace = [92m4.941e-03[0m/[92m9.933e-03[0m (rms/max) Trust = 4.878e-03 ([91m-[0m) Grad_T = [92m8.365e-05[0m/[92m1.471e-04[0m (rms/max) E (change) = -706.2505741153 ([0m-1.361e-05[0m) Quality = [0m1.082[0m
+Hessian Eigenvalues: 1.88352e-02 2.26184e-02 2.30033e-02 ... 6.66458e-01 7.58508e-01 9.81801e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step    9 : Displace = [92m2.038e-03[0m/[92m3.626e-03[0m (rms/max) Trust = 6.899e-03 ([92m+[0m) Grad_T = [92m5.341e-05[0m/[92m8.729e-05[0m (rms/max) E (change) = -706.2505763024 ([0m-2.187e-06[0m) Quality = [0m1.760[0m
+Hessian Eigenvalues: 4.85134e-03 2.25348e-02 2.30504e-02 ... 6.64314e-01 7.59277e-01 9.79730e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   10 : Displace = [0m7.548e-03[0m/[0m1.448e-02[0m (rms/max) Trust = 9.756e-03 ([92m+[0m) Grad_T = [92m6.853e-05[0m/[92m1.555e-04[0m (rms/max) E (change) = -706.2505801447 ([0m-3.842e-06[0m) Quality = [0m1.217[0m
+Hessian Eigenvalues: 3.73186e-03 2.25291e-02 2.32018e-02 ... 6.64059e-01 7.59194e-01 9.79273e-01
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+Step   11 : Displace = [92m2.995e-03[0m/[92m5.793e-03[0m (rms/max) Trust = 1.380e-02 ([92m+[0m) Grad_T = [92m1.116e-04[0m/[92m2.844e-04[0m (rms/max) E (change) = -706.2505811242 ([92m-9.795e-07[0m) Quality = [0m1.161[0m
+Hessian Eigenvalues: 3.73186e-03 2.25291e-02 2.32018e-02 ... 6.64059e-01 7.59194e-01 9.79273e-01
+Converged! =D
+
+    #==========================================================================#
+    #| If this code has benefited your research, please support us by citing: |#
+    #|                                                                        |#
+    #| Wang, L.-P.; Song, C.C. (2016) "Geometry optimization made simple with |#
+    #| translation and rotation coordinates", J. Chem, Phys. 144, 214108.     |#
+    #| http://dx.doi.org/10.1063/1.4952956                                    |#
+    #==========================================================================#
+    Time elapsed since start of run_optimizer: 378.933 seconds
+WARN: PCM is an experimental feature. It is still in testing.
+Features and APIs may be changed in the future.
+output file: qm/small/ACR_14.scan09.pyscf.log
+output file: qm/small/ACR_14.scan09.final.log
+SCAN qm/small/ACR_14 1.850 -706.25058112  -10.35
+NO INTERIOR MAXIMUM along scan; stopping

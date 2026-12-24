@@ -1,0 +1,12 @@
+{
+  "pyscf": "2.11.0",
+  "gpu4pyscf-cuda12x": "1.9.3",
+  "cupy-cuda12x": "14.2.0",
+  "geometric": "1.1.1",
+  "pyscf-dispersion": "1.7.0",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "rdkit": "2026.9.2",
+  "biopython": "1.88",
+  "cutensor-cu12": "2.9.0"
+}

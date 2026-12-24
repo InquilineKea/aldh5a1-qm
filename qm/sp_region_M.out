@@ -1,0 +1,9 @@
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: qm/sp_region.json.log
+SP qm/region/aTHA_M.xyz b3lyp-d3bj/def2-svp -3668.4849352215438 True 789
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+overwrite output file: qm/sp_region.json.log
+SP qm/region/aHT.TS_M.xyz b3lyp-d3bj/def2-svp -3668.461012686405 True 751
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+overwrite output file: qm/sp_region.json.log
+SP qm/region/aHT.fwd_M.xyz b3lyp-d3bj/def2-svp -3668.5068328449393 True 754

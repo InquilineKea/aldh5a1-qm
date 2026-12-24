@@ -1,0 +1,20 @@
+{
+  "qm/region/aTHA_L.xyz": {
+    "energy": null,
+    "converged": false,
+    "error": "CUDARuntimeError('cudaErrorMemoryAllocation: out of memory')",
+    "wall_s": 59.065064668655396
+  },
+  "qm/region/aHT.TS_L.xyz": {
+    "energy": null,
+    "converged": false,
+    "error": "CUDARuntimeError('cudaErrorMemoryAllocation: out of memory')",
+    "wall_s": 58.0917866230011
+  },
+  "qm/region/aHT.fwd_L.xyz": {
+    "energy": null,
+    "converged": false,
+    "error": "CUDARuntimeError('cudaErrorMemoryAllocation: out of memory')",
+    "wall_s": 57.88495349884033
+  }
+}

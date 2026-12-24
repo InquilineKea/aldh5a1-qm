@@ -1,0 +1,16 @@
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: qm/ssa_R/dft/aHT.TS.pyscf.log
+TSSTEP   0 E -1921.42816146 gmax 1.84e-03 grms 3.26e-04 followed-mode eig -0.12109 (index 0) n_neg 2 |dx| 0.1000
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+overwrite output file: qm/ssa_R/dft/aHT.TS.pyscf.log
+TSSTEP   1 E -1921.42815965 gmax 1.80e-03 grms 3.20e-04 followed-mode eig -0.12109 (index 0) n_neg 1 |dx| 0.1000
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+overwrite output file: qm/ssa_R/dft/aHT.TS.pyscf.log
+TSSTEP   2 E -1921.42815640 gmax 1.55e-03 grms 3.01e-04 followed-mode eig -0.12109 (index 0) n_neg 1 |dx| 0.1000
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+overwrite output file: qm/ssa_R/dft/aHT.TS.pyscf.log
+TSSTEP   3 E -1921.42815223 gmax 1.23e-03 grms 2.26e-04 followed-mode eig -0.12106 (index 0) n_neg 1 |dx| 0.1000
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+overwrite output file: qm/ssa_R/dft/aHT.TS.pyscf.log
+TSSTEP   4 E -1921.42813859 gmax 1.76e-04 grms 3.62e-05 followed-mode eig -0.12005 (index 0) n_neg 2 |dx| 0.1000
+qm/ssa_R/dft/aHT.TS E -1921.428138592431 conv True

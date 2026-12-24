@@ -1,0 +1,50 @@
+/home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/gpu4pyscf/lib/cutensor.py:154: UserWarning: using cupy as the tensor contraction engine.
+  warnings.warn(f'using {contract_engine} as the tensor contraction engine.')
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+output file: run/R_RC.freq.log
+Traceback (most recent call last):
+  File "/home/ubuntu/repos/aldh5a1/freq.py", line 7, in <module>
+    fr,H,info,mode,act=partial_hessian_freqs(mf,m['frozen']); m.update(info); m['freqs_cm1']=[float(x) for x in fr]; m['energy_freqjob']=e; m['hessian_method']='analytic (GPU4PySCF), fresh process'
+  File "/home/ubuntu/repos/aldh5a1/qm/common.py", line 49, in partial_hessian_freqs
+    mol=mf.mol; h=mf.Hessian(); h.auxbasis_response=2; H=h.kernel(); 
+  File "/home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/gpu4pyscf/solvent/hessian/pcm.py", line 1338, in kernel
+    self.de_solute = super().kernel(*args, **kwargs)
+  File "/home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/gpu4pyscf/hessian/rhf.py", line 831, in kernel
+    de = hessobj.hess_elec(mo_energy, mo_coeff, mo_occ, atmlst=atmlst)
+  File "/home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/gpu4pyscf/hessian/rhf.py", line 74, in hess_elec
+    de2 = hessobj.partial_hess_elec(mo_energy, mo_coeff, mo_occ, atmlst,
+  File "/home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/gpu4pyscf/df/hessian/rks.py", line 64, in partial_hess_elec
+    de2 = df_rhf_hess._jk_energy_per_atom(intopt, dm0, 1., hyb, verbose=log)
+  File "/home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/gpu4pyscf/df/hessian/rhf.py", line 558, in _jk_energy_per_atom
+    results = multi_gpu.run(proc, args=(occ_batch_iter,), non_blocking=True)
+  File "/home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/gpu4pyscf/lib/multi_gpu.py", line 37, in run
+    return [func(*args, **kwargs)]
+  File "/home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/gpu4pyscf/df/hessian/rhf.py", line 504, in proc
+    contract('pxrij,qyrij->pqxy', j3c_oo_atm_w, j3c_oo_atm, -.5*k_factor,
+  File "/home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/gpu4pyscf/lib/cutensor.py", line 157, in contract
+    return _contract_einsum(pattern, a, b, alpha, beta, out, einsum)
+  File "/home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/gpu4pyscf/lib/cutensor.py", line 63, in _contract_einsum
+    tmp = einsum(pattern, a, b)
+  File "/home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/cupy/linalg/_einsum.py", line 672, in einsum
+    arr_out, sub_out = reduced_binary_einsum(
+  File "/home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/cupy/linalg/_einsum.py", line 413, in reduced_binary_einsum
+    tmp0, shapes0 = _flatten_transpose(arr0, [bs0, ts0, cs0])
+  File "/home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/cupy/linalg/_einsum.py", line 298, in _flatten_transpose
+    a.transpose(transpose_axes).reshape(
+  File "cupy/_core/core.pyx", line 1041, in cupy._core.core._ndarray_base.reshape
+  File "cupy/_core/_routines_manipulation.pyx", line 93, in cupy._core._routines_manipulation._ndarray_reshape
+  File "cupy/_core/_routines_manipulation.pyx", line 376, in cupy._core._routines_manipulation._reshape
+  File "cupy/_core/core.pyx", line 887, in cupy._core.core._ndarray_base.copy
+  File "cupy/_core/core.pyx", line 811, in cupy._core.core._ndarray_base.astype
+  File "cupy/_core/core.pyx", line 770, in cupy._core.core._ndarray_base._astype
+  File "cupy/_core/core.pyx", line 176, in cupy._core.core.ndarray.__new__
+  File "cupy/_core/core.pyx", line 282, in cupy._core.core._ndarray_base._init
+  File "cupy/cuda/memory.pyx", line 904, in cupy.cuda.memory.alloc
+  File "/home/ubuntu/repos/aldh5a1/env/lib/python3.10/site-packages/gpu4pyscf/lib/cupy_helper.py", line 1261, in malloc
+    return cuda_malloc(size)
+  File "cupy/cuda/memory.pyx", line 769, in cupy.cuda.memory._malloc
+  File "cupy/cuda/memory.pyx", line 770, in cupy.cuda.memory._malloc
+  File "cupy/cuda/memory.pyx", line 119, in cupy.cuda.memory.Memory.__init__
+  File "cupy_backends/cuda/api/runtime.pyx", line 519, in cupy_backends.cuda.api.runtime.malloc
+  File "cupy_backends/cuda/api/runtime.pyx", line 146, in cupy_backends.cuda.api.runtime.check_status
+cupy_backends.cuda.api.runtime.CUDARuntimeError: cudaErrorMemoryAllocation: out of memory
