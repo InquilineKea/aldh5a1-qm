@@ -11,6 +11,7 @@ It is not experimental evidence of human enzyme turnover or inhibition.
 - [Experimental sources](evidence/README.md): human studies, rodent observations and structure provenance.
 - [Environment recipes](README_env.md): QM/MD software and the GPU memory workaround.
 - [Extension scope](EXTENSIONS.md): HNE TS refinement, adduct reversal/protonation and water-mediated proton transfer/product detachment.
+- [Reading the frequency results](INTERPRETING.md): what imaginary modes of different sizes mean and how the status labels are defined.
 - [Publication inventory](publication/README.md): what is versioned here versus staged for Zenodo.
 
 ## Interpretation rules
