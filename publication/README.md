@@ -25,6 +25,20 @@ session prompts, installation logs, temporary directories and credentials. Faile
 scientific calculations, unconverged structures and ambiguous saddle candidates
 are retained. Source PDBs remain credited to their original depositors.
 
+## User-authorized conversation transcript
+
+At the user's explicit request, [CONVERSATION.md](CONVERSATION.md) preserves the
+user-visible message bodies verbatim, including their scientific questions and
+explanatory answers, plus recorded question-card options and selections. Speaker
+headings and UTC timestamps are added for navigation. Its header gives the fixed
+snapshot cutoff and verification scope.
+
+This is an explicit exception for public conversation text in GitHub, not for
+internal instructions, private reasoning, tool logs, identity metadata or secrets.
+Those remain excluded. Existing Zenodo archive candidates predate this transcript
+and are unchanged. Earlier provisional or incorrect statements are retained as a
+historical record; the audited report and extension notes govern interpretation.
+
 ## Audit changes from the session's earlier report
 
 - Two independent MD velocity seeds per variant; four correlated site/seed observations.
