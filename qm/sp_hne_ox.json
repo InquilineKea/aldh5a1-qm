@@ -1,0 +1,30 @@
+{
+ "qm/hne/HOXc.rev.opt.xyz": {
+  "b3lyp-d3bj/def2-svp": -2043.1747948726495,
+  "b3lyp-d3bj/def2-tzvp": -2045.1807780644601,
+  "pbe0-d3bj/def2-tzvp": -2043.0405545080607,
+  "wb97x-d3bj/def2-tzvp": -2045.6577929285452,
+  "m062x-d3zero/def2-tzvp": -2044.2859365382765
+ },
+ "qm/hne/HOXc.Rsoft.fwd.opt.xyz": {
+  "b3lyp-d3bj/def2-svp": -2043.1748687959573,
+  "b3lyp-d3bj/def2-tzvp": -2045.1809992877645,
+  "pbe0-d3bj/def2-tzvp": -2043.0407281521793,
+  "wb97x-d3bj/def2-tzvp": -2045.6580112452154,
+  "m062x-d3zero/def2-tzvp": -2044.2860082440793
+ },
+ "qm/hne/HOXc.TS.opt.xyz": {
+  "b3lyp-d3bj/def2-svp": -2043.1337760385688,
+  "b3lyp-d3bj/def2-tzvp": -2045.1390519917325,
+  "pbe0-d3bj/def2-tzvp": -2043.0025461117636,
+  "wb97x-d3bj/def2-tzvp": -2045.6077586256479,
+  "m062x-d3zero/def2-tzvp": -2044.237961629631
+ },
+ "qm/hne/HOXc.fwd.opt.xyz": {
+  "b3lyp-d3bj/def2-svp": -2043.1880242581367,
+  "b3lyp-d3bj/def2-tzvp": -2045.196079031047,
+  "pbe0-d3bj/def2-tzvp": -2043.0578901986546,
+  "wb97x-d3bj/def2-tzvp": -2045.6774103937441,
+  "m062x-d3zero/def2-tzvp": -2044.303752815862
+ }
+}

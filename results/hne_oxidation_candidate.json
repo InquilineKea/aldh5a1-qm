@@ -51,14 +51,16 @@
     },
     {
       "tag": "qm/hne/HOXc.fwd",
-      "status": "frequency_pending",
-      "energy_Eh": -2043.188024258173,
+      "status": "one_negative_mode",
+      "energy_Eh": -2043.1880242581358,
       "geometry_converged": true,
-      "frequency_scf_converged": null,
-      "raw_negative_cm1": null,
-      "zpe_Eh": null,
-      "gvib_correction_Eh": null,
-      "hessian_present": false,
+      "frequency_scf_converged": true,
+      "raw_negative_cm1": [
+        -11.106066999033697
+      ],
+      "zpe_Eh": 0.5365199369216199,
+      "gvib_correction_Eh": 0.5099338347323434,
+      "hessian_present": true,
       "hessian_projection_source": null
     }
   ],
@@ -68,21 +70,36 @@
       "status": "one_negative_mode",
       "delta_E_kcal_mol": 0.0,
       "delta_ZPE_kcal_mol": 0.0,
-      "delta_Gvib_kcal_mol": 0.0
+      "delta_Gvib_kcal_mol": 0.0,
+      "b3lyp-d3bj/def2-svp": 0.0,
+      "b3lyp-d3bj/def2-tzvp": 0.0,
+      "pbe0-d3bj/def2-tzvp": 0.0,
+      "wb97x-d3bj/def2-tzvp": 0.0,
+      "m062x-d3zero/def2-tzvp": 0.0
     },
     {
       "state": "qm/hne/HOXc.TS",
       "status": "ambiguous_multiple_negative_modes",
       "delta_E_kcal_mol": 25.73970806567927,
       "delta_ZPE_kcal_mol": -2.6532374249455652,
-      "delta_Gvib_kcal_mol": -1.0369740820728406
+      "delta_Gvib_kcal_mol": -1.0369740820728406,
+      "b3lyp-d3bj/def2-svp": 25.739708064537837,
+      "b3lyp-d3bj/def2-tzvp": 26.183507034303723,
+      "pbe0-d3bj/def2-tzvp": 23.850629756178115,
+      "wb97x-d3bj/def2-tzvp": 31.397000393934555,
+      "m062x-d3zero/def2-tzvp": 30.104710936701302
     },
     {
       "state": "qm/hne/HOXc.fwd",
-      "status": "frequency_pending",
-      "delta_E_kcal_mol": -8.301565093492382,
-      "delta_ZPE_kcal_mol": null,
-      "delta_Gvib_kcal_mol": null
+      "status": "one_negative_mode",
+      "delta_E_kcal_mol": -8.301565070093003,
+      "delta_ZPE_kcal_mol": -0.20447800750376818,
+      "delta_Gvib_kcal_mol": -0.19129022740380866,
+      "b3lyp-d3bj/def2-svp": -8.301565072375869,
+      "b3lyp-d3bj/def2-tzvp": -9.601501892457414,
+      "pbe0-d3bj/def2-tzvp": -10.87831053672143,
+      "wb97x-d3bj/def2-tzvp": -12.310145778268193,
+      "m062x-d3zero/def2-tzvp": -11.179883439571318
     }
   ],
   "cautions": [

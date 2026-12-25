@@ -88,11 +88,27 @@ At B3LYP-D3BJ/def2-SVP/C-PCM(4), the candidate lies 25.7 kcal/mol above the
 connected noncovalent reactant; the forward thioester/NADH endpoint lies
 8.3 kcal/mol below it. These are electronic candidate-state differences, not
 validated activation free energies. The saddle retains negative modes at
-−1119.6, −25.2 and −16.9 cm⁻¹. The reactant endpoint has an additional
-−26.8 cm⁻¹ Glu306 torsion and is not a frequency-confirmed minimum. Displacements
-in both directions are queued for tighter optimisation (`GAU_TIGHT`). The product
-Hessian and multi-method checks are pending. Extra soft negative modes are not
-discarded to claim validation.
+−1119.6, −25.2 and −16.9 cm⁻¹. The reactant endpoint has a −26.8 cm⁻¹
+Glu306 torsion. Displacing along it and reoptimising with `GAU_TIGHT`
+(`HOXc.Rsoft.fwd`, `HOXc.Rsoft.rev`) lowers the energy by only 0.05–0.06 kcal/mol;
+the `HOXc.Rsoft.fwd` Hessian still has one mode at −15.3 cm⁻¹. The product
+endpoint has one mode at −11.1 cm⁻¹. Neither endpoint is a clean
+frequency-confirmed minimum, and extra soft negative modes are not discarded
+to claim validation. `HOXc.Rsoft.rev` has no Hessian.
+
+Single points on these geometries (`qm/sp_hne_ox.json`; kcal/mol relative to
+`HOXc.Rsoft.fwd`, electronic energies only):
+
+| Method | Saddle candidate | Thioester + NADH |
+|---|---:|---:|
+| B3LYP-D3BJ/def2-SVP | 25.8 | −8.3 |
+| B3LYP-D3BJ/def2-TZVP | 26.3 | −9.5 |
+| PBE0-D3BJ/def2-TZVP | 24.0 | −10.8 |
+| ωB97X-D3BJ/def2-TZVP | 31.5 | −12.2 |
+| M06-2X-D3(0)/def2-TZVP | 30.2 | −11.1 |
+
+The 24–32 kcal/mol spread is a method sensitivity range for an ambiguous
+saddle, not a confidence interval or an activation free energy.
 
 Endpoint relaxation gives S–C1 = 3.86 Å in the reactant and 1.80 Å in the product;
 the aldehydic hydrogen is bonded to NAD C4 in the product. These are local

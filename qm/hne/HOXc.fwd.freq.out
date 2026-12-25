@@ -1,0 +1,5 @@
+WARN: eps_optical was not specified for eps=4. The optical dielectric constant of water (1.78) is applied in the non-equilibrium solvation. Please set .eps_optical to the square of the refractive index of the solvent in use.
+WARN: DFTD3 does not support analytical Hessian, using finite difference
+WARN: Mole.unit (angstrom) is changed to Bohr
+output file: qm/hne/HOXc.fwd.freq.log
+qm/hne/HOXc.fwd E -2043.1880242581358 freq lowest [-11.106066999033697, 10.085542035868766, 19.17959776624954, 22.61127600365505] nimag 0 ZPE 0.5365199369216199 Gcorr 0.5099338347323434 t 8592
