@@ -98,5 +98,28 @@
       ]
     ],
     "scope": "local anchor detachment, not off-rate"
+  },
+  {
+    "name": "product_relay",
+    "input": "qm/extensions/product_relay.R.xyz",
+    "product": "qm/extensions/product_relay.P.xyz",
+    "moves": [
+      {
+        "h": 41,
+        "donor": 18,
+        "acceptor": 83,
+        "reactant_bond": 0.98,
+        "product_bond": 0.98
+      },
+      {
+        "h": 84,
+        "donor": 83,
+        "acceptor": 11,
+        "reactant_bond": 0.98,
+        "product_bond": 1.35
+      }
+    ],
+    "charge": 0,
+    "natoms": 86
   }
 ]

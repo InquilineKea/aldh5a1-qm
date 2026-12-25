@@ -1,8 +1,9 @@
-"""usage: run_opt.py IN.xyz TAG [--set i j d ...] [--ts] [--freq] [--charge q] [--xc XC]
+"""usage: run_opt.py IN.xyz TAG [--set i j d ...] [--ts] [--freq] [--charge q] [--xc XC] [--convergence GAU_TIGHT]
 Constrained/frozen-atom optimization (geomeTRIC + GPU4PySCF), optional TS search and partial-Hessian frequencies."""
 import sys,argparse; sys.path.insert(0,'qm'); from common import *
 ap=argparse.ArgumentParser(); ap.add_argument('inp'); ap.add_argument('tag'); ap.add_argument('--set',nargs=3,action='append',default=[])
 ap.add_argument('--ts',action='store_true'); ap.add_argument('--freq',action='store_true'); ap.add_argument('--charge',type=int); ap.add_argument('--xc',default='b3lyp-d3bj'); ap.add_argument('--maxsteps',type=int,default=200)
+ap.add_argument('--convergence',choices=('GAU_LOOSE','GAU','GAU_TIGHT'))
 a=ap.parse_args(); at,meta=load(a.inp)
 if a.charge is not None: meta['charge']=a.charge
 sets=[(int(i),int(j),float(d)) for i,j,d in a.set]; hess=None
@@ -11,7 +12,7 @@ if a.ts:
     fr,H,info,mode,act=partial_hessian_freqs(mf,[]); print('initial Hessian lowest',fr[:3],flush=True)
     # geomeTRIC needs full Cartesian Hessian
     hess=H
-at2,m,mf=optimize(at,meta,a.tag,xc=a.xc,sets=sets,ts=a.ts,hess=hess,maxsteps=a.maxsteps)
+at2,m,mf=optimize(at,meta,a.tag,xc=a.xc,sets=sets,ts=a.ts,hess=hess,maxsteps=a.maxsteps,convergence=a.convergence)
 print(a.tag,'E',m['energy'],'conv',m['converged'],'wall',m['wall_s'],flush=True)
 if a.freq or a.ts:
     fr,H,info,mode,act=partial_hessian_freqs(mf,meta['frozen']); m.update(info); m['freqs_cm1']=[float(x) for x in fr]

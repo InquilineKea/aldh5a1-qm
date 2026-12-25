@@ -96,7 +96,8 @@
 "method": "offset search with heavy-atom clash penalty",
 "score": 0.0003488048129037766,
 "experimentally_resolved": false,
-"refinement": "geometric clash penalty only, not a physical energy"
+"refinement": "geometric clash penalty only, not a physical energy",
+"refinement_starts": 1
 },
 "product_state": "Cys340-S(-) / Glu306-H, NAD+, SSA(-), one modelled bridging water",
 "proton_relay": [

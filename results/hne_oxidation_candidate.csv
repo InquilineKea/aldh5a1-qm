@@ -1,0 +1,4 @@
+state,status,delta_E_kcal_mol,delta_ZPE_kcal_mol,delta_Gvib_kcal_mol
+qm/hne/HOXc.rev,one_negative_mode,0.0,0.0,0.0
+qm/hne/HOXc.TS,ambiguous_multiple_negative_modes,25.73970806567927,-2.6532374249455652,-1.0369740820728406
+qm/hne/HOXc.fwd,frequency_pending,-8.301565093492382,,

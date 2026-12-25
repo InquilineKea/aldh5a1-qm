@@ -31,23 +31,25 @@ def fresh(path):
     m['source'] = path; m['status'] = 'modelled_starting_guess'
     return at, m
 
-def waters(at, m, donor, acceptor, n):
+def waters(at, m, donor, acceptor, n, donor_h=None):
     """Search bridge offsets; avoid heavy-atom clashes, orient donor Hs along relay."""
     d, a = at[donor][1], at[acceptor][1]
     axis = unit(a-d); u = perpendicular(axis); v = np.cross(axis, u)
     heavy = np.array([x for i, (s, x) in enumerate(at) if s != 'H' and i not in (donor, acceptor)])
     best = None
+    seeds = []
     for radius in (0., .35, .7, 1.0, 1.4, 1.8, 2.2):
         for phi in np.linspace(0, 2*np.pi, 24, endpoint=False):
             pts = [d+(a-d)*t + radius*np.sin(np.pi*t)*(np.cos(phi)*u+np.sin(phi)*v)
                    for t in np.linspace(0,1,n+2)[1:-1]]
+            seeds.append(np.array(pts).reshape(-1))
             distances = np.linalg.norm(np.array(pts)[:,None]-heavy[None,:],axis=2)
             score = np.square(np.maximum(2.35-distances,0)).sum() + .02*radius**2
             for k, pos in enumerate(pts):
                 toward = unit((pts[k+1] if k+1<n else a)-pos)
                 hp = pos + .98*toward
                 for i,(symbol,x) in enumerate(at):
-                    if i not in (donor,acceptor):
+                    if i not in (donor,acceptor,donor_h):
                         minimum = 1.35 if symbol=='H' else 1.55
                         score += 5*max(minimum-np.linalg.norm(hp-x),0)**2
             if at[acceptor][0]=='C':
@@ -59,7 +61,7 @@ def waters(at, m, donor, acceptor, n):
             if best is None or score < best[0]: best = score, pts
     from scipy.optimize import minimize
     fixed_h = np.array([x for i,(symbol,x) in enumerate(at)
-                        if symbol=='H' and m['labels'][i] not in ('GLU306:OE2-H','CYS340:SG-H')])
+                        if symbol=='H' and i!=donor_h and m['labels'][i] not in ('GLU306:OE2-H','CYS340:SG-H')])
     def objective(flat):
         points=flat.reshape(n,3)
         dd=np.linalg.norm(points[:,None]-heavy[None,:],axis=2)
@@ -67,6 +69,7 @@ def waters(at, m, donor, acceptor, n):
         chain=np.vstack([d,points,a]);lengths=np.linalg.norm(np.diff(chain,axis=0),axis=1)
         desired=np.full(n+1,2.85)
         if at[donor][0]=='S':desired[0]=3.2
+        if at[acceptor][0]=='S':desired[-1]=3.2
         penalty+=3*np.square(lengths-desired).sum()
         for k,pos in enumerate(points):
             hp=pos+.98*unit(chain[k+2]-pos)
@@ -75,7 +78,12 @@ def waters(at, m, donor, acceptor, n):
             hp=a+1.10*unit(points[-1]-a)
             penalty+=20*np.square(np.maximum(1.5-np.linalg.norm(fixed_h-hp,axis=1),0)).sum()
         return float(penalty)
-    refined=minimize(objective,np.array(best[1]).reshape(-1),method='L-BFGS-B',options={'maxiter':300})
+    if donor_h is None:
+        starts=[np.array(best[1]).reshape(-1)]
+    else:
+        starts=sorted(seeds,key=objective)[:8]
+    refined=min((minimize(objective,start,method='L-BFGS-B',options={'maxiter':300}) for start in starts),
+                key=lambda result: result.fun)
     pts=list(refined.x.reshape(n,3));indices=[]
     for k, pos in enumerate(pts):
         toward = unit((pts[k+1] if k+1<n else a)-pos)
@@ -91,7 +99,8 @@ def waters(at, m, donor, acceptor, n):
         indices.append((o,h))
     m['bridge_placement']={'waters':n,'method':'offset search with heavy-atom clash penalty',
                            'score':float(objective(refined.x)),'experimentally_resolved':False,
-                           'refinement':'geometric clash penalty only, not a physical energy'}
+                           'refinement':'geometric clash penalty only, not a physical energy',
+                           'refinement_starts':len(starts)}
     return indices
 
 def write_pair(name, at, m, moves):
@@ -151,5 +160,14 @@ m['detachment_coordinates']=[[m['labels'].index('SSA:C1'),m['labels'].index(l)] 
 save(str(OUT/'product_anchors.R.xyz'),at,m,'MODELLED local product-detachment seed; no release free energy')
 jobs.append({'name':'product_anchors','input':str(OUT/'product_anchors.R.xyz'),'natoms':len(at),'charge':m['charge'],
              'coordinates':m['detachment_coordinates'],'scope':'local anchor detachment, not off-rate'})
+# The hydrolysis water is now part of succinate; add a separate relay water.
+d=m['labels'].index('GLU306:OE2'); h=m['labels'].index('WAT:H2'); a=m['labels'].index('CYS340:SG')
+[(o,wh)]=waters(at,m,d,a,1,donor_h=h)
+at[h]=('H',at[d][1]+.98*unit(at[o][1]-at[d][1]))
+m.update(state='Hydrolysis product monoanion / Cys340(-) / Glu306-H; anchors and one added relay water; NADH omitted',
+         product_state='Hydrolysis product monoanion / Cys340-SH / Glu306(-); identical anchors and relay water; NADH omitted')
+m['source'] += '; separate modelled water for Glu306-to-Cys340 proton return'
+jobs.append(write_pair('product_relay',at,m,[{'h':h,'donor':d,'acceptor':o,'reactant_bond':.98,'product_bond':.98},
+                                            {'h':wh,'donor':o,'acceptor':a,'reactant_bond':.98,'product_bond':1.35}]))
 (OUT/'models.json').write_text(json.dumps(jobs,indent=2)+'\n')
 for j in jobs:print(j['name'],j['natoms'],'atoms, charge',j['charge'])

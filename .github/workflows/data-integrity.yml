@@ -18,3 +18,5 @@ jobs:
           diff results/ssa_profiles.csv reproduced-results/ssa_profiles.csv
       - name: Recompute acrolein reverse barriers
         run: python scripts/reverse_barriers.py
+      - name: Test conservative extension summaries
+        run: python scripts/test_extension_summary.py

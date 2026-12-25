@@ -92,7 +92,8 @@
 "method": "offset search with heavy-atom clash penalty",
 "score": 2.2367856893621143,
 "experimentally_resolved": false,
-"refinement": "geometric clash penalty only, not a physical energy"
+"refinement": "geometric clash penalty only, not a physical energy",
+"refinement_starts": 1
 },
 "product_state": "ACR C2-protonated Michael adduct / Glu306(-), two relay waters",
 "proton_relay": [
