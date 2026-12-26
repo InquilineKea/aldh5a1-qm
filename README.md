@@ -1,9 +1,40 @@
 # ALDH5A1: aldehyde oxidation and competing covalent chemistry
 
 **Preliminary, AI-assisted computational research; not peer reviewed.**
+The calculations, code and prose here were produced by the Devin coding agent
+over 2026-12-13 to 2026-12-25. The human contribution was the specification:
+the question, the chemical steps to examine, the variants to compare, and the
+rule that bound poses are not evidence of turnover. No result below has been
+independently checked.
+
 This repository contains inputs, structures, frequency results and analysis code
 for human ALDH5A1 (SSADH) QM-cluster models and exploratory dimer MD.
 It is not experimental evidence of human enzyme turnover or inhibition.
+
+## What is and is not established
+
+Read this before any table. The file count is large because computed geometries,
+Hessians and logs are kept; the number of settled questions is small.
+
+| Question asked | Status |
+|---|---|
+| Does Cys340 attack the aldehyde, and at what cost? | **Not computed.** The S-C scan showed no interior maximum before it was stopped, so this step has no barrier at any level. Half the productive pathway is therefore missing. |
+| Hydride transfer to NAD+ for succinic semialdehyde | **Partial.** 5.4 to 11.5 kcal/mol from the thiohemiacetal across functionals, but the saddle point is **ambiguous** by this repository's own definition: two extra soft modes (-19, -5 cm-1) besides the 871i reaction mode. The thiohemiacetal itself keeps a -21 cm-1 mode, so it is not a confirmed minimum either. |
+| Which protonation state is the resting state? | **Undecided.** The two states are within 5 kcal/mol and the sign flips with functional and basis set. |
+| Does an enal prefer Michael addition over oxidation? | **Established for acrolein only**, where both transition states are validated and Michael addition is 6 to 11 lower with every functional. Crotonaldehyde's oxidation TS is not validated. |
+| Is HNE a substrate or an inhibitor? | **Not established.** Neither HNE barrier is a validated transition state; both numbers are bounds from coarse scans. No selectivity follows from them. |
+| Do H180Y and P182L change the barrier? | **Unresolved.** 82 WT-versus-variant active-site comparisons, none above noise, from four site/seed observations that are not four independent simulations. No variant-specific QM barriers were computed, deliberately: with pose retention this noisy, a barrier on one snapshot would measure the snapshot. |
+| Is the Cys340-Cys342 disulfide real? | **Yes, from experiment** (structure 2W8N), not from this work. The computed closure path is a three-residue model with no Glu306, no NAD+ and no protein field. |
+
+Two further limits apply to every number here. Nothing in this repository is a
+free energy of the enzyme reaction: there is no conformational sampling of the
+reacting system. And the hydride barrier moves between 4.2 and 15.0 kcal/mol
+depending only on how the surrounding shell is treated, so the cluster size is
+not converged.
+
+Closing the two open chemistry questions means new transition-state searches and
+IRC work, which is days of compute. None of it was done when this summary was
+written.
 
 ## Start here
 
