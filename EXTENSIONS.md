@@ -148,6 +148,24 @@ to the first scan point) does not give a usable Michael path:
   2.75 Å geometry (`--start 5`); the partial files are in
   `qm/hne/interrupted_20261225/`.
 
+### Relay endpoint optimisations: endpoint differences only
+
+`relay_endpoints.json` (from `scripts/collect_extensions.py`) records each
+relay pair and refuses an energy difference unless composition, charge, frozen
+coordinates, method, proton ledger, geometry/SCF convergence and the intended
+protonation all match. Current B3LYP-D3BJ/def2-SVP electronic differences,
+product minus reactant, without frequencies or a connecting path:
+
+| Pair | ΔE, kcal/mol | Geometry caveat |
+|---|---:|---|
+| Cys340-SH → water → Glu306 (66 atoms) | −16.8 | Reactant lost the S–H···water contact (S···O 4.5 Å); a second reactant seed built on the product heavy-atom pose (`cys_relay.RnearP`) is queued |
+| HNE enolate → C2-protonated adduct (81 atoms) | −15.6 | Product needed a continuation run (`hne_c2_relay.Pcont`; the first 100-step run is kept as unconverged). The donor water leaves C2 after transfer (O···C2 5.6 Å); in the reactant its H···C2 distance is 2.5 Å |
+
+These are not barriers, not reverse barriers and not evidence of irreversible
+adduction. An interrupted acrolein product optimisation is kept in
+`qm/extensions/interrupted_20261226/` (verbose logs, archive only) and was
+restarted from its input.
+
 Reproduce the evolving candidate table with:
 
 ```sh

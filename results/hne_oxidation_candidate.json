@@ -15,6 +15,7 @@
       "status": "one_negative_mode",
       "energy_Eh": -2043.1747948726522,
       "geometry_converged": true,
+      "geometry_scf_converged": true,
       "frequency_scf_converged": true,
       "raw_negative_cm1": [
         -26.78940360741699
@@ -29,6 +30,7 @@
       "status": "ambiguous_multiple_negative_modes",
       "energy_Eh": -2043.1337760385697,
       "geometry_converged": true,
+      "geometry_scf_converged": null,
       "frequency_scf_converged": true,
       "raw_negative_cm1": [
         -1119.5773699957977,
@@ -54,6 +56,7 @@
       "status": "one_negative_mode",
       "energy_Eh": -2043.1880242581358,
       "geometry_converged": true,
+      "geometry_scf_converged": true,
       "frequency_scf_converged": true,
       "raw_negative_cm1": [
         -11.106066999033697
