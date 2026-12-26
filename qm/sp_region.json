@@ -1,0 +1,26 @@
+{
+ "qm/region/aTHA_M.xyz": {
+  "b3lyp-d3bj/def2-svp": -3668.4849352215438
+ },
+ "qm/region/aHT.TS_M.xyz": {
+  "b3lyp-d3bj/def2-svp": -3668.461012686405
+ },
+ "qm/region/aHT.fwd_M.xyz": {
+  "b3lyp-d3bj/def2-svp": -3668.5068328449393
+ },
+ "qm/region_ownenv/aHT.TS_M.xyz": {
+  "b3lyp-d3bj/def2-svp": -3668.4771812630365
+ },
+ "qm/region_ownenv/aHT.fwd_M.xyz": {
+  "b3lyp-d3bj/def2-svp": -3668.525292290753
+ },
+ "qm/region/aTHA_L.xyz": {
+  "b3lyp-d3bj/def2-svp": null
+ },
+ "qm/region/aHT.TS_L.xyz": {
+  "b3lyp-d3bj/def2-svp": null
+ },
+ "qm/region/aHT.fwd_L.xyz": {
+  "b3lyp-d3bj/def2-svp": null
+ }
+}

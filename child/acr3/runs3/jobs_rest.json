@@ -1,0 +1,10 @@
+[
+{"id":"M_TSp_disp","argv":["env/bin/python","qm/displace_mode.py","runs3/CRO_14.TS2.opt.xyz","runs3/CRO_14.TS2.hessian.npy","0","0.2","runs3/CRO_14.TS2p.start.xyz"],"log":"runs3/CRO_14.TS2.disp.out"},
+{"id":"M_TSm_disp","argv":["env/bin/python","qm/displace_mode.py","runs3/CRO_14.TS2.opt.xyz","runs3/CRO_14.TS2.hessian.npy","0","-0.2","runs3/CRO_14.TS2m.start.xyz"],"log":"runs3/CRO_14.TS2.disp.out"},
+{"id":"M_TSp_opt","argv":["env/bin/python","qm/run_opt.py","runs3/CRO_14.TS2p.start.xyz","runs3/CRO_14.TS2p","--maxsteps","150"],"log":"runs3/CRO_14.TS2p.out"},
+{"id":"M_TSm_opt","argv":["env/bin/python","qm/run_opt.py","runs3/CRO_14.TS2m.start.xyz","runs3/CRO_14.TS2m","--maxsteps","150"],"log":"runs3/CRO_14.TS2m.out"},
+{"id":"HT_relax","argv":["env/bin/python","runs3/run_min.py","runs3/CRO_HT.relaxR.start.xyz","runs3/CRO_HT.relaxR","--set","52","42","1.399","--set","49","52","1.281","--maxsteps","30"],"log":"runs3/CRO_HT.relaxR.out"},
+{"id":"HT_guess_freq","argv":["env/bin/python","qm/run_freq.py","runs3/CRO_HT.relaxR.opt.xyz"],"log":"runs3/CRO_HT.relaxR.freq.out"},
+{"id":"HT_TS","argv":["env/bin/python","runs3/run_ts_resume.py","runs3/CRO_HT.relaxR.opt.xyz","runs3/CRO_HT.TS","--hess","runs3/CRO_HT.relaxR.hessian.npy","--maxsteps","60"],"log":"runs3/CRO_HT.TS.out"},
+{"id":"HT_TS_freq","argv":["env/bin/python","qm/run_freq.py","runs3/CRO_HT.TS.opt.xyz"],"log":"runs3/CRO_HT.TS.freq.out"}
+]

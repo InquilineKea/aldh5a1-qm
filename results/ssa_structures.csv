@@ -1,0 +1,81 @@
+structure,natoms,charge,n_frozen,energy_Eh,opt_converged,has_freq,n_neg_modes,lowest3_cm1,zpe_Eh,gvib_corr_Eh,hessian,state
+qm/hyd/dft/B.RC,42,-2,9,-1540.119232900748,True,False,,,,,False,"deacylation model B: thioester, Glu306(-), water, no nicotinamide"
+qm/hyd/dft/BAT.scan00,42,-2,9,-1540.0896539915339,False,False,,,,,False,"deacylation model B: thioester, Glu306(-), water, no nicotinamide"
+qm/hyd/dft/BAT.scan01,42,-2,9,-1540.0837916001742,False,False,,,,,False,"deacylation model B: thioester, Glu306(-), water, no nicotinamide"
+qm/hyd/dft/C.RC,45,-2,9,-1579.4112880732507,True,True,1,-8.5 13.2 18.4,0.2857645400920666,0.268289136826201,True,"deacylation model C: thioester, Glu306(-) with CB, water, no nicotinamide"
+qm/hyd/dft/CAT.scan00,45,-2,9,-1579.402495088416,False,False,,,,,False,"deacylation model C: thioester, Glu306(-) with CB, water, no nicotinamide"
+qm/hyd/dft/CAT.scan01,45,-2,9,-1579.400914338489,True,False,,,,,False,"deacylation model C: thioester, Glu306(-) with CB, water, no nicotinamide"
+qm/hyd/dft/CAT.scan02,45,-2,9,-1579.3948235902947,True,False,,,,,False,"deacylation model C: thioester, Glu306(-) with CB, water, no nicotinamide"
+qm/hyd/dft/CAT.scan03,45,-2,9,-1579.3896217755332,True,True,1,-213.8 26.6 36.1,0.2852802566485593,0.2691779424667209,True,"deacylation model C: thioester, Glu306(-) with CB, water, no nicotinamide"
+qm/hyd/dft/CAT.scan04,45,-2,9,-1579.3954486230077,True,False,,,,,False,"deacylation model C: thioester, Glu306(-) with CB, water, no nicotinamide"
+qm/hyd/dft/CAT.scan05,45,-2,9,-1579.4061369247745,True,False,,,,,False,"deacylation model C: thioester, Glu306(-) with CB, water, no nicotinamide"
+qm/hyd/dft/CHY.TS,45,-2,9,-1579.3909520059683,True,True,1,-738.3 17.1 30.3,0.2829817593250527,0.2668140515904979,True,"deacylation model C: thioester, Glu306(-) with CB, water, no nicotinamide"
+qm/hyd/dft/CHY.fwd,45,-2,9,-1579.4153844912425,True,True,1,-30.0 30.1 39.0,0.2863544740108444,0.2693281328990529,True,"deacylation model C: thioester, Glu306(-) with CB, water, no nicotinamide"
+qm/hyd/dft/CHY.rev,45,-2,9,-1579.413701233906,True,True,0,16.9 28.9 42.2,0.28952681774991496,0.27167844321393037,True,"deacylation model C: thioester, Glu306(-) with CB, water, no nicotinamide"
+qm/hyd/dft/GB.scan00,62,-2,12,-1997.3030082436514,False,False,,,,,False,"general-base water attack start (Ow-C 2.21, Ow-OE2 2.49)"
+qm/hyd/dft/HAT.scan00,62,-2,12,-1997.3521341476273,False,False,,,,,False,thioester/NADH/Glu306(-)/H2O
+qm/hyd/dft/HAT.scan01,62,-2,12,-1997.3436694235688,True,False,,,,,False,thioester/NADH/Glu306(-)/H2O
+qm/hyd/dft/HAT.scan02,62,-2,12,-1997.33767922344,True,False,,,,,False,thioester/NADH/Glu306(-)/H2O
+qm/hyd/dft/HAT.scan03,62,-2,12,-1997.3313312609137,True,False,,,,,False,thioester/NADH/Glu306(-)/H2O
+qm/hyd/dft/HAT.scan04,62,-2,12,-1997.32084255686,True,False,,,,,False,thioester/NADH/Glu306(-)/H2O
+qm/hyd/dft/HAT.scan05,62,-2,12,-1997.3117605583725,True,False,,,,,False,thioester/NADH/Glu306(-)/H2O
+qm/hyd/dft/HAT.scan06,62,-2,12,-1997.3036700439286,True,False,,,,,False,thioester/NADH/Glu306(-)/H2O
+qm/hyd/dft/HAT.scan07,62,-2,12,-1997.2961626198687,True,False,,,,,False,thioester/NADH/Glu306(-)/H2O
+qm/hyd/dft/HRC,62,-2,12,-1997.3496695410352,True,False,,,,,False,thioester/NADH/Glu306(-)/H2O
+qm/hyd/dft/TI,62,-2,12,-1997.336486228153,True,False,,,,,False,"tetrahedral intermediate guess: C4(OH)(O-)(S-Cys340), Glu306-OE2-H"
+qm/small/ACR_12.scan00,16,-1,0,-706.2431390999404,True,False,,,,,False,
+qm/small/ACR_12.scan01,16,-1,0,-706.2443045894471,True,False,,,,,False,
+qm/small/ACR_12.scan02,16,-1,0,-706.2443947724487,True,False,,,,,False,
+qm/small/ACR_12.scan03,16,-1,0,-706.243825859466,True,False,,,,,False,
+qm/small/ACR_12.scan04,16,-1,0,-706.2429373294483,True,False,,,,,False,
+qm/small/ACR_12.scan05,16,-1,0,-706.2419409517873,True,False,,,,,False,
+qm/small/ACR_12.scan06,16,-1,0,-706.2406448863487,True,False,,,,,False,
+qm/small/ACR_12.scan07,16,-1,0,-706.2385879714125,True,False,,,,,False,
+qm/small/ACR_12.scan08,16,-1,0,-706.2350008440409,True,False,,,,,False,
+qm/small/ACR_12.scan09,16,-1,0,-706.2322315686727,True,False,,,,,False,
+qm/small/ACR_14.scan00,16,-1,0,-706.2340843686098,True,False,,,,,False,
+qm/small/ACR_14.scan01,16,-1,0,-706.236743554623,True,False,,,,,False,
+qm/small/ACR_14.scan02,16,-1,0,-706.2394465638397,True,False,,,,,False,
+qm/small/ACR_14.scan03,16,-1,0,-706.2409234778644,True,False,,,,,False,
+qm/small/ACR_14.scan04,16,-1,0,-706.2426139240241,True,False,,,,,False,
+qm/small/ACR_14.scan05,16,-1,0,-706.2448680478352,True,False,,,,,False,
+qm/small/ACR_14.scan06,16,-1,0,-706.2475145556336,True,False,,,,,False,
+qm/small/ACR_14.scan07,16,-1,0,-706.2499822913685,True,False,,,,,False,
+qm/small/ACR_14.scan08,16,-1,0,-706.2511033468107,True,False,,,,,False,
+qm/small/ACR_14.scan09,16,-1,0,-706.2505811243008,True,False,,,,,False,
+qm/small/HNE_12.scan00,35,-1,0,-1017.1603488245539,False,False,,,,,False,
+qm/small/HNE_14.scan00,35,-1,0,-1017.1574744550522,True,False,,,,,False,
+qm/small/HNE_14.scan01,35,-1,0,-1017.1588513976051,True,False,,,,,False,
+qm/small/HNE_14.scan02,35,-1,0,-1017.160180347442,True,False,,,,,False,
+qm/small/HNE_14.scan03,35,-1,0,-1017.1607654619443,True,False,,,,,False,
+qm/small/HNE_14.scan04,35,-1,0,-1017.1616495862968,True,False,,,,,False,
+qm/small/HNE_14.scan05,35,-1,0,-1017.1629502925623,True,False,,,,,False,
+qm/small/HNE_14.scan06,35,-1,0,-1017.164437296017,True,False,,,,,False,
+qm/small/HNE_14.scan07,35,-1,0,-1017.1657622973623,True,False,,,,,False,
+qm/small/HNE_14.scan08,35,-1,0,-1017.1661470976704,True,False,,,,,False,
+qm/small/HNE_14.scan09,35,-1,0,-1017.1652248367077,True,False,,,,,False,
+qm/ssa_R/dft/THAc,60,-1,12,-1921.3845778739126,True,False,,,,,False,thiolate/GluH
+qm/ssa_R/dft/aHT.TS,60,-1,12,-1921.4281385931413,True,True,3,-871.1 -18.9 -5.3,0.3844384235370274,0.36630673867085645,True,thiolate/GluH
+qm/ssa_R/dft/aHT.fwd,60,-1,12,-1921.4715569040752,True,True,1,-14.3 29.0 37.3,0.3873077167421108,0.3662989916288502,True,thiolate/GluH
+qm/ssa_R/dft/aHT.rev,60,-1,12,-1921.4380163488972,True,False,,,,,False,thiolate/GluH
+qm/ssa_R/dft/aHT.scan00,60,-1,12,-1921.4369534137504,True,False,,,,,False,thiolate/GluH
+qm/ssa_R/dft/aHT.scan01,60,-1,12,-1921.4337010470315,True,False,,,,,False,thiolate/GluH
+qm/ssa_R/dft/aHT.scan02,60,-1,12,-1921.4291771201981,True,False,,,,,False,thiolate/GluH
+qm/ssa_R/dft/aHT.scan03,60,-1,12,-1921.4281614636825,True,True,2,-997.5 -18.6 5.6,0.3842392351725113,0.3651728667277571,True,thiolate/GluH
+qm/ssa_R/dft/aRC,60,-1,12,-1921.4422290872092,True,True,0,30.1 37.5 41.6,0.3874612908018593,0.3653864946552002,True,thiolate/GluH
+qm/ssa_R/dft/aRC_SH,60,-1,12,-1921.4347977125183,True,True,1,-19.9 18.4 31.9,0.3830910735805184,0.3616187064399611,True,thiol/Glu(-)
+qm/ssa_R/dft/aRCc,60,-1,12,-1921.4416278619597,True,False,,,,,False,thiolate/GluH
+qm/ssa_R/dft/aTHA,60,-1,12,-1921.4388401103245,True,True,1,-21.2 37.3 41.7,0.38856681281436023,0.36890639882637677,True,thiolate/GluH
+qm/ssa_R/dft/uHT.scan00,60,-1,11,-1921.4377974115814,True,False,,,,,False,thiolate/GluH
+qm/ssa_R/dft/uSC.scan00,60,-1,11,-1921.4382200356254,True,False,,,,,False,thiolate/GluH
+qm/ssa_R/dft/uSC.scan01,60,-1,11,-1921.435739820794,True,False,,,,,False,thiolate/GluH
+qm/ssa_R/dft/uSC.scan02,60,-1,11,-1921.4350115111552,True,False,,,,,False,thiolate/GluH
+qm/ssa_R/dft/uSC.scan03,60,-1,11,-1921.4342531942261,True,False,,,,,False,thiolate/GluH
+qm/ssa_R/dft/uTHA,60,-1,11,-1921.438839800259,True,False,,,,,False,thiolate/GluH
+qm/ssa_R/dft/uTHAc,60,-1,11,-1921.4384854369334,True,False,,,,,False,thiolate/GluH
+qm/ssa_S/dft/NADadd,60,-1,12,-1921.452599182992,True,False,,,,,False,thiolate/GluH
+qm/ssa_S/dft/RC,60,-1,12,-1921.4332159043138,True,True,0,12.5 17.4 28.3,0.38561026384735714,0.36215489256781935,True,thiolate/GluH
+qm/ssa_S/dft/SCout.scan00,60,-1,12,-1921.3964010560292,True,False,,,,,False,thiolate/GluH
+qm/ssa_S/dft/SCout.scan01,60,-1,12,-1921.4134803903873,True,False,,,,,False,thiolate/GluH
+qm/ssa_S/dft/SCout.scan02,60,-1,12,-1921.437562070103,True,False,,,,,False,thiolate/GluH
+qm/ssa_S/dft/THAc,60,-1,12,-1921.3849034158684,True,False,,,,,False,thiolate/GluH

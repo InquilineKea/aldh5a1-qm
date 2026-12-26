@@ -1,0 +1,16 @@
+{
+  "scan": "qm/ssa_R/dft/aSC",
+  "target": "qm/ssa_R/dft/aSC_refined",
+  "status": "scan_only",
+  "points": [
+    "qm/ssa_R/dft/aSC.scan00.opt.json",
+    "qm/ssa_R/dft/aSC.scan01.opt.json",
+    "qm/ssa_R/dft/aSC.scan02.opt.json",
+    "qm/ssa_R/dft/aSC.scan03.opt.json",
+    "qm/ssa_R/dft/aSC.scan04.opt.json",
+    "qm/ssa_R/dft/aSC.scan05.opt.json",
+    "qm/ssa_R/dft/aSC.scan06.opt.json"
+  ],
+  "maximum": "qm/ssa_R/dft/aSC.scan06.opt.json",
+  "reason": "No interior maximum in sampled interval"
+}

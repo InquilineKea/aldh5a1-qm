@@ -1,0 +1,33 @@
+{
+"charge": -1,
+"frozen": [],
+"labels": [
+"ACR:O0",
+"ACR:C1",
+"ACR:C2",
+"ACR:C3",
+"ACR:H4",
+"ACR:H5",
+"ACR:H6",
+"ACR:H7",
+"MeS:S",
+"MeS:C",
+"MeS:H",
+"MeS:H",
+"MeS:H",
+"WAT:O",
+"WAT:H",
+"WAT:H"
+],
+"S": 8,
+"target": 3,
+"carbonylC": 1,
+"carbonylO": 0,
+"site": "14",
+"energy": -706.2499822913685,
+"xc": "b3lyp-d3bj",
+"basis": "def2-svp",
+"eps": 4.0,
+"converged": true,
+"wall_s": 537
+}

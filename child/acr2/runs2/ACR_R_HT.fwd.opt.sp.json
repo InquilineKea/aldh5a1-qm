@@ -1,0 +1,22 @@
+{
+ "wb97x-d3bj/def2-tzvp": {
+  "energy": -1734.3144490217455,
+  "converged": true,
+  "wall_s": 344
+ },
+ "m062x/def2-tzvp": {
+  "energy": -1733.2373477926212,
+  "converged": true,
+  "wall_s": 429
+ },
+ "pbe0-d3bj/def2-tzvp": {
+  "energy": -1732.2034938315878,
+  "converged": true,
+  "wall_s": 271
+ },
+ "b3lyp-d3bj/def2-tzvp": {
+  "energy": -1733.9529114032287,
+  "converged": true,
+  "wall_s": 272
+ }
+}

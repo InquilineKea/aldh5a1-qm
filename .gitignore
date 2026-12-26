@@ -1,0 +1,35 @@
+env/
+tools/
+dist/
+bundle/
+prompts/
+*.tgz
+*.tmp/
+__pycache__/
+*.dcd
+*.chk
+# full-text copies of journal articles are not redistributed; see evidence/README.md
+evidence/*.html
+evidence/*.xml
+evidence/*.txt
+child/**/kim2009.*
+child/**/network2024.*
+.venv/
+md/*/system.xml
+# Raw optimiser/install logs and trajectories are preserved in the archival package.
+*.log
+logs/
+*_optim.xyz
+*.xtb/
+md/*/min.pdb
+md/*/topology.pdb
+qm/queue.done
+qm/queue.txt
+reproduced-results/
+reproduced-qm/
+# Full structure snapshots and verbose run logs are in the Zenodo candidates.
+*.pdb
+!structures/NAD_from_*.pdb
+*.out
+!*.freq.out
+*.vdata_first
