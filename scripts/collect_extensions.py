@@ -125,7 +125,7 @@ def collect_relays():
         pair = relay_pair(base + '.R', product)
         pair['all_endpoint_attempts'] = [read_state(str(p)[:-9]) for p in
             sorted(Path('qm/extensions').glob(name + '.*.opt.json'))
-            if p.name[len(name) + 1:].startswith(('R.', 'P.', 'Pcont.'))]
+            if p.name[len(name) + 1:].startswith(('R', 'P'))]
         pairs[name] = pair
     return dict(scope='Modelled water-relay endpoints, not validated paths or minima',
                 pairs=pairs, cautions=[
