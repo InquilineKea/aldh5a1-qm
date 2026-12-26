@@ -9,6 +9,7 @@ keep=[(int(i),int(j),float(d)) for i,j,d in a.keep]; res=[]
 for k,v in enumerate(float(x) for x in a.vals.split(',')):
     if k<a.start:
         at,m=load(f'{a.tag}.scan{k:02d}.opt.xyz')
+        if m.get('xc')!=a.xc or m.get('charge')!=meta['charge'] or m.get('distance_constraints')!=[list(x) for x in [(a.i,a.j,v)]+keep]: sys.exit(f'Scan point {k} was computed with a different method, charge or constraints')
         if m.get('converged') is not True or abs(float(np.linalg.norm(at[a.i][1]-at[a.j][1]))-v)>0.02: sys.exit(f'Cannot reuse scan point {k}')
         res.append((v,m['energy'],at)); print('SCAN %s %.3f %.8f %7.2f (reused)'%(a.tag,v,m['energy'],(m['energy']-res[0][1])*627.509),flush=True); continue
     at,m,mf=optimize(at,meta,f'{a.tag}.scan{k:02d}',xc=a.xc,sets=[(a.i,a.j,v)]+keep,maxsteps=60); res.append((v,m['energy'],at))
