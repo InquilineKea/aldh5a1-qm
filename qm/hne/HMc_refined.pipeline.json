@@ -1,0 +1,18 @@
+{
+  "scan": "qm/hne/HMc",
+  "target": "qm/hne/HMc_refined",
+  "status": "scan_only",
+  "points": [
+    "qm/hne/HMc.scan00.opt.json",
+    "qm/hne/HMc.scan01.opt.json",
+    "qm/hne/HMc.scan02.opt.json",
+    "qm/hne/HMc.scan03.opt.json",
+    "qm/hne/HMc.scan04.opt.json",
+    "qm/hne/HMc.scan05.opt.json",
+    "qm/hne/HMc.scan06.opt.json",
+    "qm/hne/HMc.scan07.opt.json",
+    "qm/hne/HMc.scan08.opt.json"
+  ],
+  "maximum": "qm/hne/HMc.scan06.opt.json",
+  "reason": "Maximum or neighbor is unconverged"
+}

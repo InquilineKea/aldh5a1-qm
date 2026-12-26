@@ -2,11 +2,16 @@
 usage: run_scan_ts.py IN.xyz TAG i j v1,v2,... [--keep i j d]... [--noirc]   (0-based atom indices)"""
 import sys,argparse,copy; sys.path.insert(0,'qm'); from common import *
 ap=argparse.ArgumentParser(); ap.add_argument('inp'); ap.add_argument('tag'); ap.add_argument('i',type=int); ap.add_argument('j',type=int); ap.add_argument('vals')
-ap.add_argument('--keep',nargs=3,action='append',default=[]); ap.add_argument('--noirc',action='store_true'); ap.add_argument('--scanonly',action='store_true'); ap.add_argument('--xc',default='b3lyp-d3bj'); ap.add_argument('--charge',type=int)
+ap.add_argument('--keep',nargs=3,action='append',default=[]); ap.add_argument('--noirc',action='store_true'); ap.add_argument('--scanonly',action='store_true'); ap.add_argument('--xc',default='b3lyp-d3bj'); ap.add_argument('--charge',type=int); ap.add_argument('--start',type=int,default=0,help='reuse completed scan points below this index from disk')
 a=ap.parse_args(); at,meta=load(a.inp)
 if a.charge is not None: meta['charge']=a.charge
 keep=[(int(i),int(j),float(d)) for i,j,d in a.keep]; res=[]
 for k,v in enumerate(float(x) for x in a.vals.split(',')):
+    if k<a.start:
+        at,m=load(f'{a.tag}.scan{k:02d}.opt.xyz')
+        if m.get('xc')!=a.xc or m.get('charge')!=meta['charge'] or m.get('distance_constraints')!=[list(x) for x in [(a.i,a.j,v)]+keep]: sys.exit(f'Scan point {k} was computed with a different method, charge or constraints')
+        if m.get('converged') is not True or abs(float(np.linalg.norm(at[a.i][1]-at[a.j][1]))-v)>0.02: sys.exit(f'Cannot reuse scan point {k}')
+        res.append((v,m['energy'],at)); print('SCAN %s %.3f %.8f %7.2f (reused)'%(a.tag,v,m['energy'],(m['energy']-res[0][1])*627.509),flush=True); continue
     at,m,mf=optimize(at,meta,f'{a.tag}.scan{k:02d}',xc=a.xc,sets=[(a.i,a.j,v)]+keep,maxsteps=60); res.append((v,m['energy'],at))
     print('SCAN %s %.3f %.8f %7.2f'%(a.tag,v,m['energy'],(m['energy']-res[0][1])*627.509),flush=True)
 E=[r[1] for r in res]; k=int(np.argmax(E))
