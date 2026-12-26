@@ -6,8 +6,8 @@ and [EXTENSIONS.md](../EXTENSIONS.md) for the reviewed interpretation and limita
 this transcript does not independently validate any scientific claim.
 
 Published at the user's explicit request on 2026-12-25. This snapshot contains
-60 user/assistant message bodies and one interactive answer event, from
-2026-12-13 04:33:33 UTC through 2026-12-25 21:29:34 UTC. It includes the questions
+65 user/assistant message bodies and one interactive answer event, from
+2026-12-13 04:33:33 UTC through 2026-12-26 17:31:11 UTC. It includes the questions
 about imaginary modes and hydride-transfer frequencies and their original answers.
 
 ## Preservation and exclusions
@@ -742,3 +742,58 @@ ues i prefer the conversation verbatim to be pushed to the github
 ### 061 · Devin · 2026-12-25 21:29:34 UTC
 
 Will do: I'll add the conversation verbatim (your messages and my replies, in order, with timestamps where I have them) as a transcript file in [PR #1](https://github.com/InquilineKea/aldh5a1-qm/pull/1). I'll leave out your email address and internal tool logs, and check the earlier parts of the session against the saved records so nothing is paraphrased.
+
+---
+
+### 062 · Devin · 2026-12-25 21:33:16 UTC
+
+The verbatim conversation is pushed to [PR #1](https://github.com/InquilineKea/aldh5a1-qm/pull/1) as [publication/CONVERSATION.md](https://github.com/InquilineKea/aldh5a1-qm/blob/8d40946aaf19ed19edf806b4e991624a2162ab37/publication/CONVERSATION.md), linked from the README.
+
+- **Contents:** all 60 messages up to your request, plus the question card with its options and your selections, each checked against the recorded session messages. Speaker headings and UTC timestamps are the only additions.
+- **Left out:** your email address and account identifiers, internal tool logs, and the attached files the messages refer to.
+- **Header note:** it is marked as a historical record, since it keeps my earlier statements that were later corrected.
+- **Fixed snapshot:** messages after that point are not in it. I'll refresh it when the HNE Michael results go in.
+
+The PR is still unmerged, so none of this shows on the repository's front page yet. The integrity check for this commit is still running; I'm waiting on it. The HNE Michael scan is at 3 of 9 points.
+
+---
+
+### 063 · Devin · 2026-12-26 02:32:07 UTC
+
+HNE Michael scan, interim (75-atom cluster matched to the oxidation model, B3LYP-D3BJ/def2-SVP; computed, not experimental): pushing Cys340 S toward C3 from this pose costs far more than the earlier estimate.
+
+| S–C3, Å | 4.5 | 4.0 | 3.5 | 3.0 | 2.75 | 2.5 |
+|---|---|---|---|---|---|---|
+| Energy, kcal/mol | 0 | 1.7 | 9.0 | 12.8 | 20.8 | 34.0 |
+
+The earlier scan that gave about 6 kcal/mol used a different HNE tail pose. Here the aldehyde stays in the oxyanion hole and the terminal carbon is held, so HNE has to twist (the C4 hydroxyl moves over 3 Å) to present C3. So the Michael cost depends strongly on the binding pose, and neither number is a barrier. Three points remain (about 3 h); I'll then decide whether this is a transition-state search or a failed path.
+
+---
+
+### 064 · Devin · 2026-12-26 05:15:26 UTC
+
+The matched HNE Michael scan is finished and is a failed path, not a transition state. It is written up in [PR #2](https://github.com/InquilineKea/aldh5a1-qm/pull/2), a new branch since [PR #1](https://github.com/InquilineKea/aldh5a1-qm/pull/1) is merged.
+
+| S–C3, Å | 4.5 | 3.5 | 3.0 | 2.75 | 2.5 | 2.3 | 2.15 | 2.0 |
+|---|---|---|---|---|---|---|---|---|
+| Energy, kcal/mol | 0 | 9.0 | 12.8 | 20.8 | 34.0 | 38.4 (unconverged) | 38.3 | 38.4 |
+
+- **Shape:** it climbs to a flat plateau near 38 kcal/mol with no adduct well, and the structure jumps between 2.5 and 2.3 Å. So there is no maximum to refine.
+- **Cause:** with the aldehyde in the oxidation pose and the tail carbon held, HNE must distort heavily to present C3 to Cys340. The cost is pose strain in the cluster.
+- **Consequence:** HNE Michael versus oxidation selectivity stays unresolved. A Michael path needs its own binding pose, which then cannot share the oxidation model's boundary, so the two would not be strictly comparable.
+
+Computed at B3LYP-D3BJ/def2-SVP on a modelled pose; not human kinetic evidence. Wording is in <ref_snippet file="/home/ubuntu/repos/aldh5a1-qm/EXTENSIONS.md" lines="120-149" live="true"/>.
+
+Now running: the Cys340 → water → Glu306 proton-relay model, then the C2-protonation and product-release models. I'm waiting on the PR's checks.
+
+---
+
+### 065 · Devin · 2026-12-26 05:17:27 UTC
+
+Automated review found one issue in [PR #2](https://github.com/InquilineKea/aldh5a1-qm/pull/2): the new scan-resume option could reuse saved points computed with a different functional. Fixed and pushed; it now refuses to resume unless method, charge and constraints match. This did not affect the HNE scan, which used one method throughout. I'm waiting on the PR's checks again; the proton-relay calculation continues.
+
+---
+
+### 066 · Devin · 2026-12-26 17:31:11 UTC
+
+The HNE C2-protonated adduct retained its C–H bond, but optimization hit the step limit; it is not yet a converged endpoint or evidence of irreversible trapping. I’ll continue from its saved geometry; [PR #2](https://github.com/InquilineKea/aldh5a1-qm/pull/2) now passes both checks.
