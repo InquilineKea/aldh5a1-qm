@@ -1,0 +1,113 @@
+{
+  "scope": "HNE oxidation matched-boundary candidate; not a validated barrier or enzyme free energy",
+  "reference": "qm/hne/HOXc.rev",
+  "boundary": {
+    "matched": true,
+    "max_frozen_coordinate_difference_A": 0.002544567051167391,
+    "numerical_tolerance_A": 0.005,
+    "natoms": 75,
+    "charge": 0,
+    "n_frozen": 12
+  },
+  "states": [
+    {
+      "tag": "qm/hne/HOXc.rev",
+      "status": "one_negative_mode",
+      "energy_Eh": -2043.1747948726522,
+      "geometry_converged": true,
+      "frequency_scf_converged": true,
+      "raw_negative_cm1": [
+        -26.78940360741699
+      ],
+      "zpe_Eh": 0.5368457933548751,
+      "gvib_correction_Eh": 0.5102386751011407,
+      "hessian_present": true,
+      "hessian_projection_source": null
+    },
+    {
+      "tag": "qm/hne/HOXc.TS",
+      "status": "ambiguous_multiple_negative_modes",
+      "energy_Eh": -2043.1337760385697,
+      "geometry_converged": true,
+      "frequency_scf_converged": true,
+      "raw_negative_cm1": [
+        -1119.5773699957977,
+        -25.21886007787503,
+        -16.92985100598544
+      ],
+      "zpe_Eh": 0.5326175905548449,
+      "gvib_correction_Eh": 0.5085861517814574,
+      "hessian_present": true,
+      "hessian_projection_source": {
+        "tag": "qm/hne/HOX.TS",
+        "xyz_sha256": "16dd925b6777b392b685654706558fb0d05bfe9f8e6f63c51dc952481e799542",
+        "hessian_sha256": "d67e63cec06235ca284c7b1c45d3155abf215a95f3a07df9d49a6a26440d7a55",
+        "added_frozen_labels": [
+          "HNE:C9"
+        ],
+        "new_electronic_calculation": false,
+        "geometry_changed": false
+      }
+    },
+    {
+      "tag": "qm/hne/HOXc.fwd",
+      "status": "one_negative_mode",
+      "energy_Eh": -2043.1880242581358,
+      "geometry_converged": true,
+      "frequency_scf_converged": true,
+      "raw_negative_cm1": [
+        -11.106066999033697
+      ],
+      "zpe_Eh": 0.5365199369216199,
+      "gvib_correction_Eh": 0.5099338347323434,
+      "hessian_present": true,
+      "hessian_projection_source": null
+    }
+  ],
+  "profile": [
+    {
+      "state": "qm/hne/HOXc.rev",
+      "status": "one_negative_mode",
+      "delta_E_kcal_mol": 0.0,
+      "delta_ZPE_kcal_mol": 0.0,
+      "delta_Gvib_kcal_mol": 0.0,
+      "b3lyp-d3bj/def2-svp": 0.0,
+      "b3lyp-d3bj/def2-tzvp": 0.0,
+      "pbe0-d3bj/def2-tzvp": 0.0,
+      "wb97x-d3bj/def2-tzvp": 0.0,
+      "m062x-d3zero/def2-tzvp": 0.0
+    },
+    {
+      "state": "qm/hne/HOXc.TS",
+      "status": "ambiguous_multiple_negative_modes",
+      "delta_E_kcal_mol": 25.73970806567927,
+      "delta_ZPE_kcal_mol": -2.6532374249455652,
+      "delta_Gvib_kcal_mol": -1.0369740820728406,
+      "b3lyp-d3bj/def2-svp": 25.739708064537837,
+      "b3lyp-d3bj/def2-tzvp": 26.183507034303723,
+      "pbe0-d3bj/def2-tzvp": 23.850629756178115,
+      "wb97x-d3bj/def2-tzvp": 31.397000393934555,
+      "m062x-d3zero/def2-tzvp": 30.104710936701302
+    },
+    {
+      "state": "qm/hne/HOXc.fwd",
+      "status": "one_negative_mode",
+      "delta_E_kcal_mol": -8.301565070093003,
+      "delta_ZPE_kcal_mol": -0.20447800750376818,
+      "delta_Gvib_kcal_mol": -0.19129022740380866,
+      "b3lyp-d3bj/def2-svp": -8.301565072375869,
+      "b3lyp-d3bj/def2-tzvp": -9.601501892457414,
+      "pbe0-d3bj/def2-tzvp": -10.87831053672143,
+      "wb97x-d3bj/def2-tzvp": -12.310145778268193,
+      "m062x-d3zero/def2-tzvp": -11.179883439571318
+    }
+  ],
+  "cautions": [
+    "Multiple negative modes preclude a clean first-order saddle claim.",
+    "Endpoint relaxations are local connectivity checks, not a full IRC.",
+    "ZPE/Gvib differences omit negative modes; Gvib uses a 100 cm^-1 floor.",
+    "Gvib is vibrational-only, not a complete Gibbs free energy.",
+    "Additional frozen C9 removes tail translation; it is a model assumption.",
+    "No HNE oxidation/Michael selectivity is established."
+  ]
+}

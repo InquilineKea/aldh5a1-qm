@@ -1,0 +1,15 @@
+$freeze
+xyz 1
+xyz 2
+xyz 6
+xyz 8
+xyz 13
+xyz 16
+xyz 20
+xyz 23
+xyz 29
+xyz 31
+xyz 32
+xyz 48
+$set
+distance 60 57 1.5000

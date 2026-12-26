@@ -1,0 +1,22 @@
+name: Data integrity
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  offline-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Check versioned geometry and metadata
+        run: python scripts/check_publication.py
+      - name: Regenerate parent numerical profiles
+        run: |
+          python scripts/collect.py --output-dir reproduced-results
+          diff results/ssa_profiles.csv reproduced-results/ssa_profiles.csv
+      - name: Recompute acrolein reverse barriers
+        run: python scripts/reverse_barriers.py
+      - name: Test conservative extension summaries
+        run: python scripts/test_extension_summary.py

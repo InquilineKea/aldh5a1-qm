@@ -1,0 +1,4 @@
+3.750 -1895.59234667 0.29 conv=True
+3.600 -1895.59183453 0.61 conv=True
+3.500 -1895.59168312 0.71 conv=True
+scan maximum at 3.500 (not a TS)

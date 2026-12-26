@@ -1,0 +1,105 @@
+[
+ {
+  "id": "HT_TS2",
+  "argv": [
+   "env/bin/python",
+   "runs3/run_ts_resume.py",
+   "runs3/CRO_HT.TS2.start.xyz",
+   "runs3/CRO_HT.TS2",
+   "--hess",
+   "runs3/CRO_HT.TS.hessian.npy",
+   "--maxsteps",
+   "40",
+   "--trust",
+   "0.05"
+  ],
+  "log": "runs3/CRO_HT.TS2.out"
+ },
+ {
+  "id": "HT_TS2_freq",
+  "argv": [
+   "env/bin/python",
+   "qm/run_freq.py",
+   "runs3/CRO_HT.TS2.opt.xyz"
+  ],
+  "log": "runs3/CRO_HT.TS2.freq.out"
+ },
+ {
+  "id": "HT_TS2p_disp",
+  "argv": [
+   "env/bin/python",
+   "qm/displace_mode.py",
+   "runs3/CRO_HT.TS2.opt.xyz",
+   "runs3/CRO_HT.TS2.hessian.npy",
+   "0",
+   "0.2",
+   "runs3/CRO_HT.TS2p.start.xyz"
+  ],
+  "log": "runs3/CRO_HT.TS2.disp.out"
+ },
+ {
+  "id": "HT_TS2m_disp",
+  "argv": [
+   "env/bin/python",
+   "qm/displace_mode.py",
+   "runs3/CRO_HT.TS2.opt.xyz",
+   "runs3/CRO_HT.TS2.hessian.npy",
+   "0",
+   "-0.2",
+   "runs3/CRO_HT.TS2m.start.xyz"
+  ],
+  "log": "runs3/CRO_HT.TS2.disp.out"
+ },
+ {
+  "id": "HT_TS2p_opt",
+  "argv": [
+   "env/bin/python",
+   "qm/run_opt.py",
+   "runs3/CRO_HT.TS2p.start.xyz",
+   "runs3/CRO_HT.TS2p",
+   "--maxsteps",
+   "150"
+  ],
+  "log": "runs3/CRO_HT.TS2p.out"
+ },
+ {
+  "id": "HT_TS2m_opt",
+  "argv": [
+   "env/bin/python",
+   "qm/run_opt.py",
+   "runs3/CRO_HT.TS2m.start.xyz",
+   "runs3/CRO_HT.TS2m",
+   "--maxsteps",
+   "150"
+  ],
+  "log": "runs3/CRO_HT.TS2m.out"
+ },
+ {
+  "id": "THAc_opt",
+  "argv": [
+   "env/bin/python",
+   "qm/run_opt.py",
+   "runs3/CRO_THAcR.start.xyz",
+   "runs3/CRO_THAcR",
+   "--set",
+   "11",
+   "49",
+   "1.95",
+   "--maxsteps",
+   "60"
+  ],
+  "log": "runs3/CRO_THAcR.out"
+ },
+ {
+  "id": "THA_free",
+  "argv": [
+   "env/bin/python",
+   "qm/run_opt.py",
+   "runs3/CRO_THAcR.opt.xyz",
+   "runs3/CRO_THA",
+   "--maxsteps",
+   "150"
+  ],
+  "log": "runs3/CRO_THA.out"
+ }
+]

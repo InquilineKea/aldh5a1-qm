@@ -1,0 +1,25 @@
+[
+  {
+    "id": "Michael_TS_resume",
+    "argv": [
+      "env/bin/python",
+      "runs3/run_ts_resume.py",
+      "runs3/CRO_14.TS.resume.xyz",
+      "runs3/CRO_14.TS",
+      "--hess",
+      "runs3/CRO_14.guess.hessian.npy",
+      "--maxsteps",
+      "80"
+    ],
+    "log": "runs3/CRO_14.TS.resume.out"
+  },
+  {
+    "id": "Michael_TS_freq",
+    "argv": [
+      "env/bin/python",
+      "qm/run_freq.py",
+      "runs3/CRO_14.TS.opt.xyz"
+    ],
+    "log": "runs3/CRO_14.TS.freq.out"
+  }
+]

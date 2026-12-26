@@ -1,0 +1,242 @@
+{
+ "redox/N_SS.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -1668.2583672933936,
+  "pbe0-d3bj/def2-tzvpd": -1666.9435180694556,
+  "wb97x-d3bj/def2-tzvpd": -1668.4751088573412,
+  "m062x-d3zero/def2-tzvpd": -1667.7789901321098,
+  "b3lyp-d3bj/def2-svp/eps78.4": -1666.9936985099941,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -1668.2706488958572
+ },
+ "redox/O_SS.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -1668.0889234757296,
+  "pbe0-d3bj/def2-tzvpd": -1666.7715515573118,
+  "wb97x-d3bj/def2-tzvpd": -1668.2943410267965,
+  "m062x-d3zero/def2-tzvpd": -1667.6055804776765,
+  "b3lyp-d3bj/def2-svp/eps78.4": -1666.8340770196783,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -1668.102929237085
+ },
+ "redox/N_SH.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -1669.4549185925164,
+  "pbe0-d3bj/def2-tzvpd": -1668.1305581127983,
+  "wb97x-d3bj/def2-tzvpd": -1669.674049424153,
+  "m062x-d3zero/def2-tzvpd": -1668.965530122003,
+  "b3lyp-d3bj/def2-svp/eps78.4": -1668.1921403463368,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -1669.467296069033
+ },
+ "redox/O_SH.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -1669.4593681435927,
+  "pbe0-d3bj/def2-tzvpd": -1668.1354305832288,
+  "wb97x-d3bj/def2-tzvpd": -1669.6790792379677,
+  "m062x-d3zero/def2-tzvpd": -1668.9714200607887,
+  "b3lyp-d3bj/def2-svp/eps78.4": -1668.1953060858168,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -1669.4720667622664
+ },
+ "redox/RN_SS.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -1668.2601729988505,
+  "pbe0-d3bj/def2-tzvpd": -1666.9456274765384,
+  "wb97x-d3bj/def2-tzvpd": -1668.4762263626394,
+  "m062x-d3zero/def2-tzvpd": -1667.7803806149493,
+  "b3lyp-d3bj/def2-svp/eps78.4": -1666.995078222927,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -1668.2715881739273
+ },
+ "redox/RO_SS.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -1668.2152961628542,
+  "pbe0-d3bj/def2-tzvpd": -1666.9008471797852,
+  "wb97x-d3bj/def2-tzvpd": -1668.4322707961794,
+  "m062x-d3zero/def2-tzvpd": -1667.7370375732944,
+  "b3lyp-d3bj/def2-svp/eps78.4": -1666.9590940033092,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -1668.2329632227709
+ },
+ "redox/RO_SH.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -1669.4654490187622,
+  "pbe0-d3bj/def2-tzvpd": -1668.1415473189081,
+  "wb97x-d3bj/def2-tzvpd": -1669.6845793526202,
+  "m062x-d3zero/def2-tzvpd": -1668.9768406896965,
+  "b3lyp-d3bj/def2-svp/eps78.4": -1668.2028893676747,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -1669.4771269769776
+ },
+ "redox/small/H2O.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -76.47444141324257,
+  "pbe0-d3bj/def2-tzvpd": -76.38820646224991,
+  "wb97x-d3bj/def2-tzvpd": -76.48492030424441,
+  "m062x-d3zero/def2-tzvpd": -76.43633342841123,
+  "b3lyp-d3bj/def2-svp/eps78.4": -76.36823920441698,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -76.47707295678954
+ },
+ "redox/small/H2O2.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -151.63042643340106,
+  "pbe0-d3bj/def2-tzvpd": -151.46633832843006,
+  "wb97x-d3bj/def2-tzvpd": -151.64869499165184,
+  "m062x-d3zero/def2-tzvpd": -151.5617584724132,
+  "b3lyp-d3bj/def2-svp/eps78.4": -151.43525521760884,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -151.6333472645172
+ },
+ "redox/small/OHm.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -75.9384379128885,
+  "pbe0-d3bj/def2-tzvpd": -75.8474029302902,
+  "wb97x-d3bj/def2-tzvpd": -75.94503869656279,
+  "m062x-d3zero/def2-tzvpd": -75.8981969381388,
+  "b3lyp-d3bj/def2-svp/eps78.4": -75.80551473947045,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -75.9711056435609
+ },
+ "redox/small/CH3SH.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -438.7603429674139,
+  "pbe0-d3bj/def2-tzvpd": -438.54267195768864,
+  "wb97x-d3bj/def2-tzvpd": -438.7712921581931,
+  "m062x-d3zero/def2-tzvpd": -438.68646255105676,
+  "b3lyp-d3bj/def2-svp/eps78.4": -438.5714157784343,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -438.76161356277163
+ },
+ "redox/small/CH3Sm.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -438.2571227023408,
+  "pbe0-d3bj/def2-tzvpd": -438.0395450309855,
+  "wb97x-d3bj/def2-tzvpd": -438.26549230227477,
+  "m062x-d3zero/def2-tzvpd": -438.1882883365932,
+  "b3lyp-d3bj/def2-svp/eps78.4": -438.07184423999064,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -438.2834470151956
+ },
+ "redox/small/CH3SSCH3.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -876.3282109482332,
+  "pbe0-d3bj/def2-tzvpd": -875.9033581393816,
+  "wb97x-d3bj/def2-tzvpd": -876.348540722542,
+  "m062x-d3zero/def2-tzvpd": -876.1918917967615,
+  "b3lyp-d3bj/def2-svp/eps78.4": -875.9514398957301,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -876.329820284385
+ },
+ "redox/N_S340m.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -1668.9595218573218,
+  "pbe0-d3bj/def2-tzvpd": -1667.6363024602108,
+  "wb97x-d3bj/def2-tzvpd": -1669.1767684991253,
+  "m062x-d3zero/def2-tzvpd": -1668.4783983287314,
+  "b3lyp-d3bj/def2-svp/eps78.4": -1667.7027915256035,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -1668.9906240493956
+ },
+ "redox/N_S342m.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -1668.9636926102385,
+  "pbe0-d3bj/def2-tzvpd": -1667.6410013586844,
+  "wb97x-d3bj/def2-tzvpd": -1669.1810951796208,
+  "m062x-d3zero/def2-tzvpd": -1668.4818802966206,
+  "b3lyp-d3bj/def2-svp/eps78.4": -1667.7060436606462,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -1668.9941669977975
+ },
+ "redox/O_S340m.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -1668.9718133158885,
+  "pbe0-d3bj/def2-tzvpd": -1667.6491215361666,
+  "wb97x-d3bj/def2-tzvpd": -1669.1883978761641,
+  "m062x-d3zero/def2-tzvpd": -1668.4891180052457,
+  "b3lyp-d3bj/def2-svp/eps78.4": -1667.7084517547232,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -1668.9981241129212
+ },
+ "redox/O_S342m.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -1668.9571366653095,
+  "pbe0-d3bj/def2-tzvpd": -1667.6338509677817,
+  "wb97x-d3bj/def2-tzvpd": -1669.1747707117756,
+  "m062x-d3zero/def2-tzvpd": -1668.4754104782091,
+  "b3lyp-d3bj/def2-svp/eps78.4": -1667.6988806899667,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -1668.9924434304962
+ },
+ "redox/N_SOH340.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -1744.6966457819105,
+  "pbe0-d3bj/def2-tzvpd": -1743.2949018720835,
+  "wb97x-d3bj/def2-tzvpd": -1744.9231411707397,
+  "m062x-d3zero/def2-tzvpd": -1744.1801625206626,
+  "b3lyp-d3bj/def2-svp/eps78.4": -1743.3338154365035,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -1744.7111902838403
+ },
+ "redox/N_SOH342.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -1744.7004257746257,
+  "pbe0-d3bj/def2-tzvpd": -1743.2984671386996,
+  "wb97x-d3bj/def2-tzvpd": -1744.9268052153534,
+  "m062x-d3zero/def2-tzvpd": -1744.1847226693346,
+  "b3lyp-d3bj/def2-svp/eps78.4": -1743.3395112424073,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -1744.7133407485267
+ },
+ "redox/N_SOH340_S342m.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -1744.206813631923,
+  "pbe0-d3bj/def2-tzvpd": -1742.8065868848005,
+  "wb97x-d3bj/def2-tzvpd": -1744.431587089221,
+  "m062x-d3zero/def2-tzvpd": -1743.69791244683,
+  "b3lyp-d3bj/def2-svp/eps78.4": -1742.8491171608584,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -1744.2387035059746
+ },
+ "redox/N_SOH342_S340m.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -1744.2104296236855,
+  "pbe0-d3bj/def2-tzvpd": -1742.8087966593857,
+  "wb97x-d3bj/def2-tzvpd": -1744.431257260031,
+  "m062x-d3zero/def2-tzvpd": -1743.6984239439914,
+  "b3lyp-d3bj/def2-svp/eps78.4": -1742.855558511529,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -1744.239400650047
+ },
+ "redox/N_SSMe340_S342m.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -2106.5333642571723,
+  "pbe0-d3bj/def2-tzvpd": -2105.003222939289,
+  "wb97x-d3bj/def2-tzvpd": -2106.759897647943,
+  "m062x-d3zero/def2-tzvpd": -2105.9887236082677,
+  "b3lyp-d3bj/def2-svp/eps78.4": -2105.088988885992,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -2106.5642294799263
+ },
+ "redox/N_SSMe342_S340m.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -2106.5251957382343,
+  "pbe0-d3bj/def2-tzvpd": -2104.9926300005086,
+  "wb97x-d3bj/def2-tzvpd": -2106.7432411037253,
+  "m062x-d3zero/def2-tzvpd": -2105.9749502591862,
+  "b3lyp-d3bj/def2-svp/eps78.4": -2105.0856247786023,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -2106.552758649942
+ },
+ "redox/SOH340w2_R.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -1897.1743876851324,
+  "pbe0-d3bj/def2-tzvpd": -1895.60116067309,
+  "wb97x-d3bj/def2-tzvpd": -1897.417272027489,
+  "m062x-d3zero/def2-tzvpd": -1896.5891379830402,
+  "b3lyp-d3bj/def2-svp/eps78.4": -1895.6240838325011,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -1897.2067359681541
+ },
+ "redox/SOH340w2_P.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -1897.1876862002841,
+  "pbe0-d3bj/def2-tzvpd": -1895.6118711076297,
+  "wb97x-d3bj/def2-tzvpd": -1897.4230105039464,
+  "m062x-d3zero/def2-tzvpd": -1896.5924656554253,
+  "b3lyp-d3bj/def2-svp/eps78.4": -1895.6384988892191,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -1897.2180796006382
+ },
+ "redox/Me340_R.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -2106.5260198683804,
+  "pbe0-d3bj/def2-tzvpd": -2104.994616114437,
+  "wb97x-d3bj/def2-tzvpd": -2106.7477681860305,
+  "m062x-d3zero/def2-tzvpd": -2105.977705750306,
+  "b3lyp-d3bj/def2-svp/eps78.4": -2105.0850585489975,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -2106.556171366417
+ },
+ "redox/Me340_P.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -2106.5260288189074,
+  "pbe0-d3bj/def2-tzvpd": -2104.994534043582,
+  "wb97x-d3bj/def2-tzvpd": -2106.7475882109543,
+  "m062x-d3zero/def2-tzvpd": -2105.9776044673263,
+  "b3lyp-d3bj/def2-svp/eps78.4": -2105.0852234708427,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -2106.5562468784656
+ },
+ "redox/TS_SOH340w2b.TS.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -1897.1713598961521,
+  "pbe0-d3bj/def2-tzvpd": -1895.597642007485,
+  "wb97x-d3bj/def2-tzvpd": -1897.4136376907616,
+  "m062x-d3zero/def2-tzvpd": -1896.5870857611121,
+  "b3lyp-d3bj/def2-svp/eps78.4": -1895.6215648897658,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -1897.2030258374214
+ },
+ "redox/TS_SOH340w2b.fwd.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -1897.190978942082,
+  "pbe0-d3bj/def2-tzvpd": -1895.61520241486,
+  "wb97x-d3bj/def2-tzvpd": -1897.4287309147162,
+  "m062x-d3zero/def2-tzvpd": -1896.5978032977291,
+  "b3lyp-d3bj/def2-svp/eps78.4": -1895.6405128188867,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -1897.222867024317
+ },
+ "redox/TS_SOH340w2b.rev.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -1897.1743941806915,
+  "pbe0-d3bj/def2-tzvpd": -1895.6011679937826,
+  "wb97x-d3bj/def2-tzvpd": -1897.417272870348,
+  "m062x-d3zero/def2-tzvpd": -1896.589133814944,
+  "b3lyp-d3bj/def2-svp/eps78.4": -1895.6240680432709,
+  "b3lyp-d3bj/def2-tzvpd/eps78.4": -1897.2067297790843
+ }
+}

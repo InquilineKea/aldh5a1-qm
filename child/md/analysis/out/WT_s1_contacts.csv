@@ -1,0 +1,6 @@
+variant,seed,residue,partner_residue,occupancy_after_2ns
+WT,1,180A,GLU501B,0.816
+WT,1,182A,SER499B,0.169
+WT,1,182A,GLU501B,0.681
+WT,1,180B,GLU501A,0.351
+WT,1,182B,GLU501A,0.854

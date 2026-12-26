@@ -1,0 +1,97 @@
+[
+ {
+  "id": "SP_CRO_RC2",
+  "argv": [
+   "env/bin/python",
+   "qm/run_sp.py",
+   "--xc",
+   "b3lyp-d3bj,pbe0-d3bj,wb97x-d3bj,m062x",
+   "runs3/CRO_RC2.opt.xyz"
+  ],
+  "log": "runs3/CRO_sp.out"
+ },
+ {
+  "id": "SP_CRO_14.TS2",
+  "argv": [
+   "env/bin/python",
+   "qm/run_sp.py",
+   "--xc",
+   "b3lyp-d3bj,pbe0-d3bj,wb97x-d3bj,m062x",
+   "runs3/CRO_14.TS2.opt.xyz"
+  ],
+  "log": "runs3/CRO_sp.out"
+ },
+ {
+  "id": "SP_CRO_HT.TS2",
+  "argv": [
+   "env/bin/python",
+   "qm/run_sp.py",
+   "--xc",
+   "b3lyp-d3bj,pbe0-d3bj,wb97x-d3bj,m062x",
+   "runs3/CRO_HT.TS2.opt.xyz"
+  ],
+  "log": "runs3/CRO_sp.out"
+ },
+ {
+  "id": "SP_CRO_14.TS2p",
+  "argv": [
+   "env/bin/python",
+   "qm/run_sp.py",
+   "--xc",
+   "b3lyp-d3bj,pbe0-d3bj,wb97x-d3bj,m062x",
+   "runs3/CRO_14.TS2p.opt.xyz"
+  ],
+  "log": "runs3/CRO_sp.out"
+ },
+ {
+  "id": "SP_CRO_HT.TS2m",
+  "argv": [
+   "env/bin/python",
+   "qm/run_sp.py",
+   "--xc",
+   "b3lyp-d3bj,pbe0-d3bj,wb97x-d3bj,m062x",
+   "runs3/CRO_HT.TS2m.opt.xyz"
+  ],
+  "log": "runs3/CRO_sp.out"
+ },
+ {
+  "id": "SP_CRO_HT.TS2p",
+  "argv": [
+   "env/bin/python",
+   "qm/run_sp.py",
+   "--xc",
+   "b3lyp-d3bj,pbe0-d3bj,wb97x-d3bj,m062x",
+   "runs3/CRO_HT.TS2p.opt.xyz"
+  ],
+  "log": "runs3/CRO_sp.out"
+ },
+ {
+  "id": "SP_CRO_14.TS2m",
+  "argv": [
+   "env/bin/python",
+   "qm/run_sp.py",
+   "--xc",
+   "b3lyp-d3bj,pbe0-d3bj,wb97x-d3bj,m062x",
+   "runs3/CRO_14.TS2m.opt.xyz"
+  ],
+  "log": "runs3/CRO_sp.out"
+ },
+ {
+  "id": "FREQ_CRO_14.TS2p",
+  "argv": [
+   "env/bin/python",
+   "qm/run_freq.py",
+   "runs3/CRO_14.TS2p.opt.xyz"
+  ],
+  "log": "runs3/CRO_14.TS2p.freq.out"
+ },
+ {
+  "id": "FREQ_CRO_HT.TS2m",
+  "argv": [
+   "env/bin/python",
+   "qm/run_freq.py",
+   "runs3/CRO_HT.TS2m.opt.xyz"
+  ],
+  "log": "runs3/CRO_HT.TS2m.freq.out"
+ }
+]

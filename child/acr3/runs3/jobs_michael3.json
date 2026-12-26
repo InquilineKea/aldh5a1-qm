@@ -1,0 +1,34 @@
+[
+  {
+    "id": "Michael_guess_freq",
+    "argv": [
+      "env/bin/python",
+      "qm/run_freq.py",
+      "runs3/CRO_14.relax.opt.xyz"
+    ],
+    "log": "runs3/Michael_guess_freq.out"
+  },
+  {
+    "id": "Michael_TS2",
+    "argv": [
+      "env/bin/python",
+      "runs3/run_ts_resume.py",
+      "runs3/CRO_14.relax.opt.xyz",
+      "runs3/CRO_14.TS2",
+      "--hess",
+      "runs3/CRO_14.relax.hessian.npy",
+      "--maxsteps",
+      "60"
+    ],
+    "log": "runs3/Michael_TS2.out"
+  },
+  {
+    "id": "Michael_TS2_freq",
+    "argv": [
+      "env/bin/python",
+      "qm/run_freq.py",
+      "runs3/CRO_14.TS2.opt.xyz"
+    ],
+    "log": "runs3/Michael_TS2_freq.out"
+  }
+]

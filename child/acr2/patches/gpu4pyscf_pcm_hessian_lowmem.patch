@@ -1,0 +1,11 @@
+--- env/lib/python3.10/site-packages/gpu4pyscf/solvent/hessian/pcm.py.orig	2026-12-13 19:48:31.492310585 +0000
++++ env/lib/python3.10/site-packages/gpu4pyscf/solvent/hessian/pcm.py	2026-12-13 19:48:31.497310610 +0000
+@@ -726,7 +726,7 @@
+         available_gpu_memory = int(available_gpu_memory * 0.8) # Don't use too much gpu memory
+         d2S_required_memory = (9 * ngrids * ngrids + 9 * ngrids * natom**2) * cupy.dtype(cupy.float64).itemsize
+ 
+-        if d2S_required_memory <= available_gpu_memory:
++        if d2S_required_memory*3 <= available_gpu_memory:
+             _, d2S = get_d2D_d2S(pcmobj.surface, with_D=False, with_S=True)
+             d2F, _ = get_d2F_d2A(pcmobj.surface, pcmobj.surface_discretization_method)
+             d2Sii = get_d2Sii(pcmobj.surface, dF, d2F)

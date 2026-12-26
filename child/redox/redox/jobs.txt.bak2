@@ -1,0 +1,44 @@
+N_SS|env/bin/python qm/run_opt.py redox/N_SS.xyz redox/N_SS && redox/freq.sh redox/N_SS
+O_SH|env/bin/python qm/run_opt.py redox/O_SH.xyz redox/O_SH && redox/freq.sh redox/O_SH
+N_SH|env/bin/python qm/run_opt.py redox/N_SH.xyz redox/N_SH && redox/freq.sh redox/N_SH
+O_SS|redox/stage_OSS.sh
+O_SS2|redox/stage_OSS.sh
+N_SS.freq|redox/freq.sh redox/N_SS
+RN_SS|env/bin/python redox/build.py relax redox/N_SS.opt.xyz redox/RN_SS.xyz && env/bin/python qm/run_opt.py redox/RN_SS.xyz redox/RN_SS && redox/freq.sh redox/RN_SS
+RO_SH|env/bin/python redox/build.py relax redox/O_SH.opt.xyz redox/RO_SH.xyz && env/bin/python qm/run_opt.py redox/RO_SH.xyz redox/RO_SH && redox/freq.sh redox/RO_SH
+RO_SS|env/bin/python redox/build.py relax redox/O_SS.opt.xyz redox/RO_SS.xyz && env/bin/python qm/run_opt.py redox/RO_SS.xyz redox/RO_SS && redox/freq.sh redox/RO_SS
+O_SH.freq|redox/freq.sh redox/O_SH
+small_H2O|env/bin/python qm/run_opt.py redox/small/H2O.xyz redox/small/H2O && redox/freq.sh redox/small/H2O
+small_H2O2|env/bin/python qm/run_opt.py redox/small/H2O2.xyz redox/small/H2O2 && redox/freq.sh redox/small/H2O2
+small_OHm|env/bin/python qm/run_opt.py redox/small/OHm.xyz redox/small/OHm && redox/freq.sh redox/small/OHm
+small_CH3SH|env/bin/python qm/run_opt.py redox/small/CH3SH.xyz redox/small/CH3SH && redox/freq.sh redox/small/CH3SH
+small_CH3Sm|env/bin/python qm/run_opt.py redox/small/CH3Sm.xyz redox/small/CH3Sm && redox/freq.sh redox/small/CH3Sm
+small_CH3SSCH3|env/bin/python qm/run_opt.py redox/small/CH3SSCH3.xyz redox/small/CH3SSCH3 && redox/freq.sh redox/small/CH3SSCH3
+N_S340m|env/bin/python redox/build.py delH redox/N_SH.opt.xyz redox/N_S340m.xyz 340 && env/bin/python qm/run_opt.py redox/N_S340m.xyz redox/N_S340m && redox/freq.sh redox/N_S340m
+sp_NSS|redox/sp.sh N_SS
+N_S342m|env/bin/python redox/build.py delH redox/N_SH.opt.xyz redox/N_S342m.xyz 342 && env/bin/python qm/run_opt.py redox/N_S342m.xyz redox/N_S342m && redox/freq.sh redox/N_S342m
+N_SOH340_S342m|env/bin/python redox/build.py soh redox/N_SH.opt.xyz redox/tmp_a340.xyz 340 && env/bin/python redox/build.py delH redox/tmp_a340.xyz redox/N_SOH340_S342m.xyz 342 && env/bin/python qm/run_opt.py redox/N_SOH340_S342m.xyz redox/N_SOH340_S342m && redox/freq.sh redox/N_SOH340_S342m
+TS_SOH340w2|redox/ts.sh redox/TS_SOH340w2.in.xyz redox/TS_SOH340w2 CYS342:SG CYS340:SG 3.9,3.4,3.0,2.7,2.5,2.35,2.2
+TS_SOH340w2.retry|redox/ts.sh redox/TS_SOH340w2.in.xyz redox/TS_SOH340w2 CYS342:SG CYS340:SG 3.9,3.4,3.0,2.7,2.5,2.35,2.2
+TS_SOH340w2.retry2|redox/ts.sh redox/TS_SOH340w2.in.xyz redox/TS_SOH340w2 CYS342:SG CYS340:SG 3.9,3.4,3.0,2.7,2.5,2.35,2.2
+O_S340m|env/bin/python redox/build.py delH redox/O_SH.opt.xyz redox/O_S340m.xyz 340 && env/bin/python qm/run_opt.py redox/O_S340m.xyz redox/O_S340m && redox/freq.sh redox/O_S340m
+O_S342m|env/bin/python redox/build.py delH redox/O_SH.opt.xyz redox/O_S342m.xyz 342 && env/bin/python qm/run_opt.py redox/O_S342m.xyz redox/O_S342m && redox/freq.sh redox/O_S342m
+N_SOH340|env/bin/python redox/build.py soh redox/N_SH.opt.xyz redox/N_SOH340.xyz 340 && env/bin/python qm/run_opt.py redox/N_SOH340.xyz redox/N_SOH340 && redox/freq.sh redox/N_SOH340
+SOH340w2_R|env/bin/python qm/run_opt.py redox/TS_SOH340w2.scan00.opt.xyz redox/SOH340w2_R && redox/freq.sh redox/SOH340w2_R
+SOH340w2_P|env/bin/python qm/run_opt.py redox/TS_SOH340w2.scan06.opt.xyz redox/SOH340w2_P && redox/freq.sh redox/SOH340w2_P
+TS_Me340|env/bin/python redox/build.py addfrag redox/N_SS.opt.xyz redox/TS_Me340.in.xyz MES 340 342 3.4 && redox/ts.sh redox/TS_Me340.in.xyz redox/TS_Me340 CYS340:SG MES:S 3.0,2.7,2.5,2.35,2.2
+N_SOH342_S340m|env/bin/python redox/build.py soh redox/N_SH.opt.xyz redox/tmp_a342.xyz 342 && env/bin/python redox/build.py delH redox/tmp_a342.xyz redox/N_SOH342_S340m.xyz 340 && env/bin/python qm/run_opt.py redox/N_SOH342_S340m.xyz redox/N_SOH342_S340m && redox/freq.sh redox/N_SOH342_S340m
+Me340_R|env/bin/python qm/run_opt.py redox/TS_Me340.scan00.opt.xyz redox/Me340_R && redox/freq.sh redox/Me340_R
+Me340_P|env/bin/python qm/run_opt.py redox/TS_Me340.scan04.opt.xyz redox/Me340_P && redox/freq.sh redox/Me340_P
+N_SOH342|env/bin/python redox/build.py soh redox/N_SH.opt.xyz redox/N_SOH342.xyz 342 && env/bin/python qm/run_opt.py redox/N_SOH342.xyz redox/N_SOH342 && redox/freq.sh redox/N_SOH342
+N_SSMe340_S342m|env/bin/python redox/build.py ssme redox/N_SH.opt.xyz redox/tmp_b340.xyz 340 && env/bin/python redox/build.py delH redox/tmp_b340.xyz redox/N_SSMe340_S342m.xyz 342 && env/bin/python qm/run_opt.py redox/N_SSMe340_S342m.xyz redox/N_SSMe340_S342m && redox/freq.sh redox/N_SSMe340_S342m
+N_SSMe342_S340m|env/bin/python redox/build.py ssme redox/N_SH.opt.xyz redox/tmp_b342.xyz 342 && env/bin/python redox/build.py delH redox/tmp_b342.xyz redox/N_SSMe342_S340m.xyz 340 && env/bin/python qm/run_opt.py redox/N_SSMe342_S340m.xyz redox/N_SSMe342_S340m && redox/freq.sh redox/N_SSMe342_S340m
+TS_SOH340w2b|for e in opt.xyz opt.json; do cp redox/TS_SOH340w2.scan00.$e redox/TS_SOH340w2b.scan00.$e; cp redox/TS_SOH340w2.scan01.$e redox/TS_SOH340w2b.scan04.$e; done; redox/ts.sh redox/TS_SOH340w2.in.xyz redox/TS_SOH340w2b CYS342:SG CYS340:SG 3.9,3.75,3.6,3.5,3.4
+sp_item1|redox/sp.sh O_SS N_SH O_SH RN_SS RO_SS RO_SH; redox/sp.sh small/H2O small/H2O2 small/OHm small/CH3SH small/CH3Sm small/CH3SSCH3
+sp_prot|redox/sp.sh N_S340m N_S342m O_S340m O_S342m
+sp_ox|redox/sp.sh N_SOH340 N_SOH342 N_SOH340_S342m N_SOH342_S340m N_SSMe340_S342m N_SSMe342_S340m
+TS_Me342|env/bin/python redox/build.py addfrag redox/N_SS.opt.xyz redox/TS_Me342.in.xyz MES 342 340 3.4 && redox/ts.sh redox/TS_Me342.in.xyz redox/TS_Me342 CYS342:SG MES:S 3.0,2.7,2.5,2.35,2.2
+
+TS_SOH342w2|env/bin/python redox/build.py water redox/N_SOH342_S340m.opt.xyz redox/TS_SOH342w2.in.xyz CYS342:OD 2 && redox/ts.sh redox/TS_SOH342w2.in.xyz redox/TS_SOH342w2 CYS340:SG CYS342:SG 3.3,2.9,2.7,2.5,2.35,2.2
+sp_extra|redox/sp.sh SOH340w2_R SOH340w2_P Me340_R Me340_P
+sp_ts|redox/sp.sh TS_SOH340w2b.TS TS_SOH340w2b.fwd TS_SOH340w2b.rev

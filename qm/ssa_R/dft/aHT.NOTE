@@ -1,0 +1,1 @@
+aHT scan stopped by operator after the 1.45 A point (interior maximum; the 1.35 A point is already product-like, C-H 2.5 A, E ~ -6.7 kcal/mol and still relaxing). TS search continued with qm/ts_pipe.sh (frozen-atom P-RFO), because geomeTRIC TS optimisation does not support frozen atoms.

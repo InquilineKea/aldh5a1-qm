@@ -1,0 +1,4 @@
+env/bin/python qm/make_protonated_adduct.py runs/ACR_14.rev.opt.xyz runs/ACR_14H.start.xyz > runs/ACR_14H.build.out 2>&1 && env/bin/python qm/run_opt.py runs/ACR_14H.start.xyz runs/ACR_14H --maxsteps 120 >> runs/ACR_14H.out 2>&1
+env/bin/python qm/run_sp.py runs/ACR_14.fwd.opt.xyz runs/ACR_14.TS.opt.xyz runs/ACR_14.rev.opt.xyz runs/ACR_14H.opt.xyz runs/ACR_12_free.opt.xyz runs/ACR_12.scan10.opt.xyz runs/ACR_14.scan00.opt.xyz >> runs/ACR_sp.out 2>&1
+env/bin/python qm/run_freq.py runs/ACR_14H.opt.xyz >> runs/ACR_14H.freq.out 2>&1
+env/bin/python qm/run_freq.py runs/ACR_12_free.opt.xyz >> runs/ACR_12_free.freq.out 2>&1

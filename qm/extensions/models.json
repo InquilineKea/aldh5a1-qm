@@ -1,0 +1,125 @@
+[
+  {
+    "name": "cys_relay",
+    "input": "qm/extensions/cys_relay.R.xyz",
+    "product": "qm/extensions/cys_relay.P.xyz",
+    "moves": [
+      {
+        "h": 12,
+        "donor": 11,
+        "acceptor": 63,
+        "reactant_bond": 1.35,
+        "product_bond": 0.98
+      },
+      {
+        "h": 64,
+        "donor": 63,
+        "acceptor": 19,
+        "reactant_bond": 0.98,
+        "product_bond": 0.98
+      }
+    ],
+    "charge": -1,
+    "natoms": 66
+  },
+  {
+    "name": "hne_c2_relay",
+    "input": "qm/extensions/hne_c2_relay.R.xyz",
+    "product": "qm/extensions/hne_c2_relay.P.xyz",
+    "moves": [
+      {
+        "h": 12,
+        "donor": 19,
+        "acceptor": 75,
+        "reactant_bond": 0.98,
+        "product_bond": 0.98
+      },
+      {
+        "h": 76,
+        "donor": 75,
+        "acceptor": 78,
+        "reactant_bond": 0.98,
+        "product_bond": 0.98
+      },
+      {
+        "h": 79,
+        "donor": 78,
+        "acceptor": 50,
+        "reactant_bond": 0.98,
+        "product_bond": 1.1
+      }
+    ],
+    "charge": 0,
+    "natoms": 81
+  },
+  {
+    "name": "acr_c2_relay",
+    "input": "qm/extensions/acr_c2_relay.R.xyz",
+    "product": "qm/extensions/acr_c2_relay.P.xyz",
+    "moves": [
+      {
+        "h": 12,
+        "donor": 19,
+        "acceptor": 56,
+        "reactant_bond": 0.98,
+        "product_bond": 0.98
+      },
+      {
+        "h": 57,
+        "donor": 56,
+        "acceptor": 59,
+        "reactant_bond": 0.98,
+        "product_bond": 0.98
+      },
+      {
+        "h": 60,
+        "donor": 59,
+        "acceptor": 50,
+        "reactant_bond": 0.98,
+        "product_bond": 1.1
+      }
+    ],
+    "charge": 0,
+    "natoms": 62
+  },
+  {
+    "name": "product_anchors",
+    "input": "qm/extensions/product_anchors.R.xyz",
+    "natoms": 83,
+    "charge": 0,
+    "coordinates": [
+      [
+        28,
+        51
+      ],
+      [
+        28,
+        64
+      ]
+    ],
+    "scope": "local anchor detachment, not off-rate"
+  },
+  {
+    "name": "product_relay",
+    "input": "qm/extensions/product_relay.R.xyz",
+    "product": "qm/extensions/product_relay.P.xyz",
+    "moves": [
+      {
+        "h": 41,
+        "donor": 18,
+        "acceptor": 83,
+        "reactant_bond": 0.98,
+        "product_bond": 0.98
+      },
+      {
+        "h": 84,
+        "donor": 83,
+        "acceptor": 11,
+        "reactant_bond": 0.98,
+        "product_bond": 1.35
+      }
+    ],
+    "charge": 0,
+    "natoms": 86
+  }
+]

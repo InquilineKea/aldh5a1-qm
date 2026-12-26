@@ -1,0 +1,26 @@
+{
+ "qm/region/aTHA_L.xyz": {
+  "energy": -5566.413138130966,
+  "converged": true,
+  "method": "b3lyp-d3bj/def2-svp",
+  "eps": 4,
+  "wall_s": 1616.685350894928,
+  "backend": "gpu-direct-scf (no density fitting)"
+ },
+ "qm/region/aHT.TS_L.xyz": {
+  "energy": -5566.406375558716,
+  "converged": true,
+  "method": "b3lyp-d3bj/def2-svp",
+  "eps": 4,
+  "wall_s": 1544.8503141403198,
+  "backend": "gpu-direct-scf (no density fitting)"
+ },
+ "qm/region/aHT.fwd_L.xyz": {
+  "energy": -5566.435309229537,
+  "converged": true,
+  "method": "b3lyp-d3bj/def2-svp",
+  "eps": 4,
+  "wall_s": 1475.0542693138123,
+  "backend": "gpu-direct-scf (no density fitting)"
+ }
+}

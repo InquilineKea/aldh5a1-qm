@@ -1,0 +1,50 @@
+{
+ "qm/ssa_R/dft/aTHA.opt.xyz": {
+  "b3lyp-d3bj/def2-svp": -1921.4388401103263,
+  "b3lyp-d3bj/def2-tzvp": -1923.334974017602,
+  "b3lyp-d3bj/def2-tzvpd": -1923.3478685642633,
+  "pbe0-d3bj/def2-tzvp": -1921.3805218504333,
+  "wb97x-d3bj/def2-tzvp": -1923.7238288108492,
+  "m062x-d3zero/def2-tzvp": -1922.5457782124743
+ },
+ "qm/ssa_R/dft/aHT.TS.opt.xyz": {
+  "b3lyp-d3bj/def2-svp": -1921.4281385931404,
+  "b3lyp-d3bj/def2-tzvp": -1923.322191621553,
+  "b3lyp-d3bj/def2-tzvpd": -1923.334802004712,
+  "pbe0-d3bj/def2-tzvp": -1921.3719917612993,
+  "wb97x-d3bj/def2-tzvp": -1923.7054897120702,
+  "m062x-d3zero/def2-tzvp": -1922.5275978809568
+ },
+ "qm/ssa_R/dft/aHT.fwd.opt.xyz": {
+  "b3lyp-d3bj/def2-svp": -1921.471556904077,
+  "b3lyp-d3bj/def2-tzvp": -1923.3697400885228,
+  "b3lyp-d3bj/def2-tzvpd": -1923.38159334043,
+  "pbe0-d3bj/def2-tzvp": -1921.4185891283853,
+  "wb97x-d3bj/def2-tzvp": -1923.7676644617804,
+  "m062x-d3zero/def2-tzvp": -1922.583439985483
+ },
+ "qm/ssa_R/dft/aHT.rev.opt.xyz": {
+  "b3lyp-d3bj/def2-svp": -1921.4380163498524,
+  "b3lyp-d3bj/def2-tzvp": -1923.3345911289032,
+  "b3lyp-d3bj/def2-tzvpd": -1923.3476389452615,
+  "pbe0-d3bj/def2-tzvp": -1921.3800577717514,
+  "wb97x-d3bj/def2-tzvp": -1923.7232827630642,
+  "m062x-d3zero/def2-tzvp": -1922.5451039296256
+ },
+ "qm/ssa_R/dft/aRC.opt.xyz": {
+  "b3lyp-d3bj/def2-svp": -1921.4422290872083,
+  "b3lyp-d3bj/def2-tzvp": -1923.3382956343441,
+  "b3lyp-d3bj/def2-tzvpd": -1923.350400476944,
+  "pbe0-d3bj/def2-tzvp": -1921.3851234349459,
+  "wb97x-d3bj/def2-tzvp": -1923.7339465121804,
+  "m062x-d3zero/def2-tzvp": -1922.5538366024625
+ },
+ "qm/ssa_R/dft/aRC_SH.opt.xyz": {
+  "b3lyp-d3bj/def2-svp": -1921.4347977125183,
+  "b3lyp-d3bj/def2-tzvp": -1923.3402816456257,
+  "b3lyp-d3bj/def2-tzvpd": -1923.3539522120375,
+  "pbe0-d3bj/def2-tzvp": -1921.379130248987,
+  "wb97x-d3bj/def2-tzvp": -1923.7291537074252,
+  "m062x-d3zero/def2-tzvp": -1922.5463025114948
+ }
+}

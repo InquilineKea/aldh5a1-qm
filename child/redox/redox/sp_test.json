@@ -1,0 +1,8 @@
+{
+ "redox/small/CH3Sm.opt.xyz": {
+  "b3lyp-d3bj/def2-tzvpd": -438.2571227023411,
+  "pbe0-d3bj/def2-tzvpd": -438.0395450309856,
+  "wb97x-d3bj/def2-tzvpd": -438.2654923022747,
+  "m062x-d3zero/def2-tzvpd": -438.1882883365933
+ }
+}

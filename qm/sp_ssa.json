@@ -1,0 +1,18 @@
+{
+ "qm/ssa_S/dft/RC.opt.xyz": {
+  "b3lyp-d3bj/def2-svp": -1921.4332159043129,
+  "b3lyp-d3bj/def2-tzvp": -1923.337262537982,
+  "b3lyp-d3bj/def2-tzvpd": -1923.350296949729,
+  "pbe0-d3bj/def2-tzvp": -1921.379177645082,
+  "wb97x-d3bj/def2-tzvp": -1923.7247601085435,
+  "m062x-d3zero/def2-tzvp": -1922.544834004663
+ },
+ "qm/ssa_S/dft/NADadd.opt.xyz": {
+  "b3lyp-d3bj/def2-svp": -1921.4525991834605,
+  "b3lyp-d3bj/def2-tzvp": -1923.3509920390995,
+  "b3lyp-d3bj/def2-tzvpd": -1923.3632494653154,
+  "pbe0-d3bj/def2-tzvp": -1921.3995208015012,
+  "wb97x-d3bj/def2-tzvp": -1923.7485853098046,
+  "m062x-d3zero/def2-tzvp": -1922.5661450748416
+ }
+}
