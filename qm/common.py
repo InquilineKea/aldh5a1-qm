@@ -98,7 +98,9 @@ def restart_frame(inp, traj, out):
     Frozen atoms are reset to the original input so that the matched boundary is kept."""
     at0, meta = load(inp); n = len(at0)
     with open(traj) as f:
-        L = [l for l in f.read().split('\n') if l.strip()]
+        text = f.read()
+    # A final line without its newline may be cut mid-number; never use it.
+    L = [l for l in text.split('\n')[:None if text.endswith('\n') else -1] if l.strip()]
     k = len(L) // (n + 2)
     if not k: raise ValueError('no complete frame in ' + traj)
     rows = [l.split() for l in L[(k - 1) * (n + 2) + 2:k * (n + 2)]]

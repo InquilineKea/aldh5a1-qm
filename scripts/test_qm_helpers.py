@@ -103,6 +103,10 @@ class RestartFrameTests(unittest.TestCase):
             np.testing.assert_array_equal(at[1][1], [0, 0, 1.2])
             self.assertNotIn('energy', m)
             self.assertEqual(m['frozen'], [0])
+            # Last row of a full-length frame cut mid-number: fall back one frame.
+            Path(traj).write_text(frame % (0, '1.1') + (frame % (1, '1.2'))[:-3])
+            self.assertEqual(restart_frame(inp, traj, out), 1)
+            np.testing.assert_array_equal(load(out)[0][1][1], [0, 0, 1.1])
             Path(traj).write_text(frame.replace('O 0.01', 'N 0.01') % (0, '1.1'))
             with self.assertRaises(ValueError):
                 restart_frame(inp, traj, out)
