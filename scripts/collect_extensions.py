@@ -26,6 +26,7 @@ def read_state(tag):
               'no_negative_modes')
     return dict(tag=tag, status=status, energy_Eh=m.get('energy'),
                 geometry_converged=m.get('converged'),
+                geometry_scf_converged=m.get('scf_converged'),
                 frequency_scf_converged=None if f is None else m.get('freq_scf_converged'),
                 raw_negative_cm1=negatives, zpe_Eh=m.get('zpe'),
                 gvib_correction_Eh=m.get('gcorr_vib'),
@@ -59,6 +60,80 @@ def check_boundary(tags):
     return {'matched': drift <= .005, 'max_frozen_coordinate_difference_A': drift,
             'numerical_tolerance_A': .005, 'natoms': len(atoms[0]),
             'charge': meta[0]['charge'], 'n_frozen': len(meta[0]['frozen'])}
+
+
+
+def relay_contacts(tag):
+    if not Path(tag + '.opt.json').exists():
+        return None
+    m = json.loads(Path(tag + '.opt.json').read_text())
+    atoms = read_xyz(tag)
+    distance = lambda i, j: math.dist(atoms[i][1], atoms[j][1])
+    rows = []
+    for move in m['proton_relay']:
+        d, h, a = (move[k] for k in ('donor', 'h', 'acceptor'))
+        dh, ah, da = distance(d, h), distance(a, h), distance(d, a)
+        rows.append(dict(donor=m['labels'][d], hydrogen=m['labels'][h],
+                         acceptor=m['labels'][a], donor_H_A=dh, acceptor_H_A=ah,
+                         donor_acceptor_A=da,
+                         donor_bond_retained=abs(dh - move['reactant_bond']) <= .3,
+                         acceptor_bond_retained=abs(ah - move['product_bond']) <= .3))
+    return dict(contacts=rows,
+                donor_bonds_retained=bool(rows) and all(r['donor_bond_retained'] for r in rows),
+                acceptor_bonds_retained=bool(rows) and all(r['acceptor_bond_retained'] for r in rows),
+                reactant_bridge_retained=bool(rows) and all(
+                    r['donor_bond_retained'] and r['donor_acceptor_A'] <= 3.8 for r in rows))
+
+
+def relay_pair(reactant, product):
+    tags = (reactant, product)
+    states = [dict(read_state(t), relay_geometry=relay_contacts(t)) for t in tags]
+    boundary = check_boundary(tags)
+    result = dict(states=states, boundary=boundary, delta_E_kcal_mol=None,
+                  comparison_status='not_comparable')
+    if not boundary['matched']:
+        result['reason'] = boundary.get('reason', 'frozen-coordinate mismatch')
+        return result
+    meta = [json.loads(Path(t + '.opt.json').read_text()) for t in tags]
+    method = ('xc', 'basis', 'eps')
+    if any(k not in m for m in meta for k in method) or any(
+            meta[0][k] != meta[1][k] for k in method):
+        result['reason'] = 'missing or mismatched method'
+    elif meta[0].get('proton_relay') != meta[1].get('proton_relay'):
+        result['reason'] = 'mismatched proton ledger'
+    elif any(m.get('distance_constraints') for m in meta):
+        result['reason'] = 'endpoint still has distance constraints'
+    elif not all(m.get('converged') is True and m.get('scf_converged') is True for m in meta):
+        result['reason'] = 'geometry or SCF unconverged'
+    elif not (states[0]['relay_geometry']['donor_bonds_retained'] and
+              states[1]['relay_geometry']['acceptor_bonds_retained']):
+        result['reason'] = 'intended protonation not retained'
+    elif not all(isinstance(m.get('energy'), (float, int)) and math.isfinite(m['energy']) for m in meta):
+        result['reason'] = 'missing or nonfinite energy'
+    else:
+        result['delta_E_kcal_mol'] = (meta[1]['energy'] - meta[0]['energy']) * KCAL
+        result['comparison_status'] = 'electronic_endpoint_difference_only'
+        result['method'] = {k: meta[0][k] for k in method}
+    return result
+
+
+def collect_relays():
+    pairs = {}
+    for name in ('cys_relay', 'hne_c2_relay', 'acr_c2_relay', 'product_relay'):
+        base = 'qm/extensions/' + name
+        product = base + ('.Pcont' if Path(base + '.Pcont.opt.json').exists() else '.P')
+        pair = relay_pair(base + '.R', product)
+        pair['all_endpoint_attempts'] = [read_state(str(p)[:-9]) for p in
+            sorted(Path('qm/extensions').glob(name + '.*.opt.json'))
+            if p.name[len(name) + 1:].startswith(('R', 'P'))]
+        pairs[name] = pair
+    return dict(scope='Modelled water-relay endpoints, not validated paths or minima',
+                pairs=pairs, cautions=[
+                    'Bond-distance checks do not certify full chemical connectivity.',
+                    'Missing Hessians mean no frequency-confirmed minima or free energies.',
+                    'Electronic endpoint differences are not forward or reverse barriers.',
+                    'Water loss or rearrangement may disconnect a nominal relay.',
+                    'No irreversible inhibition or product-release rate is established.'])
 
 
 def main():
@@ -98,6 +173,7 @@ def main():
     keys = list(dict.fromkeys(k for row in rows for k in row))
     with (out / 'hne_oxidation_candidate.csv').open('w', newline='') as f:
         w = csv.DictWriter(f, fieldnames=keys, lineterminator='\n'); w.writeheader(); w.writerows(rows)
+    (out / 'relay_endpoints.json').write_text(json.dumps(collect_relays(), indent=2) + '\n')
     print(json.dumps(result, indent=2))
 
 

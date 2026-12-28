@@ -93,6 +93,25 @@ def analyze_hessian(H, mol, frozen, T=298.15):
     svib=nist.BOLTZMANN*np.sum(q/(np.exp(q)-1)-np.log(1-np.exp(-q))); evib=kT*np.sum(q/(np.exp(q)-1))
     gcorr=zpe+(evib-T*svib)/nist.HARTREE2J
     return fr,H,dict(zpe=float(zpe),gcorr_vib=float(gcorr),n_imag=int((fr<-20).sum()),n_negative_raw=int((fr<0).sum()),imaginary_threshold_cm1=-20.0,lowest=[float(x) for x in fr[:4]]),v[:,0],act
+def restart_frame(inp, traj, out):
+    """Write the last complete frame of an interrupted optimiser trajectory as a new input.
+    Frozen atoms are reset to the original input so that the matched boundary is kept."""
+    at0, meta = load(inp); n = len(at0)
+    with open(traj) as f:
+        text = f.read()
+    # A final line without its newline may be cut mid-number; never use it.
+    L = [l for l in text.split('\n')[:None if text.endswith('\n') else -1] if l.strip()]
+    k = len(L) // (n + 2)
+    if not k: raise ValueError('no complete frame in ' + traj)
+    rows = [l.split() for l in L[(k - 1) * (n + 2) + 2:k * (n + 2)]]
+    if any(len(r) != 4 for r in rows) or [r[0] for r in rows] != [s for s, _ in at0]:
+        raise ValueError('trajectory atoms do not match ' + inp)
+    at = [(r[0], np.array(r[1:], float)) for r in rows]
+    for i in meta['frozen']: at[i] = (at[i][0], at0[i][1].copy())
+    meta = input_metadata(meta)
+    meta['source'] = f"{meta.get('source', inp)}; restart from frame {k} of {traj}, frozen atoms reset to {inp}"
+    save(out, at, meta, 'Restart frame, frozen atoms reset to matched boundary')
+    return k
 def free_gpu():
     try:
         import cupy; cupy.get_default_memory_pool().free_all_blocks(); cupy.get_default_pinned_memory_pool().free_all_blocks()

@@ -117,8 +117,56 @@ connectivity checks, not a full IRC or experimental catalytic observations.
 The old Michael seed has a different tail pose and no C9 freeze.
 `qm/prepare_hne_michael.py` therefore prepares `HMc.start.*` from the connected
 oxidation reactant, snapping frozen coordinates to the saddle boundary within
-0.00019 Å. Its inward S–C3 scan is queued separately from the old seed. No
-oxidation/Michael selectivity is inferred until matched, reviewed paths exist.
+0.00019 Å. No oxidation/Michael selectivity is inferred until matched, reviewed
+paths exist.
+
+### Matched HNE Michael scan: failed path, no transition state
+
+The inward S–C3 scan from that seed (`qm/hne/HMc.scan00–08.*`, summarised in
+`results/hne_michael_scan.csv`; B3LYP-D3BJ/def2-SVP, electronic energies relative
+to the first scan point) does not give a usable Michael path:
+
+| S–C3, Å | 4.5 | 4.0 | 3.5 | 3.0 | 2.75 | 2.5 | 2.3 | 2.15 | 2.0 |
+|---|---|---|---|---|---|---|---|---|---|
+| ΔE, kcal/mol | 0 | 1.7 | 9.0 | 12.8 | 20.8 | 34.0 | 38.4 (unconverged) | 38.3 | 38.4 |
+| S–C1, Å | 3.71 | 3.33 | 3.13 | 2.93 | 2.89 | 2.95 | 3.95 | 3.86 | 3.79 |
+
+- The energy rises to a plateau near 38 kcal/mol with no resolved interior
+  maximum and no adduct well. `qm/refine_scan.py` declined refinement because
+  the 2.3 Å point did not converge in 60 steps (`HMc_refined.pipeline.json`).
+- Between 2.5 and 2.3 Å the structure changes discontinuously (S–C1 jumps by
+  1.0 Å; C2–C3 lengthens from 1.35 to 1.42 Å and on to 1.47 Å), so the scan is
+  not a continuous reaction coordinate.
+- In this oxidation-matched pose the aldehyde occupies the oxyanion hole and C9
+  is frozen; presenting C3 to Cys340 moves the C4 hydroxyl by more than 3 Å.
+  The cost is therefore dominated by pose strain in a protein-free cluster.
+- The earlier ~6 kcal/mol scan estimate came from a different tail pose and
+  boundary. Neither number is a barrier, and the two are not comparable.
+  **HNE Michael-versus-oxidation selectivity remains unresolved**; a Michael
+  path needs its own binding pose, which then cannot share this boundary.
+- The scan was interrupted once at the 2.5 Å point and resumed from the saved
+  2.75 Å geometry (`--start 5`); the partial files are in
+  `qm/hne/interrupted_20261225/`.
+
+### Relay endpoint optimisations: endpoint differences only
+
+`relay_endpoints.json` (from `scripts/collect_extensions.py`) records each
+relay pair and refuses an energy difference unless composition, charge, frozen
+coordinates, method, proton ledger, geometry/SCF convergence and the intended
+protonation all match. Current B3LYP-D3BJ/def2-SVP electronic differences,
+product minus reactant, without frequencies or a connecting path:
+
+| Pair | ΔE, kcal/mol | Geometry caveat |
+|---|---:|---|
+| Cys340-SH → water → Glu306 (66 atoms) | −16.8 | Reactant lost the S–H···water contact (S···O 4.5 Å); a second reactant seed built on the product heavy-atom pose (`cys_relay.RnearP`) is queued |
+| HNE enolate → C2-protonated adduct (81 atoms) | −15.6 | Product needed a continuation run (`hne_c2_relay.Pcont`; the first 100-step run is kept as unconverged). The donor water leaves C2 after transfer (O···C2 5.6 Å); in the reactant its H···C2 distance is 2.5 Å |
+| Acrolein enolate → C2-protonated adduct (62 atoms) | −4.6 | Both relay waters stay in contact in both endpoints (O···C2 3.1 Å in each). The product run was interrupted twice and finished from its last saved frame (`acr_c2_relay.P.resume`) |
+
+These are not barriers, not reverse barriers and not evidence of irreversible
+adduction. The HNE and acrolein values come from different clusters and are not
+a substrate ranking. Interrupted optimiser logs are in
+`qm/extensions/interrupted_2026122{6,7,8}/` (archive only); the product-relay
+reactant was likewise resumed from its last saved frame.
 
 Reproduce the evolving candidate table with:
 

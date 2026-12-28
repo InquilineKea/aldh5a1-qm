@@ -5,7 +5,10 @@ import unittest
 
 import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'qm'))
-from common import analyze_hessian, gto, input_metadata, load
+import json
+import tempfile
+
+from common import analyze_hessian, gto, input_metadata, load, restart_frame
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -83,6 +86,33 @@ class RelayInputTests(unittest.TestCase):
                     distances = np.linalg.norm(xyz[:, None] - xyz[None, :], axis=2)
                     np.fill_diagonal(distances, np.inf)
                     self.assertGreater(distances.min(), .8)
+
+
+class RestartFrameTests(unittest.TestCase):
+    def test_last_complete_frame_with_frozen_atoms_reset(self):
+        with tempfile.TemporaryDirectory() as d:
+            inp, traj, out = (str(Path(d) / n) for n in ('a.xyz', 'a_optim.xyz', 'a.resume.xyz'))
+            Path(inp).write_text('3\n\nO 0 0 0\nH 0 0 1\nH 0 1 0\n')
+            Path(inp[:-4] + '.json').write_text(json.dumps(
+                {'labels': ['O', 'H1', 'H2'], 'charge': 0, 'frozen': [0], 'energy': -1}))
+            frame = '3\nIteration %d\nO 0.01 0 0\nH 0 0 %s\nH 0 1 0\n'
+            Path(traj).write_text(frame % (0, '1.1') + frame % (1, '1.2') + '3\nIteration 2\nO 0.02 0')
+            self.assertEqual(restart_frame(inp, traj, out), 2)
+            at, m = load(out)
+            np.testing.assert_array_equal(at[0][1], [0, 0, 0])
+            np.testing.assert_array_equal(at[1][1], [0, 0, 1.2])
+            self.assertNotIn('energy', m)
+            self.assertEqual(m['frozen'], [0])
+            # Last row of a full-length frame cut mid-number: fall back one frame.
+            Path(traj).write_text(frame % (0, '1.1') + (frame % (1, '1.2'))[:-3])
+            self.assertEqual(restart_frame(inp, traj, out), 1)
+            np.testing.assert_array_equal(load(out)[0][1][1], [0, 0, 1.1])
+            Path(traj).write_text(frame.replace('O 0.01', 'N 0.01') % (0, '1.1'))
+            with self.assertRaises(ValueError):
+                restart_frame(inp, traj, out)
+            Path(traj).write_text('3\nIteration 0\nO 0 0 0\n')
+            with self.assertRaises(ValueError):
+                restart_frame(inp, traj, out)
 
 
 if __name__ == '__main__':
