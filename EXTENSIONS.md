@@ -160,11 +160,13 @@ product minus reactant, without frequencies or a connecting path:
 |---|---:|---|
 | Cys340-SH → water → Glu306 (66 atoms) | −16.8 | Reactant lost the S–H···water contact (S···O 4.5 Å); a second reactant seed built on the product heavy-atom pose (`cys_relay.RnearP`) is queued |
 | HNE enolate → C2-protonated adduct (81 atoms) | −15.6 | Product needed a continuation run (`hne_c2_relay.Pcont`; the first 100-step run is kept as unconverged). The donor water leaves C2 after transfer (O···C2 5.6 Å); in the reactant its H···C2 distance is 2.5 Å |
+| Acrolein enolate → C2-protonated adduct (62 atoms) | −4.6 | Both relay waters stay in contact in both endpoints (O···C2 3.1 Å in each). The product run was interrupted twice and finished from its last saved frame (`acr_c2_relay.P.resume`) |
 
 These are not barriers, not reverse barriers and not evidence of irreversible
-adduction. An interrupted acrolein product optimisation is kept in
-`qm/extensions/interrupted_20261226/` (verbose logs, archive only) and was
-restarted from its input.
+adduction. The HNE and acrolein values come from different clusters and are not
+a substrate ranking. Interrupted optimiser logs are in
+`qm/extensions/interrupted_2026122{6,7,8}/` (archive only); the product-relay
+reactant was likewise resumed from its last saved frame.
 
 Reproduce the evolving candidate table with:
 

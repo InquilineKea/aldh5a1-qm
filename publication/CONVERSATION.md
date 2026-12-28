@@ -6,8 +6,8 @@ and [EXTENSIONS.md](../EXTENSIONS.md) for the reviewed interpretation and limita
 this transcript does not independently validate any scientific claim.
 
 Published at the user's explicit request on 2026-12-25. This snapshot contains
-65 user/assistant message bodies and one interactive answer event, from
-2026-12-13 04:33:33 UTC through 2026-12-26 17:31:11 UTC. It includes the questions
+71 user/assistant message bodies and one interactive answer event, from
+2026-12-13 04:33:33 UTC through 2026-12-28 20:20:32 UTC. It includes the questions
 about imaginary modes and hydride-transfer frequencies and their original answers.
 
 ## Preservation and exclusions
@@ -797,3 +797,39 @@ Automated review found one issue in [PR #2](https://github.com/InquilineKea/aldh
 ### 066 · Devin · 2026-12-26 17:31:11 UTC
 
 The HNE C2-protonated adduct retained its C–H bond, but optimization hit the step limit; it is not yet a converged endpoint or evidence of irreversible trapping. I’ll continue from its saved geometry; [PR #2](https://github.com/InquilineKea/aldh5a1-qm/pull/2) now passes both checks.
+
+---
+
+### 067 · Devin · 2026-12-26 20:02:58 UTC
+
+The [verbatim transcript](https://github.com/InquilineKea/aldh5a1-qm/blob/b989e78/publication/CONVERSATION.md) now includes the HNE Michael results and latest C2-protonation update. It’s pushed to [PR #2](https://github.com/InquilineKea/aldh5a1-qm/pull/2); calculations continue.
+
+---
+
+### 068 · Devin · 2026-12-26 21:16:39 UTC
+
+The HNE C2-protonated endpoint now converges, lying **15.6 kcal/mol below the enolate** in the matched 81-atom, two-water cluster (B3LYP-D3BJ/def2-SVP electronic energies). Frequencies and the connecting path remain untested; the water moves away after protonation, so this energy difference alone establishes neither a reverse barrier nor irreversible inhibition.
+
+---
+
+### 069 · Alex · 2026-12-27 20:03:17 UTC
+
+Continue and finish
+
+---
+
+### 070 · Devin · 2026-12-27 20:03:21 UTC
+
+Continuing: I'll check which calculations the suspension interrupted, restart the queue, and run the remaining relay, C2-protonation and product-release jobs to completion.
+
+---
+
+### 071 · Alex · 2026-12-28 20:20:27 UTC
+
+Can you push all updates to the GitHub
+
+---
+
+### 072 · Devin · 2026-12-28 20:20:32 UTC
+
+Yes. I'll check what finished since the last push, restart the interrupted queue, and push every completed result to [PR #2](https://github.com/InquilineKea/aldh5a1-qm/pull/2).

@@ -342,18 +342,84 @@
         },
         {
           "tag": "qm/extensions/acr_c2_relay.P",
-          "status": "not_available",
-          "relay_geometry": null
+          "status": "frequency_pending",
+          "energy_Eh": -1885.057378822588,
+          "geometry_converged": true,
+          "geometry_scf_converged": true,
+          "frequency_scf_converged": null,
+          "raw_negative_cm1": null,
+          "zpe_Eh": null,
+          "gvib_correction_Eh": null,
+          "hessian_present": false,
+          "hessian_projection_source": null,
+          "relay_geometry": {
+            "contacts": [
+              {
+                "donor": "GLU306:OE2",
+                "hydrogen": "GLU306:OE2-H",
+                "acceptor": "BR1:O",
+                "donor_H_A": 2.980920631522436,
+                "acceptor_H_A": 1.0008560549871441,
+                "donor_acceptor_A": 3.8378384198667232,
+                "donor_bond_retained": false,
+                "acceptor_bond_retained": true
+              },
+              {
+                "donor": "BR1:O",
+                "hydrogen": "BR1:H1",
+                "acceptor": "BR2:O",
+                "donor_H_A": 1.6900632955009849,
+                "acceptor_H_A": 0.9959225332052285,
+                "donor_acceptor_A": 2.685856627858866,
+                "donor_bond_retained": false,
+                "acceptor_bond_retained": true
+              },
+              {
+                "donor": "BR2:O",
+                "hydrogen": "BR2:H1",
+                "acceptor": "ACR:C2",
+                "donor_H_A": 2.0515571296186623,
+                "acceptor_H_A": 1.1146518691982532,
+                "donor_acceptor_A": 3.144821448235502,
+                "donor_bond_retained": false,
+                "acceptor_bond_retained": true
+              }
+            ],
+            "donor_bonds_retained": false,
+            "acceptor_bonds_retained": true,
+            "reactant_bridge_retained": false
+          }
         }
       ],
       "boundary": {
-        "matched": false,
-        "reason": "missing state"
+        "matched": true,
+        "max_frozen_coordinate_difference_A": 0.0011975902924194286,
+        "numerical_tolerance_A": 0.005,
+        "natoms": 62,
+        "charge": 0,
+        "n_frozen": 11
       },
-      "delta_E_kcal_mol": null,
-      "comparison_status": "not_comparable",
-      "reason": "missing state",
+      "delta_E_kcal_mol": -4.631182594583174,
+      "comparison_status": "electronic_endpoint_difference_only",
+      "method": {
+        "xc": "b3lyp-d3bj",
+        "basis": "def2-svp",
+        "eps": 4.0
+      },
       "all_endpoint_attempts": [
+        {
+          "tag": "qm/extensions/acr_c2_relay.P",
+          "status": "frequency_pending",
+          "energy_Eh": -1885.057378822588,
+          "geometry_converged": true,
+          "geometry_scf_converged": true,
+          "frequency_scf_converged": null,
+          "raw_negative_cm1": null,
+          "zpe_Eh": null,
+          "gvib_correction_Eh": null,
+          "hessian_present": false,
+          "hessian_projection_source": null
+        },
         {
           "tag": "qm/extensions/acr_c2_relay.R",
           "status": "frequency_pending",
