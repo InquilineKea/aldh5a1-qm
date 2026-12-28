@@ -107,7 +107,7 @@
 ],
 "charge": 0,
 "state": "Hydrolysis product monoanion / Cys340(-) / Glu306-H; anchors and one added relay water; NADH omitted",
-"source": "qm/hyd/dft/CHY.rev.opt.xyz + capped anchors from qm/region/aTHA_M.xyz; no protein/solvent sampling; separate modelled water for Glu306-to-Cys340 proton return",
+"source": "qm/hyd/dft/CHY.rev.opt.xyz + capped anchors from qm/region/aTHA_M.xyz; no protein/solvent sampling; separate modelled water for Glu306-to-Cys340 proton return; restart from last frame of interrupted optimisation with frozen atoms reset to the matched input coordinates",
 "xc": "b3lyp-d3bj",
 "basis": "def2-svp",
 "eps": 4.0,
