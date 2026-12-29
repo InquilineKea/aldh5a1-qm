@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALDH5A1: what is and is not established</title>
+<meta name="description" content="Quantum-chemistry cluster models and exploratory dimer dynamics for human ALDH5A1, with every question marked settled, partial or open. Preliminary, AI-assisted, not peer reviewed.">
+<link rel="canonical" href="https://inquilinekea.github.io/aldh5a1-qm/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ALDH5A1: what is and is not established">
+<meta property="og:description" content="Seven questions about one enzyme's chemistry, and which of them the calculations actually answer.">
+<style>
+:root{--bg:#fbfbf9;--ink:#1a1d21;--dim:#5a646e;--faint:#8a949e;--line:#e2e6ea;--panel:#fff;
+  --yes:#2f7d4f;--part:#8a7a3f;--no:#c25a3a;--link:#2b6cb0;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1317;--ink:#e7edf3;--dim:#aab5c0;--faint:#78848f;
+  --line:#272f37;--panel:#161b21;--yes:#5fc98a;--part:#d4bb63;--no:#f0885e;--link:#6cb0ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:16px/1.65 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px 64px}
+header{padding:56px 0 24px}
+h1{font-size:clamp(26px,4.6vw,38px);line-height:1.18;margin:0 0 14px;letter-spacing:-.02em}
+.sub{color:var(--dim);font-size:17px;margin:0 0 18px;max-width:62ch}
+.flag{display:inline-block;font:12px/1.4 var(--mono);color:var(--no);
+  border:1px solid var(--no);border-radius:5px;padding:5px 9px}
+h2{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);
+  margin:48px 0 8px;font-weight:600}
+h2+p{margin-top:0;color:var(--dim)}
+.q{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+  padding:16px 18px;margin:0 0 10px;border-left:3px solid var(--line)}
+.q.yes{border-left-color:var(--yes)} .q.part{border-left-color:var(--part)} .q.no{border-left-color:var(--no)}
+.q h3{margin:0 0 6px;font-size:16.5px;line-height:1.35;font-weight:600}
+.q .st{font:11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;
+  display:inline-block;margin-bottom:8px}
+.q.yes .st{color:var(--yes)} .q.part .st{color:var(--part)} .q.no .st{color:var(--no)}
+.q p{margin:0;color:var(--dim);font-size:15px}
+.limits{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin-top:18px}
+.limits p{margin:0 0 12px;color:var(--dim)}.limits p:last-child{margin:0}
+ul{padding-left:20px;color:var(--dim)}li{margin-bottom:8px}
+li b{color:var(--ink);font-weight:600}
+a{color:var(--link)}
+.count{display:flex;flex-wrap:wrap;gap:22px;margin:22px 0 0;padding:16px 0 0;border-top:1px solid var(--line)}
+.count div{font-size:13.5px;color:var(--faint)}
+.count b{display:block;font:600 26px/1.1 var(--mono);color:var(--ink);margin-bottom:2px}
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--faint);font-size:13.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>ALDH5A1: what is and is not established</h1>
+  <p class="sub">Quantum-chemistry cluster models and exploratory dimer dynamics for the human enzyme
+  that clears succinic semialdehyde, and the competing covalent chemistry that reactive aldehydes do to
+  it instead. Seven questions were asked. One is settled.</p>
+  <span class="flag">Preliminary, AI-assisted computational work &middot; not peer reviewed</span>
+</header>
+
+<div class="count">
+  <div><b>1</b>settled question</div>
+  <div><b>2</b>partial</div>
+  <div><b>4</b>open or undecided</div>
+  <div><b>2,173</b>files of geometries, Hessians and logs</div>
+</div>
+
+<h2>The seven questions</h2>
+<p>The file count is large because every computed geometry, Hessian and log is kept. The number of
+settled questions is small, and these are they.</p>
+
+<div class="q no">
+  <span class="st">Not computed</span>
+  <h3>Does Cys340 attack the aldehyde, and at what cost?</h3>
+  <p>The sulfur&ndash;carbon scan showed no interior maximum before it was stopped, so this step has no
+  barrier at any level here. Half the productive pathway is therefore missing.</p>
+</div>
+
+<div class="q part">
+  <span class="st">Partial, and ambiguous</span>
+  <h3>Hydride transfer to NAD<sup>+</sup> for succinic semialdehyde</h3>
+  <p>5.4 to 11.5 kcal/mol from the thiohemiacetal across functionals. The saddle point is ambiguous by
+  this work's own definition: two extra soft modes at &minus;19 and &minus;5 cm<sup>&minus;1</sup> beside
+  the 871i reaction mode. The thiohemiacetal itself keeps a &minus;21 cm<sup>&minus;1</sup> mode, so it is
+  not a confirmed minimum either.</p>
+</div>
+
+<div class="q no">
+  <span class="st">Undecided</span>
+  <h3>Which protonation state is the resting state?</h3>
+  <p>The two states are within 5 kcal/mol of each other and the sign of the difference flips with the
+  functional and the basis set.</p>
+</div>
+
+<div class="q yes">
+  <span class="st">Established, for acrolein only</span>
+  <h3>Does an enal prefer Michael addition over oxidation?</h3>
+  <p>For acrolein, yes: both transition states are validated and Michael addition is 6 to 11 kcal/mol
+  lower with every functional tested. Crotonaldehyde's oxidation transition state is not validated, so
+  nothing follows for it.</p>
+</div>
+
+<div class="q no">
+  <span class="st">Not established</span>
+  <h3>Is 4-hydroxynonenal a substrate or an inhibitor?</h3>
+  <p>Neither barrier is a validated transition state. Both numbers are bounds from coarse scans, and no
+  selectivity follows from them.</p>
+</div>
+
+<div class="q no">
+  <span class="st">Unresolved</span>
+  <h3>Do H180Y and P182L change the barrier?</h3>
+  <p>82 comparisons of wild type against variant in the active site, none above noise, drawn from four
+  site/seed observations that are not four independent simulations. No variant-specific quantum-chemistry
+  barriers were computed, deliberately: with pose retention this noisy, a barrier on one snapshot would
+  measure the snapshot.</p>
+</div>
+
+<div class="q part">
+  <span class="st">Yes, but from experiment</span>
+  <h3>Is the Cys340&ndash;Cys342 disulfide real?</h3>
+  <p>Yes, from the experimental structure 2W8N, not from this work. The closure path computed here is a
+  three-residue model with no Glu306, no NAD<sup>+</sup> and no protein field around it.</p>
+</div>
+
+<h2>Two limits on every number above</h2>
+<div class="limits">
+  <p>Nothing here is a free energy of the enzyme reaction. There is no conformational sampling of the
+  reacting system, so these are cluster energies, not activation free energies.</p>
+  <p>The hydride barrier moves between 4.2 and 15.0 kcal/mol depending only on how the surrounding shell
+  is treated. The cluster size is not converged.</p>
+</div>
+
+<h2>How the labels are used</h2>
+<ul>
+  <li><b>A scan maximum is not a transition state.</b> Extra negative modes, incomplete optimisations and
+  failed paths are kept in the repository rather than dropped.</li>
+  <li><b>Bound poses do not demonstrate turnover.</b> A ligand sitting in a site is not evidence that the
+  enzyme acts on it.</li>
+  <li><b>Barriers from different chemical compositions cannot establish a rate-limiting step.</b></li>
+  <li><b>Numerical sensitivity ranges are not confidence intervals.</b></li>
+  <li><b>Rodent observations are not transferred to human kinetics.</b> The evidence tiers separate human
+  structures and biochemistry, rodent inhibition and oxidation observations, modelled geometry, and
+  computation.</li>
+</ul>
+
+<h2>What would close it</h2>
+<p>The two open chemistry questions, the Cys340 attack barrier and a validated hydride saddle point, need
+new transition-state searches and intrinsic reaction coordinate work. That is days of compute, and none
+of it had been done when this summary was written. Until it is, half the productive pathway has no
+computed barrier and the other half has an ambiguous one.</p>
+
+<h2>The work itself</h2>
+<ul>
+  <li><a href="https://github.com/InquilineKea/aldh5a1-qm/blob/main/REPORT.md">Audited baseline report</a>
+  &mdash; evidence tiers, numerical results and limitations.</li>
+  <li><a href="https://github.com/InquilineKea/aldh5a1-qm/blob/main/evidence/README.md">Experimental sources</a>
+  &mdash; human studies, rodent observations and structure provenance.</li>
+  <li><a href="https://github.com/InquilineKea/aldh5a1-qm/blob/main/INTERPRETING.md">Reading the frequency results</a>
+  &mdash; what imaginary modes of different sizes mean, and how these status labels are defined.</li>
+  <li><a href="https://github.com/InquilineKea/aldh5a1-qm/blob/main/EXTENSIONS.md">Extension scope</a>
+  &mdash; what the next round would have to do.</li>
+  <li><a href="https://github.com/InquilineKea/aldh5a1-qm#readme">Repository</a></li>
+</ul>
+
+<footer>
+  The calculations, code and prose in this repository were produced by the Devin coding agent between
+  13 and 25 December 2026. The human contribution was the specification: the question, the chemical steps
+  to examine, the variants to compare, and the rule that bound poses are not evidence of turnover.
+  No result has been independently checked. This is not experimental evidence of human enzyme turnover
+  or inhibition.
+</footer>
+
+</div>
+    <script src="related.js" defer></script>
+  </body>
+</html>
